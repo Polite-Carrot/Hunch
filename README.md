@@ -119,6 +119,14 @@ Trade-off: a whole month of answers is now on each device, so anyone who opens t
 - Puzzles are cache-first and refreshed in the background. After loading, the app prefetches **tomorrow's** puzzle in idle time, so the next day also works offline.
 - The manifest includes SVG, 192 and 512 PNG, maskable and Apple touch icons. To regenerate the PNGs after changing `public/icons/icon.svg`, run `node scripts/make-icons.mjs` (needs Playwright).
 
+## Polite Carrot boot screen
+
+The startup lockup (carrot mark plus wordmark on black) is the same one Color Sort uses. The assets are in `public/brand/`, the markup and a small inline script are at the top of `<body>` in `index.html`, and the styles are at the end of `src/styles.css`.
+
+- It is shown once per tab session (`sessionStorage` key `hunch:boot`), so a reload doesn't replay it. It fades 1.35 s after `load`, or after 0.1 s with reduced motion, and is removed from the DOM. A 4 s failsafe removes it regardless.
+- It is `aria-hidden` and `pointer-events: none`. The crawlable `#seo` content underneath is unchanged.
+- Cost: about 15 KB of SVG (precached by the service worker); Lighthouse performance 99.
+
 ## Deploy to GitHub Pages
 
 `.github/workflows/pages.yml` runs on every push to `main`, or manually from the Actions tab. It runs the tests, builds the game, and force-pushes the compiled site to the **`gh-pages`** branch.

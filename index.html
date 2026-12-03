@@ -65,6 +65,33 @@
     </script>
   </head>
   <body>
+    <!-- Polite Carrot startup lockup (shared with Color Sort). Decorative; never blocks input. -->
+    <div id="boot" aria-hidden="true">
+      <div class="boot-lockup">
+        <img class="boot-mark" src="/brand/polite-carrot-logo.svg" alt="" width="1024" height="1024" />
+        <img class="boot-name" src="/brand/polite-carrot-name.svg" alt="" width="468" height="121" />
+      </div>
+    </div>
+    <script>
+      (function () {
+        var boot = document.getElementById('boot');
+        var seen = false;
+        try {
+          seen = sessionStorage.getItem('hunch:boot') === '1';
+          sessionStorage.setItem('hunch:boot', '1');
+        } catch (e) {}
+        if (seen) return boot.remove();
+        function dismiss() {
+          if (!boot.isConnected || boot.classList.contains('done')) return;
+          boot.classList.add('done');
+          boot.addEventListener('transitionend', function () { boot.remove(); }, { once: true });
+          setTimeout(function () { if (boot.isConnected) boot.remove(); }, 700);
+        }
+        var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        addEventListener('load', function () { setTimeout(dismiss, reduced ? 100 : 1350); }, { once: true });
+        setTimeout(dismiss, 4000);
+      })();
+    </script>
     <!--
       Crawlable content for search engines, link previews and no-JS visitors.
       It matches the top of the Home screen, so the app replaces it without a jump.
