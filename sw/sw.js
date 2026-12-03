@@ -2,6 +2,7 @@
 const VERSION = '__VERSION__';
 const SHELL = `hunch-shell-${VERSION}`;
 const PUZZLES = 'hunch-puzzles-v1';
+const BASE = __BASE__; // e.g. '/' or '/hunch/'
 const PRECACHE = __PRECACHE__;
 
 self.addEventListener('install', (event) => {
@@ -25,7 +26,7 @@ self.addEventListener('fetch', (event) => {
 
   // Daily puzzles: cache-first, refreshed in the background. The app prefetches
   // tomorrow's file, so the next day's puzzle is available offline.
-  if (url.pathname.startsWith('/puzzles/')) {
+  if (url.pathname.startsWith(BASE + 'puzzles/')) {
     event.respondWith(
       caches.open(PUZZLES).then(async (cache) => {
         const cached = await cache.match(req, { ignoreSearch: true, ignoreVary: true });
@@ -48,7 +49,7 @@ self.addEventListener('fetch', (event) => {
   // App shell: navigations are served index.html from cache (instant, offline);
   // a new deploy installs a new worker and is picked up on the next launch.
   if (req.mode === 'navigate') {
-    event.respondWith(caches.match('/', { ignoreVary: true }).then((hit) => hit || fetch(req)));
+    event.respondWith(caches.match(BASE, { ignoreVary: true }).then((hit) => hit || fetch(req)));
     return;
   }
   event.respondWith(caches.match(req, { ignoreVary: true }).then((hit) => hit || fetch(req)));

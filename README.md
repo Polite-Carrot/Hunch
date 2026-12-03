@@ -107,6 +107,20 @@ test/                  node:test suites
 - Puzzles are cache-first and refreshed in the background. After loading, the app prefetches **tomorrow's** puzzle in idle time, so the next day also works offline.
 - The manifest includes SVG, 192 and 512 PNG, maskable and Apple touch icons. To regenerate the PNGs after changing `public/icons/icon.svg`, run `node scripts/make-icons.mjs` (needs Playwright).
 
+## Deploy to GitHub Pages
+
+`.github/workflows/pages.yml` runs the tests, builds and deploys on every push to `main` (or manually from the Actions tab).
+
+One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+The site is served from `https://<owner>.github.io/<repo>/`. The workflow passes that sub-path to the build as `BASE_PATH`, so asset, puzzle, manifest and service-worker URLs all work under it. With a custom domain the base becomes `/` automatically. To build for a sub-path locally:
+
+```bash
+BASE_PATH=/hunch/ npm run build && BASE_PATH=/hunch/ npm run preview
+```
+
+Pages serves files with a 10-minute cache. That's fine here, because the service worker controls caching for returning players.
+
 ## Wrap with Capacitor (iOS & Android)
 
 `capacitor.config.json` is already in the repo (`webDir: dist`). The Capacitor packages aren't installed yet. They're only needed for native builds and add nothing to the web bundle.

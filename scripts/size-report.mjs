@@ -10,7 +10,7 @@ const kb = (n) => (n / 1024).toFixed(1) + ' KB';
 
 const html = readFileSync('dist/index.html', 'utf8');
 const critical = ['dist/index.html'];
-for (const m of html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)) critical.push('dist' + m[1]);
+for (const m of html.matchAll(/(?:src|href)="[^"]*?\/(assets\/[^"]+)"/g)) critical.push('dist/' + m[1]);
 
 let js = 0;
 let total = 0;

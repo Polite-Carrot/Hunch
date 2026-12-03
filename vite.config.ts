@@ -9,15 +9,19 @@ import { join, relative } from 'node:path';
  * hash as the cache version. No Workbox: the whole worker is ~1.5KB.
  */
 function serviceWorker(): Plugin {
+  let base = '/';
   return {
     name: 'hunch-sw',
     apply: 'build',
+    configResolved(c) {
+      base = c.base;
+    },
     generateBundle(_opts, bundle) {
       const hash = createHash('sha256');
-      const urls = new Set<string>(['/']);
+      const urls = new Set<string>([base]);
       for (const [file, chunk] of Object.entries(bundle)) {
         if (file.endsWith('.map')) continue;
-        urls.add('/' + file);
+        urls.add(base + file);
         hash.update(chunk.type === 'chunk' ? chunk.code : chunk.source);
       }
       const walk = (dir: string): string[] =>
@@ -28,7 +32,7 @@ function serviceWorker(): Plugin {
       for (const p of walk('public')) {
         const rel = relative('public', p).replaceAll('\\', '/');
         if (rel.startsWith('puzzles/')) continue; // runtime-cached per day
-        urls.add('/' + rel);
+        urls.add(base + rel);
         hash.update(readFileSync(p));
       }
       const template = readFileSync('sw/sw.js', 'utf8');
@@ -36,6 +40,7 @@ function serviceWorker(): Plugin {
       const version = hash.digest('hex').slice(0, 10);
       const source = template
         .replace('__VERSION__', version)
+        .replace('__BASE__', JSON.stringify(base))
         .replace('__PRECACHE__', JSON.stringify([...urls].sort()));
       this.emitFile({ type: 'asset', fileName: 'sw.js', source });
     },
@@ -54,7 +59,7 @@ function inlineCss(): Plugin {
       let source = String(html.source);
       for (const [file, asset] of Object.entries(bundle)) {
         if (!file.endsWith('.css') || asset.type !== 'asset') continue;
-        const tag = new RegExp(`<link rel="stylesheet"[^>]*href="/${file.replace(/[.]/g, '\\.')}"[^>]*>`);
+        const tag = new RegExp(`<link rel="stylesheet"[^>]*href="[^"]*/${file.replace(/[.]/g, '\\.')}"[^>]*>`);
         if (!tag.test(source)) continue;
         source = source.replace(tag, () => `<style>${asset.source}</style>`);
         delete bundle[file];
@@ -65,6 +70,8 @@ function inlineCss(): Plugin {
 }
 
 export default defineConfig({
+  // Sub-path hosting (e.g. GitHub Pages project sites serve from /<repo>/). Must end in '/'.
+  base: process.env.BASE_PATH || '/',
   oxc: { jsx: { runtime: 'automatic', importSource: 'preact' } },
   build: {
     target: 'es2020',

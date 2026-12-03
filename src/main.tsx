@@ -7,5 +7,5 @@ render(<App />, document.getElementById('app')!);
 // The native (Capacitor) shell ships the app shell on-device, so no service worker there.
 const native = (globalThis as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.();
 if (import.meta.env.PROD && !native && 'serviceWorker' in navigator) {
-  addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+  addEventListener('load', () => navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {}));
 }

@@ -11,7 +11,7 @@ export interface PuzzleSource {
   prefetch(date: DateKey): void;
 }
 
-export function staticSource(base = '/puzzles/'): PuzzleSource {
+export function staticSource(base: string): PuzzleSource {
   const mem = new Map<DateKey, Promise<Puzzle | null>>();
   const load = (date: DateKey) => {
     let p = mem.get(date);
@@ -36,4 +36,4 @@ export function staticSource(base = '/puzzles/'): PuzzleSource {
  * Web: same-origin /puzzles/. Native apps should set VITE_PUZZLE_BASE to the hosted
  * puzzles URL (e.g. https://hunch.game/puzzles/) so new days arrive without an app update.
  */
-export const puzzles: PuzzleSource = staticSource(import.meta.env.VITE_PUZZLE_BASE || '/puzzles/');
+export const puzzles: PuzzleSource = staticSource(import.meta.env.VITE_PUZZLE_BASE || `${import.meta.env.BASE_URL}puzzles/`);
