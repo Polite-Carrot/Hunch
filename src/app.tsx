@@ -47,9 +47,13 @@ export function App() {
       setPuzzle(pz);
       setRecords(recs);
       setProgress(prog);
-      // Warm tomorrow's puzzle into the service-worker cache for offline play.
+      // Warm the coming week into the service-worker cache for offline play. Packs are
+      // monthly, so in a month's last week this pulls down next month's pack too.
       const idle = (globalThis as { requestIdleCallback?: (cb: () => void) => void }).requestIdleCallback ?? setTimeout;
-      idle(() => puzzles.prefetch(addDays(today, 1)));
+      idle(() => {
+        puzzles.prefetch(addDays(today, 1));
+        puzzles.prefetch(addDays(today, 7));
+      });
     });
     return () => {
       live = false;
@@ -107,7 +111,10 @@ export function App() {
 
   // Screen-to-screen entrance (transform/opacity only).
   const host = useRef<HTMLDivElement>(null);
+  const firstPaint = useRef(true);
   useLayoutEffect(() => {
+    // The first screen replaces identical static HTML, so don't fade it in.
+    if (firstPaint.current) return void (firstPaint.current = false);
     animate(host.current?.firstElementChild, [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], {
       duration: 260,
       easing: EASE_OUT,

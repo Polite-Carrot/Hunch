@@ -29,6 +29,19 @@
       "funFact": "Paris has 37 bridges across the Seine."
     },
     {
+      "question": "Which country's flag is a red circle on a white background?",
+      "options": [
+        "South Korea",
+        "Bangladesh",
+        "Japan",
+        "China"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Bangladesh's flag looks similar, but its red disc sits on green."
+    },
+    {
       "question": "Which part of a cell is known as its 'powerhouse'?",
       "options": [
         "Mitochondria",
@@ -55,6 +68,19 @@
       "funFact": "Dick Fosbury won Olympic gold with his backwards technique at Mexico City in 1968. Almost every high jumper uses it now."
     },
     {
+      "question": "How many teeth does an adult usually have, including wisdom teeth?",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "36"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Plenty of people never grow all four wisdom teeth."
+    },
+    {
       "question": "Which year is written MCMXC in Roman numerals?",
       "options": [
         "1890",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "General knowledge",
       "funFact": "M = 1000, CM = 900 and XC = 90."
+    },
+    {
+      "question": "Which London theatre is a reconstruction of Shakespeare's original playhouse?",
+      "options": [
+        "Shakespeare's Globe",
+        "The Lyceum",
+        "The Old Vic",
+        "The Palladium"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "UK culture",
+      "funFact": "The modern Globe opened in 1997, a short walk from the original's site on Bankside."
     }
   ]
 }

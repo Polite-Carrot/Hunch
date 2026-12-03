@@ -42,7 +42,7 @@ export function Home(p: Props) {
             <br />
             you <em>know.</em>
           </h1>
-          <p class="lede">Five questions. 100 chips. Stake on how sure you are — knowing what you don't know is the skill.</p>
+          <p class="lede">Eight questions. 100 chips. Stake on how sure you are — knowing what you don't know is the skill.</p>
         </section>
 
         <section class="card today">
@@ -83,11 +83,13 @@ export function Home(p: Props) {
               <p class="today-meta">
                 {p.progress ? (
                   <>
-                    Q{p.progress.turns.length + 1} of {CLASSIC.questions} · <Chip size={15} class="ico-chip" />{' '}
+                    Q{p.progress.turns.length + 1} of {p.puzzle.questions.length} · <Chip size={15} class="ico-chip" />{' '}
                     {p.progress.chips} chips
                   </>
                 ) : (
-                  <>5 questions · about 3 minutes</>
+                  <>
+                    {p.puzzle.questions.length} questions · about {Math.ceil(p.puzzle.questions.length / 2)} minutes
+                  </>
                 )}
               </p>
               <button class="btn btn-primary btn-xl" onClick={p.onPlay}>

@@ -29,6 +29,19 @@
       "funFact": "Badminton smashes have been clocked at over 500 km/h, faster than in any other racket sport."
     },
     {
+      "question": "What is the capital of Ireland?",
+      "options": [
+        "Belfast",
+        "Dublin",
+        "Galway",
+        "Cork"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The name comes from the Irish 'Dubh Linn', meaning 'black pool'."
+    },
+    {
       "question": "Which Shakespeare play features Rosencrantz and Guildenstern?",
       "options": [
         "Hamlet",
@@ -55,6 +68,19 @@
       "funFact": "Brazil has about 20 times as many Portuguese speakers as Portugal does."
     },
     {
+      "question": "Traditionally, how many colours are there in a rainbow?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "Isaac Newton settled on seven, partly to match the seven notes of a musical scale."
+    },
+    {
       "question": "Counting its overseas territories, which country spans the most time zones?",
       "options": [
         "UK",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "Geography",
       "funFact": "Thanks to territories from French Polynesia to Réunion, France covers 12 time zones."
+    },
+    {
+      "question": "In which year did Andy Murray first win Wimbledon?",
+      "options": [
+        "2012",
+        "2013",
+        "2015",
+        "2016"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Sport",
+      "funFact": "He was the first British man to win the singles title since Fred Perry in 1936."
     }
   ]
 }

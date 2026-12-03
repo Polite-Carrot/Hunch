@@ -36,7 +36,7 @@ test('busting ends the game early', () => {
   assert.equal(s.status, 'bust');
   assert.equal(s.chips, 0);
   assert.throws(() => lockIn(s, puzzle, CLASSIC, 0, 10));
-  assert.equal(shareText({ ...s, bust: true }, CLASSIC, 'hunch.game'), 'Hunch #1 💀 Bust on Q1\n💀\nhunch.game');
+  assert.equal(shareText({ ...s, bust: true }, CLASSIC, 'hunch.game'), 'Hunch #1 💀 Bust on Q1\n💀\nThink you can do better? 👉 hunch.game');
 });
 
 test('finishing all five questions', () => {
@@ -60,5 +60,5 @@ test('share card format', () => {
   let s = newGame(puzzle, CLASSIC);
   const plays: [boolean, number][] = [[true, 25], [true, 70], [false, 10], [true, 10], [true, 40]];
   plays.forEach(([ok, stake], i) => (s = lockIn(s, puzzle, CLASSIC, ok ? right(i) : wrong(i), stake)));
-  assert.equal(shareText({ ...s, bust: false }, CLASSIC, 'hunch.game'), `Hunch #1 🎯 ${s.chips} chips\n🟢🔥🔴🟡🟢\nhunch.game`);
+  assert.equal(shareText({ ...s, bust: false }, CLASSIC, 'hunch.game'), `Hunch #1 🎯 ${s.chips} chips\n🟢🔥🔴🟡🟢\nThink you can beat me? 👉 hunch.game`);
 });

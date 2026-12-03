@@ -29,6 +29,19 @@
       "funFact": "Spiders aren't insects, which have six legs. They're arachnids, like scorpions and ticks."
     },
     {
+      "question": "Egypt is mainly on which continent?",
+      "options": [
+        "Oceania",
+        "Europe",
+        "Africa",
+        "Asia"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Egypt's Sinai Peninsula is in Asia, so the country spans two continents."
+    },
+    {
       "question": "What is the smallest country in the world by area?",
       "options": [
         "Monaco",
@@ -55,6 +68,19 @@
       "funFact": "Eight pawns, two rooks, two knights, two bishops, a queen and a king."
     },
     {
+      "question": "What is normal human body temperature, roughly?",
+      "options": [
+        "35°C",
+        "37°C",
+        "39°C",
+        "41°C"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Recent studies suggest the average is slightly lower today, nearer 36.6°C."
+    },
+    {
       "question": "Which country has won the most men's Rugby World Cups?",
       "options": [
         "New Zealand",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "Sport",
       "funFact": "South Africa have won four (1995, 2007, 2019 and 2023), including back-to-back titles in the last two."
+    },
+    {
+      "question": "Which English monarch reigned for just nine days?",
+      "options": [
+        "Edward V",
+        "Lady Jane Grey",
+        "Edward VI",
+        "Matilda"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "History",
+      "funFact": "She was proclaimed queen in July 1553 and was deposed by Mary I."
     }
   ]
 }

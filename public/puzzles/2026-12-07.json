@@ -29,6 +29,19 @@
       "funFact": "Italy completely surrounds two independent countries: San Marino and Vatican City."
     },
     {
+      "question": "What does a caterpillar turn into?",
+      "options": [
+        "A bee",
+        "A beetle",
+        "A butterfly or moth",
+        "A dragonfly"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Inside the chrysalis, much of the caterpillar's body breaks down into a soup of cells before rebuilding as an adult."
+    },
+    {
       "question": "What colour is the Central line on the London Underground map?",
       "options": [
         "Red",
@@ -55,6 +68,19 @@
       "funFact": "The odd distance comes from the 1908 London Olympics, where the course ran from Windsor Castle to the royal box in the stadium."
     },
     {
+      "question": "The French Open tennis tournament is played on which surface?",
+      "options": [
+        "Carpet",
+        "Hard court",
+        "Grass",
+        "Clay"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Sport",
+      "funFact": "Rafael Nadal won the French Open a record 14 times."
+    },
+    {
       "question": "What is a group of crows called?",
       "options": [
         "A clamour",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "General knowledge",
       "funFact": "Owls get 'a parliament', rooks 'a clamour' and goldfinches 'a charm'."
+    },
+    {
+      "question": "How many bronze lions sit around Nelson's Column in Trafalgar Square?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "UK culture",
+      "funFact": "The lions were sculpted by Sir Edwin Landseer and added in 1867."
     }
   ]
 }

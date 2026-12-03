@@ -29,6 +29,19 @@
       "funFact": "On the summit of Everest the air pressure is so low that water boils at about 70°C."
     },
     {
+      "question": "How many hours are there in a week?",
+      "options": [
+        "148",
+        "158",
+        "168",
+        "178"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "That's 10,080 minutes."
+    },
+    {
       "question": "Which country has the largest population in the world?",
       "options": [
         "Indonesia",
@@ -55,6 +68,19 @@
       "funFact": "There was teaching at Oxford by 1096. Cambridge was founded in 1209 by scholars who left Oxford."
     },
     {
+      "question": "Which is the largest US state by area?",
+      "options": [
+        "Alaska",
+        "California",
+        "Montana",
+        "Texas"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Alaska is more than twice the size of Texas."
+    },
+    {
       "question": "Which horse won the Grand National three times?",
       "options": [
         "Desert Orchid",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "Sport",
       "funFact": "Red Rum won in 1973, 1974 and 1977, and finished second in the two years in between."
+    },
+    {
+      "question": "What is the smallest bone in the human body?",
+      "options": [
+        "Coccyx",
+        "Hyoid",
+        "Stapes",
+        "Incus"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "The stapes is about 3 mm long, one of three tiny bones in the middle ear."
     }
   ]
 }

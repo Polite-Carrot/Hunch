@@ -29,7 +29,8 @@ export const BUCKETS: { label: string; test: (r: ResultRecord) => boolean }[] = 
   { label: '100–249', test: (r) => r.chips >= 100 && r.chips < 250 },
   { label: '250–499', test: (r) => r.chips >= 250 && r.chips < 500 },
   { label: '500–999', test: (r) => r.chips >= 500 && r.chips < 1000 },
-  { label: '1000+', test: (r) => r.chips >= 1000 },
+  { label: '1k–2.5k', test: (r) => r.chips >= 1000 && r.chips < 2500 },
+  { label: '2.5k+', test: (r) => r.chips >= 2500 },
 ];
 
 const HISTORY = 'history.v1';

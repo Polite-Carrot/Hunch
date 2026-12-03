@@ -29,6 +29,19 @@
       "funFact": "EastEnders first aired in February 1985."
     },
     {
+      "question": "In which sport do you score a 'try'?",
+      "options": [
+        "Hockey",
+        "Rugby",
+        "Cricket",
+        "Football"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Sport",
+      "funFact": "In early rugby, grounding the ball didn't score points. It just earned you a 'try' at kicking a goal."
+    },
+    {
       "question": "What is the hardest natural substance?",
       "options": [
         "Quartz",
@@ -55,6 +68,19 @@
       "funFact": "He painted it in 1889, from his room at the asylum in Saint-Rémy-de-Provence."
     },
     {
+      "question": "Which planet is closest to the Sun?",
+      "options": [
+        "Earth",
+        "Mars",
+        "Mercury",
+        "Venus"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Even so, Venus is hotter, because its thick carbon dioxide atmosphere traps heat."
+    },
+    {
       "question": "Who was the first footballer to be knighted while still playing?",
       "options": [
         "Bobby Charlton",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "Sport",
       "funFact": "Sir Stanley played his last top-flight game for Stoke City in 1965, just after his 50th birthday."
+    },
+    {
+      "question": "Which of these capital cities is NOT on the River Danube?",
+      "options": [
+        "Prague",
+        "Bratislava",
+        "Vienna",
+        "Budapest"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "Prague sits on the Vltava. The Danube flows through Vienna, Bratislava, Budapest and Belgrade."
     }
   ]
 }

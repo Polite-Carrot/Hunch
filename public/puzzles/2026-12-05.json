@@ -29,6 +29,19 @@
       "funFact": "The Beatles played Liverpool's Cavern Club nearly 300 times before they found fame."
     },
     {
+      "question": "What is the largest organ of the human body?",
+      "options": [
+        "Brain",
+        "Lungs",
+        "Skin",
+        "Liver"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Your skin is always renewing itself. You shed tens of thousands of skin cells every minute."
+    },
+    {
       "question": "Which country won the first FIFA World Cup, in 1930?",
       "options": [
         "Argentina",
@@ -55,6 +68,19 @@
       "funFact": "At 5,895 m, Kilimanjaro is Africa's highest peak and the tallest free-standing mountain in the world."
     },
     {
+      "question": "Which seaside town is famous for its autumn 'Illuminations'?",
+      "options": [
+        "Scarborough",
+        "Skegness",
+        "Blackpool",
+        "Brighton"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "UK culture",
+      "funFact": "The first Illuminations, in 1879, were eight arc lamps that locals called 'artificial sunshine'."
+    },
+    {
       "question": "Which letter does not appear in the name of any US state?",
       "options": [
         "Z",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "General knowledge",
       "funFact": "J only appears once, in New Jersey. X turns up in Texas and New Mexico, and Z in Arizona."
+    },
+    {
+      "question": "What is the capital of New Zealand?",
+      "options": [
+        "Auckland",
+        "Dunedin",
+        "Christchurch",
+        "Wellington"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "Wellington is the southernmost capital city of any country in the world."
     }
   ]
 }

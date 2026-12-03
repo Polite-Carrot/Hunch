@@ -4,7 +4,7 @@ import { CLASSIC } from '../game/rules.ts';
 import { TILE_EMOJI, tileFor } from '../game/engine.ts';
 import { shareText } from '../game/share.ts';
 import { BUCKETS, type ResultRecord, type Stats } from '../data/history.ts';
-import { SHARE_URL } from '../config.ts';
+import { SITE_URL } from '../config.ts';
 import { Header, ThemeToggle } from '../components/Header.tsx';
 import { Check, Close, Flame, Share } from '../components/Icons.tsx';
 import { Countdown } from '../components/Countdown.tsx';
@@ -46,7 +46,7 @@ export function Results({ result, puzzle, stats, prevBest, fresh, onHome, onToas
   }, []);
 
   const share = async () => {
-    const text = shareText(result, CLASSIC, SHARE_URL);
+    const text = shareText(result, CLASSIC, SITE_URL);
     const out = await shareResult(text);
     if (out === 'copied') onToast('Copied to clipboard');
     else if (out === 'failed') onToast('Couldn’t share — try again');

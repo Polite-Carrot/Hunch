@@ -29,6 +29,19 @@
       "funFact": "It's on (What's the Story) Morning Glory?, one of the best-selling albums in UK history."
     },
     {
+      "question": "What colour are the stars on the US flag?",
+      "options": [
+        "Red",
+        "Gold",
+        "White",
+        "Blue"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "There are 50 stars, one per state. The 13 stripes stand for the original colonies."
+    },
+    {
       "question": "How many balls are in a standard over in cricket?",
       "options": [
         "4",
@@ -55,6 +68,19 @@
       "funFact": "Queen Victoria picked Ottawa as the capital in 1857, partly as a compromise between English- and French-speaking Canada."
     },
     {
+      "question": "Which country hosted the 2014 FIFA World Cup?",
+      "options": [
+        "South Africa",
+        "Brazil",
+        "Germany",
+        "Russia"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Sport",
+      "funFact": "Germany won the tournament, beating the hosts Brazil 7–1 in the semi-final."
+    },
+    {
       "question": "Roughly how long does moonlight take to reach Earth?",
       "options": [
         "0.1 seconds",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "Science",
       "funFact": "The Moon is about 384,400 km away on average. Sunlight takes around 8 minutes to make its longer trip."
+    },
+    {
+      "question": "What is the capital of Turkey?",
+      "options": [
+        "Izmir",
+        "Antalya",
+        "Istanbul",
+        "Ankara"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "Ankara became the capital in 1923, when Atatürk founded the Turkish Republic."
     }
   ]
 }

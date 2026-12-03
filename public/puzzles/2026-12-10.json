@@ -29,6 +29,19 @@
       "funFact": "That's 86,400 seconds."
     },
     {
+      "question": "What is the largest animal in the world?",
+      "options": [
+        "Sperm whale",
+        "Giraffe",
+        "African elephant",
+        "Blue whale"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "A blue whale's heart alone can weigh around 180 kg."
+    },
+    {
       "question": "What is the name of the Doctor's time machine in Doctor Who?",
       "options": [
         "DeLorean",
@@ -55,6 +68,19 @@
       "funFact": "In the UK, sunlight isn't strong enough to make much vitamin D from October to March."
     },
     {
+      "question": "Which Welsh singer had a 1965 number one with 'It's Not Unusual'?",
+      "options": [
+        "Duffy",
+        "Shirley Bassey",
+        "Bonnie Tyler",
+        "Tom Jones"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "UK culture",
+      "funFact": "It was Tom Jones's first UK number one."
+    },
+    {
       "question": "The famous 'Road Hole' is at which golf course?",
       "options": [
         "Carnoustie",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "Sport",
       "funFact": "It's the 17th on the Old Course. St Andrews has hosted The Open more often than any other course."
+    },
+    {
+      "question": "Lake Victoria does NOT touch which of these countries?",
+      "options": [
+        "Kenya",
+        "Uganda",
+        "Tanzania",
+        "Rwanda"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "Lake Victoria is Africa's largest lake, shared by Uganda, Kenya and Tanzania."
     }
   ]
 }

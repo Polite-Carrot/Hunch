@@ -6,7 +6,7 @@ const CARDS = [
   {
     n: '01',
     title: 'Pick your answer',
-    body: 'Five questions a day, the same for everyone. Each has four options and one right answer. They start easy and get harder.',
+    body: 'Eight questions a day, the same for everyone. Each has four options and one right answer. They start easy and get harder.',
     demo: (
       <div class="demo-tiles">
         <span>Paris</span>

@@ -29,6 +29,19 @@
       "funFact": "A popular theory says it comes from the French 'l'œuf' (the egg), because a zero looks like one."
     },
     {
+      "question": "Which is the largest country in the world by area?",
+      "options": [
+        "USA",
+        "China",
+        "Canada",
+        "Russia"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Russia stretches across 11 time zones."
+    },
+    {
       "question": "What is the longest river in the UK?",
       "options": [
         "Wye",
@@ -55,6 +68,19 @@
       "funFact": "Bond spotted a lonely teddy in a shop near Paddington station on Christmas Eve 1956. A Bear Called Paddington followed in 1958."
     },
     {
+      "question": "What is the chemical symbol for sodium?",
+      "options": [
+        "Sn",
+        "So",
+        "Na",
+        "Sd"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Na comes from 'natrium', its Latin name."
+    },
+    {
       "question": "How many bones are in a typical adult human body?",
       "options": [
         "186",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "Science",
       "funFact": "Babies are born with roughly 270 to 300 bones. Many of them fuse together as we grow."
+    },
+    {
+      "question": "What is the maximum possible break in snooker (without a free ball)?",
+      "options": [
+        "140",
+        "147",
+        "155",
+        "167"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Sport",
+      "funFact": "Ronnie O'Sullivan made one in 5 minutes 8 seconds at the 1997 World Championship, the fastest ever."
     }
   ]
 }

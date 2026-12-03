@@ -29,6 +29,19 @@
       "funFact": "Pierre de Coubertin designed the flag in 1913. Every nation's flag contains at least one of its six colours (counting the white background)."
     },
     {
+      "question": "What is the name of the bear in The Jungle Book?",
+      "options": [
+        "Baloo",
+        "Kaa",
+        "Shere Khan",
+        "Bagheera"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Books",
+      "funFact": "Rudyard Kipling published The Jungle Book in 1894."
+    },
+    {
       "question": "In the NATO phonetic alphabet, which word stands for Q?",
       "options": [
         "Quiet",
@@ -55,6 +68,19 @@
       "funFact": "The largest desert of all is Antarctica, because a desert is defined by how little rain falls, not by heat."
     },
     {
+      "question": "Which gas makes up most of Earth's atmosphere?",
+      "options": [
+        "Carbon dioxide",
+        "Argon",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "The air is about 78% nitrogen and 21% oxygen."
+    },
+    {
       "question": "Which of these was NOT one of Henry VIII's six wives?",
       "options": [
         "Catherine Parr",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "UK culture",
       "funFact": "Mary was Anne Boleyn's sister, and is said to have been Henry's mistress before he married Anne."
+    },
+    {
+      "question": "How many players does each netball team have on court?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Sport",
+      "funFact": "Each player's bib (GS, GA, C and so on) decides which areas of the court they're allowed in."
     }
   ]
 }

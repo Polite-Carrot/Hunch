@@ -29,6 +29,19 @@
       "funFact": "Bees build hexagonal cells because hexagons tile perfectly and use the least wax for the space they enclose."
     },
     {
+      "question": "How many players does each team have on the pitch in football?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Sport",
+      "funFact": "A match can't carry on if either team drops below seven players."
+    },
+    {
       "question": "What is the chemical symbol for gold?",
       "options": [
         "Go",
@@ -55,6 +68,19 @@
       "funFact": "She became Queen in February 1952. The coronation came 16 months later and was the first ever shown on television."
     },
     {
+      "question": "Marrakech is a city in which country?",
+      "options": [
+        "Tunisia",
+        "Algeria",
+        "Morocco",
+        "Egypt"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Its main square, Jemaa el-Fnaa, is famous for its storytellers, musicians and food stalls. UNESCO recognises it as cultural heritage."
+    },
+    {
       "question": "In darts, what is the highest score you can check out with three darts?",
       "options": [
         "160",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "Sport",
       "funFact": "Known as 'the Big Fish': treble 20, treble 20, bullseye."
+    },
+    {
+      "question": "Which planet spins the fastest, giving it the shortest day?",
+      "options": [
+        "Jupiter",
+        "Mars",
+        "Earth",
+        "Saturn"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "Jupiter turns once in just under 10 hours, despite being the biggest planet."
     }
   ]
 }

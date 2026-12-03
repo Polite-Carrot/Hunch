@@ -9,12 +9,13 @@ export interface Shareable {
   turns: Turn[];
 }
 
-/** Spoiler-free share text. */
+/** Spoiler-free share text, ending with a challenge and a link back to the game. */
 export function shareText(r: Shareable, rules: Rules, url: string): string {
   const head = r.bust
     ? `Hunch #${r.number} 💀 Bust on Q${r.turns.length}`
     : `Hunch #${r.number} 🎯 ${r.chips.toLocaleString('en-GB')} chips`;
-  return `${head}\n${emojiRow(r.turns, rules)}\n${url}`;
+  const dare = r.bust ? 'Think you can do better?' : 'Think you can beat me?';
+  return `${head}\n${emojiRow(r.turns, rules)}\n${dare} 👉 ${url}`;
 }
 
 export function emojiRow(turns: Turn[], rules: Rules): string {

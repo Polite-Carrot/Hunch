@@ -1,4 +1,4 @@
-import { defineConfig, type Plugin } from 'vite';
+import { defineConfig, loadEnv, type Plugin } from 'vite';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
@@ -20,7 +20,7 @@ function serviceWorker(): Plugin {
       const hash = createHash('sha256');
       const urls = new Set<string>([base]);
       for (const [file, chunk] of Object.entries(bundle)) {
-        if (file.endsWith('.map')) continue;
+        if (file.endsWith('.map') || file.startsWith('puzzles/') || file === 'robots.txt' || file === 'sitemap.xml') continue;
         urls.add(base + file);
         hash.update(chunk.type === 'chunk' ? chunk.code : chunk.source);
       }
@@ -31,7 +31,8 @@ function serviceWorker(): Plugin {
         });
       for (const p of walk('public')) {
         const rel = relative('public', p).replaceAll('\\', '/');
-        if (rel.startsWith('puzzles/')) continue; // runtime-cached per day
+        if (rel.startsWith('puzzles/')) continue; // runtime-cached per month
+        if (rel === 'og.jpg') continue; // only fetched by link-preview crawlers
         urls.add(base + rel);
         hash.update(readFileSync(p));
       }
@@ -43,6 +44,59 @@ function serviceWorker(): Plugin {
         .replace('__BASE__', JSON.stringify(base))
         .replace('__PRECACHE__', JSON.stringify([...urls].sort()));
       this.emitFile({ type: 'asset', fileName: 'sw.js', source });
+    },
+  };
+}
+
+/**
+ * Monthly puzzle packs: bundles public/puzzles/YYYY-MM-DD.json into one
+ * puzzles/YYYY-MM.json per month, so a client downloads a month in one request
+ * and has every day of it offline. Day files are kept as a fallback.
+ */
+function puzzlePacks(): Plugin {
+  const build = () => {
+    const months = new Map<string, unknown[]>();
+    for (const f of readdirSync('public/puzzles').filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort()) {
+      const month = f.slice(0, 7);
+      if (!months.has(month)) months.set(month, []);
+      months.get(month)!.push(JSON.parse(readFileSync(join('public/puzzles', f), 'utf8')));
+    }
+    return new Map([...months].map(([month, puzzles]) => [month, JSON.stringify({ month, puzzles })]));
+  };
+  return {
+    name: 'hunch-puzzle-packs',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const m = req.url?.match(/\/puzzles\/(\d{4}-\d{2})\.json(\?|$)/);
+        if (!m) return next();
+        const pack = build().get(m[1]);
+        res.statusCode = pack ? 200 : 404;
+        res.setHeader('content-type', 'application/json');
+        res.end(pack ?? '{}');
+      });
+    },
+    generateBundle() {
+      for (const [month, source] of build()) this.emitFile({ type: 'asset', fileName: `puzzles/${month}.json`, source });
+    },
+  };
+}
+
+/** robots.txt and sitemap.xml pointing at VITE_SITE_URL. */
+function seoFiles(siteUrl: string): Plugin {
+  return {
+    name: 'hunch-seo-files',
+    apply: 'build',
+    generateBundle() {
+      if (!siteUrl) return this.warn('VITE_SITE_URL not set: skipping robots.txt / sitemap.xml');
+      const today = new Date().toISOString().slice(0, 10);
+      this.emitFile({ type: 'asset', fileName: 'robots.txt', source: `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}sitemap.xml\n` });
+      this.emitFile({
+        type: 'asset',
+        fileName: 'sitemap.xml',
+        source:
+          `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+          `  <url><loc>${siteUrl}</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>\n</urlset>\n`,
+      });
     },
   };
 }
@@ -69,7 +123,7 @@ function inlineCss(): Plugin {
   };
 }
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   // Sub-path hosting (e.g. GitHub Pages project sites serve from /<repo>/). Must end in '/'.
   base: process.env.BASE_PATH || '/',
   oxc: { jsx: { runtime: 'automatic', importSource: 'preact' } },
@@ -79,5 +133,5 @@ export default defineConfig({
     modulePreload: { polyfill: false },
     reportCompressedSize: false,
   },
-  plugins: [inlineCss(), { ...serviceWorker(), enforce: 'post' }],
-});
+  plugins: [puzzlePacks(), seoFiles(loadEnv(mode, process.cwd()).VITE_SITE_URL ?? ''), inlineCss(), { ...serviceWorker(), enforce: 'post' }],
+}));

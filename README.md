@@ -1,6 +1,6 @@
 # Hunch
 
-A daily trivia game where you bet on your own confidence. Five questions a day, the same for everyone. You start with 100 chips; pick an answer, then stake on being right.
+A daily trivia game where you bet on your own confidence. Eight questions a day, the same for everyone. You start with 100 chips; pick an answer, then stake on being right.
 
 - **Stack:** Vite + TypeScript + Preact (the only runtime dependency). No UI framework, no animation library, no game engine.
 - **Platforms:** web/PWA first, wrapped with Capacitor for iOS and Android.
@@ -86,10 +86,21 @@ test/                  node:test suites
 }
 ```
 
-- Five questions per day, easy → hard. `odds` is 1 (Evens), 2 (2/1) or 3 (3/1) and must never go down through the day. The sample days use Evens, Evens, 2/1, 2/1, 3/1.
+- Eight questions per day, easy → hard. `odds` is 1 (Evens), 2 (2/1) or 3 (3/1) and must never go down through the day. The sample days use Evens ×3, 2/1 ×3, 3/1 ×2. (Hunch #1, 2026-12-03, launched with five questions and keeps them, so recaps stay correct for anyone who played it.)
 - `number` = days since `LAUNCH_DATE` + 1, so launch day is Hunch #1. `npm run validate` checks this.
 - The 14 sample days run from **2026-12-03 (#1) to 2026-12-16 (#14)**. On a day with no file, Home shows "No puzzle today".
 - The day switches at the player's **local** midnight. An open app rolls over when the countdown hits zero, or when it comes back to the foreground.
+
+### Monthly packs & the monthly refresh
+
+You write one file per day. The build bundles each month into `puzzles/YYYY-MM.json`, and the dev server generates these on the fly. The app downloads the current month in **one request**, and the service worker keeps it offline, so every day of that month works without a connection. During the last week of a month, the app also pulls down next month's pack. If a pack is missing, the app falls back to the single day file.
+
+**Monthly refresh:**
+1. Add next month's files to `public/puzzles/` (`YYYY-MM-DD.json`, 8 questions each).
+2. Run `npm run validate`. It checks every file and warns about **gaps** and when content **runs out** (any time it's under 7 days away).
+3. Push to `main`. The site redeploys, and players pick up the new pack automatically.
+
+Trade-off: a whole month of answers is now on each device, so anyone who opens the browser's devtools can read ahead. Only a backend fixes that.
 
 ## Rules (v1)
 
@@ -123,6 +134,16 @@ BASE_PATH=/Hunch/ npm run build && BASE_PATH=/Hunch/ npm run preview
 
 Pages serves files with a 10-minute cache. That's fine here, because the service worker controls caching for returning players.
 
+## SEO & sharing
+
+- **Site URL:** set `VITE_SITE_URL` in `.env` (currently the GitHub Pages URL). It's used for the share link, the canonical URL, social preview tags, `robots.txt` and `sitemap.xml`. Change it if you move to a custom domain.
+- **Share text:** ends with a challenge and a link: `Think you can beat me? 👉 <site>` (or `Think you can do better?` after a bust).
+- **Crawlable content:** `index.html` contains a static, server-visible version of the home screen hero plus a "How to play" section. The app replaces it on boot without any layout shift.
+- **Metadata:** title, description, Open Graph and Twitter cards, the `og.jpg` preview image (1200×630, regenerate with `node scripts/make-og.mjs`), and `WebApplication` structured data.
+- **Lighthouse:** SEO 100.
+- **Google Search Console:** to get indexed, add the site as a URL-prefix property, verify it (HTML-tag method: add the `<meta name="google-site-verification">` tag to `index.html`), then submit `sitemap.xml`.
+- **GitHub Pages limitation:** crawlers only read `robots.txt` at the domain root, which a project site at `/Hunch/` doesn't control. A custom domain fixes this and is better for SEO generally.
+
 ## Wrap with Capacitor (iOS & Android)
 
 `capacitor.config.json` is already in the repo (`webDir: dist`). The Capacitor packages aren't installed yet. They're only needed for native builds and add nothing to the web bundle.
@@ -140,7 +161,7 @@ Pages serves files with a 10-minute cache. That's fine here, because the service
 2. Point the app at your hosted puzzles, so new days arrive without an app-store update. Create a `.env.production.local` file containing:
 
    ```
-   VITE_PUZZLE_BASE=https://hunch.game/puzzles/
+   VITE_PUZZLE_BASE=https://polite-carrot.github.io/Hunch/puzzles/
    ```
 
    The host must send CORS headers that allow `capacitor://localhost` (iOS) and `https://localhost` (Android).

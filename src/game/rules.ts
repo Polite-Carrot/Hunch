@@ -19,7 +19,7 @@ export const CLASSIC: Rules = {
   startChips: 100,
   minStake: 10,
   bigStakeRatio: 0.5,
-  questions: 5,
+  questions: 8,
   quickStakes: [
     { label: '10', value: 'min' },
     { label: '25%', value: 0.25 },

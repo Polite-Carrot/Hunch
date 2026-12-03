@@ -21,8 +21,10 @@ for (const f of critical) {
   if (f.endsWith('.js')) js += s;
   console.log(`  ${f.padEnd(40)} ${kb(s)}`);
 }
-// The day's puzzle is fetched on load too.
-const pz = readdirSync('dist/puzzles')[0];
+// The month's puzzle pack is fetched on load too (count the biggest one).
+const pz = readdirSync('dist/puzzles')
+  .filter((f) => /^\d{4}-\d{2}\.json$/.test(f))
+  .sort((a, b) => statSync(join('dist/puzzles', b)).size - statSync(join('dist/puzzles', a)).size)[0];
 const pzs = gz(join('dist/puzzles', pz));
 total += pzs;
 console.log(`  ${('dist/puzzles/' + pz).padEnd(40)} ${kb(pzs)}`);

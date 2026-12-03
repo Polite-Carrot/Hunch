@@ -29,6 +29,19 @@
       "funFact": "The Nile and its basin take in 11 countries."
     },
     {
+      "question": "How many planets are in our solar system?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Pluto was reclassified as a dwarf planet in 2006."
+    },
+    {
       "question": "What is the Sun mostly made of?",
       "options": [
         "Oxygen",
@@ -55,6 +68,19 @@
       "funFact": "Kylian Mbappé matched him in the 2022 final. Theirs are the only hat-tricks ever scored in a men's World Cup final."
     },
     {
+      "question": "The Angel of the North stands beside which town?",
+      "options": [
+        "Newcastle",
+        "Sunderland",
+        "Durham",
+        "Gateshead"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "UK culture",
+      "funFact": "Antony Gormley's steel sculpture is 20 m tall, with wings 54 m across. It was finished in 1998."
+    },
+    {
       "question": "What is the national animal of Scotland?",
       "options": [
         "Red deer",
@@ -66,6 +92,19 @@
       "odds": 3,
       "category": "UK culture",
       "funFact": "The unicorn has been a Scottish heraldic symbol since the 1300s. It appears on the royal coat of arms opposite England's lion."
+    },
+    {
+      "question": "Which is the only bird that can fly backwards?",
+      "options": [
+        "Swift",
+        "Kingfisher",
+        "Hummingbird",
+        "Sparrowhawk"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "Hummingbirds can also hover in mid-air, beating their wings dozens of times a second."
     }
   ]
 }
