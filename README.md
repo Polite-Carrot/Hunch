@@ -109,14 +109,16 @@ test/                  node:test suites
 
 ## Deploy to GitHub Pages
 
-`.github/workflows/pages.yml` runs the tests, builds and deploys on every push to `main` (or manually from the Actions tab).
+`.github/workflows/pages.yml` runs on every push to `main`, or manually from the Actions tab. It runs the tests, builds the game, and force-pushes the compiled site to the **`gh-pages`** branch.
 
-One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+One-time setup: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `gh-pages`, folder `/ (root)`**.
 
-The site is served from `https://<owner>.github.io/<repo>/`. The workflow passes that sub-path to the build as `BASE_PATH`, so asset, puzzle, manifest and service-worker URLs all work under it. With a custom domain the base becomes `/` automatically. To build for a sub-path locally:
+Don't point Pages at `main`. That branch holds the un-built source, which browsers can't run, so you get a blank page.
+
+The site is served from `https://<owner>.github.io/<Repo>/` (the path is case-sensitive). The workflow passes that sub-path to the build as `BASE_PATH`, so asset, puzzle, manifest and service-worker URLs all work under it. With a custom domain, set `BASE_PATH: /` in the workflow. To build for a sub-path locally:
 
 ```bash
-BASE_PATH=/hunch/ npm run build && BASE_PATH=/hunch/ npm run preview
+BASE_PATH=/Hunch/ npm run build && BASE_PATH=/Hunch/ npm run preview
 ```
 
 Pages serves files with a 10-minute cache. That's fine here, because the service worker controls caching for returning players.
