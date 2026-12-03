@@ -1,0 +1,122 @@
+import type { GameState, Puzzle } from '../game/types.ts';
+import type { ResultRecord, Stats } from '../data/history.ts';
+import { CLASSIC } from '../game/rules.ts';
+import { emojiRow } from '../game/share.ts';
+import { fromKey } from '../data/date.ts';
+import { Header, ThemeToggle } from '../components/Header.tsx';
+import { ArrowRight, Chip, Flame, Help } from '../components/Icons.tsx';
+import { Countdown } from '../components/Countdown.tsx';
+
+interface Props {
+  today: string;
+  number: number;
+  puzzle: Puzzle | null | undefined; // undefined = loading
+  progress: GameState | null;
+  result: ResultRecord | null;
+  stats: Stats;
+  onPlay(): void;
+  onHowTo(): void;
+  onResults(): void;
+  onRollover(): void;
+}
+
+export function Home(p: Props) {
+  const date = fromKey(p.today).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+  return (
+    <div class="screen home">
+      <Header
+        right={
+          <>
+            <button class="icon-btn" aria-label="How to play" onClick={p.onHowTo}>
+              <Help />
+            </button>
+            <ThemeToggle />
+          </>
+        }
+      />
+      <main class="home-main">
+        <section class="hero">
+          <p class="eyebrow">{date}</p>
+          <h1 class="display">
+            Bet on what
+            <br />
+            you <em>know.</em>
+          </h1>
+          <p class="lede">Five questions. 100 chips. Stake on how sure you are — knowing what you don't know is the skill.</p>
+        </section>
+
+        <section class="card today">
+          <div class="today-head">
+            <span class="puzzle-no">Hunch #{p.number}</span>
+            {p.puzzle?.theme && <span class="pill">{p.puzzle.theme}</span>}
+            {p.stats.currentStreak > 0 && (
+              <span class="streak" title="Current streak">
+                <Flame size={16} /> {p.stats.currentStreak}
+              </span>
+            )}
+          </div>
+
+          {p.result ? (
+            <>
+              <div class="today-result">
+                <span class={'big-num' + (p.result.bust ? ' loss' : '')}>
+                  {p.result.bust ? 'Bust' : p.result.chips.toLocaleString('en-GB')}
+                </span>
+                {!p.result.bust && <span class="unit">chips</span>}
+              </div>
+              <div class="emoji-row" aria-label="Your results">
+                {emojiRow(p.result.turns, CLASSIC)}
+              </div>
+              <p class="muted next">
+                Next Hunch in <Countdown onZero={p.onRollover} />
+              </p>
+              <button class="btn btn-primary" onClick={p.onResults}>
+                See results <ArrowRight />
+              </button>
+            </>
+          ) : p.puzzle === undefined ? (
+            <div class="skeleton" aria-busy="true" />
+          ) : p.puzzle === null ? (
+            <p class="muted">No puzzle today — check back tomorrow.</p>
+          ) : (
+            <>
+              <p class="today-meta">
+                {p.progress ? (
+                  <>
+                    Q{p.progress.turns.length + 1} of {CLASSIC.questions} · <Chip size={15} class="ico-chip" />{' '}
+                    {p.progress.chips} chips
+                  </>
+                ) : (
+                  <>5 questions · about 3 minutes</>
+                )}
+              </p>
+              <button class="btn btn-primary btn-xl" onClick={p.onPlay}>
+                {p.progress ? 'Continue' : 'Play'} <ArrowRight />
+              </button>
+            </>
+          )}
+        </section>
+
+        {p.stats.played > 0 && (
+          <section class="mini-stats" aria-label="Your stats">
+            <div>
+              <b>{p.stats.played}</b>
+              <span>Played</span>
+            </div>
+            <div>
+              <b>{p.stats.winPct}%</b>
+              <span>Win</span>
+            </div>
+            <div>
+              <b>{p.stats.best.toLocaleString('en-GB')}</b>
+              <span>Best</span>
+            </div>
+          </section>
+        )}
+        <button class="link" onClick={p.onHowTo}>
+          How to play
+        </button>
+      </main>
+    </div>
+  );
+}

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-10",
+  "number": 8,
+  "questions": [
+    {
+      "question": "What is the highest mountain in the world above sea level?",
+      "options": [
+        "Kangchenjunga",
+        "Everest",
+        "K2",
+        "Kilimanjaro"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "A joint China–Nepal survey in 2020 measured Everest at 8,848.86 m."
+    },
+    {
+      "question": "How many minutes are there in a day?",
+      "options": [
+        "1,200",
+        "1,440",
+        "1,640",
+        "2,400"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "That's 86,400 seconds."
+    },
+    {
+      "question": "What is the name of the Doctor's time machine in Doctor Who?",
+      "options": [
+        "DeLorean",
+        "TARDIS",
+        "Millennium Falcon",
+        "Red Dwarf"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "UK culture",
+      "funFact": "TARDIS stands for Time And Relative Dimension In Space. Doctor Who first aired on 23 November 1963."
+    },
+    {
+      "question": "Which vitamin does your skin make when it's exposed to sunlight?",
+      "options": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "In the UK, sunlight isn't strong enough to make much vitamin D from October to March."
+    },
+    {
+      "question": "The famous 'Road Hole' is at which golf course?",
+      "options": [
+        "Carnoustie",
+        "St Andrews",
+        "Muirfield",
+        "Royal Birkdale"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Sport",
+      "funFact": "It's the 17th on the Old Course. St Andrews has hosted The Open more often than any other course."
+    }
+  ]
+}

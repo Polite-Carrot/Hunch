@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-16",
+  "number": 14,
+  "questions": [
+    {
+      "question": "How many months of the year have 28 days?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "12"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Brain teaser",
+      "funFact": "All of them! February is just the only month with no more than that (29 in a leap year)."
+    },
+    {
+      "question": "What is the longest river in Africa?",
+      "options": [
+        "Niger",
+        "Nile",
+        "Congo",
+        "Zambezi"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The Nile and its basin take in 11 countries."
+    },
+    {
+      "question": "What is the Sun mostly made of?",
+      "options": [
+        "Oxygen",
+        "Helium",
+        "Carbon",
+        "Hydrogen"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Every second, the Sun fuses around 600 million tonnes of hydrogen into helium."
+    },
+    {
+      "question": "Who scored a hat-trick in the 1966 World Cup final?",
+      "options": [
+        "Bobby Charlton",
+        "Martin Peters",
+        "Roger Hunt",
+        "Geoff Hurst"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Sport",
+      "funFact": "Kylian Mbappé matched him in the 2022 final. Theirs are the only hat-tricks ever scored in a men's World Cup final."
+    },
+    {
+      "question": "What is the national animal of Scotland?",
+      "options": [
+        "Red deer",
+        "Unicorn",
+        "Golden eagle",
+        "Highland cow"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "UK culture",
+      "funFact": "The unicorn has been a Scottish heraldic symbol since the 1300s. It appears on the royal coat of arms opposite England's lion."
+    }
+  ]
+}

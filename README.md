@@ -1,0 +1,194 @@
+# Hunch
+
+A daily trivia game where you bet on your own confidence. Five questions a day, the same for everyone. You start with 100 chips; pick an answer, then stake on being right.
+
+- **Stack:** Vite + TypeScript + Preact (the only runtime dependency). No UI framework, no animation library, no game engine.
+- **Platforms:** web/PWA first, wrapped with Capacitor for iOS and Android.
+- **Backend:** none in v1. Puzzles are static JSON; stats live in `localStorage` behind a swappable storage interface.
+
+## Run it
+
+Needs Node ≥ 22.18 (the tests use Node's built-in TypeScript type-stripping).
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+Open http://localhost:5173. In dev you can time-travel to any puzzle day with `?date=2026-12-09` (dev builds only).
+
+| Script | What it does |
+|---|---|
+| `npm run dev` | Dev server with HMR |
+| `npm run build` | Validate puzzles → typecheck → production build → size report (fails if over budget) |
+| `npm run preview` | Serve the production build locally (service worker active) |
+| `npm test` | Engine, share-card, stats and date tests (`node:test`, no test framework) |
+| `npm run validate` | Check every puzzle file against the schema and the easy→hard odds rule |
+| `npm run size` | Gzip size report for `dist/` against the budget |
+
+To clear your progress while testing, run `localStorage.clear()` in the console.
+
+## Project layout
+
+```
+src/
+  config.ts            LAUNCH_DATE (puzzle #1) and share URL
+  game/                Pure game logic — no DOM, no storage
+    types.ts           Puzzle / Question / GameState / Turn
+    rules.ts           Rule sets ("modes"): start chips, min stake, big-bet ratio, quick stakes
+    engine.ts          newGame, lockIn, stake clamping, emoji tile classification
+    share.ts           Spoiler-free share text
+  data/
+    storage.ts         Async KV interface + localStorage implementation (swap for a backend)
+    history.ts         Results, in-progress game, stats & streaks
+    puzzles.ts         PuzzleSource interface + static-JSON implementation
+    date.ts            Local-midnight date keys, puzzle numbering, countdown
+  services/            Haptics, share sheet/clipboard, motion helpers, theme
+  components/          Header, icons (inline SVG), count-up hook, countdown, burst, toast
+  screens/             Home, HowTo, Game (question + stake + reveal), Results
+  app.tsx              Routing/state for the day
+sw/sw.js               Service worker template (precache list injected at build)
+public/puzzles/        One JSON file per day
+scripts/               Puzzle validator, size report, icon renderer
+test/                  node:test suites
+```
+
+### Built to extend
+
+- **Backend / accounts:** `KV` (storage) and `PuzzleSource` are async interfaces. A network-backed implementation drops in without touching screens. `ResultRecord` is already the payload you'd POST.
+- **Friend leagues:** results are self-contained records (date, mode, chips, per-turn stakes), ready to submit and compare.
+- **"% of players got this right":** add an optional stats source next to `PuzzleSource` and render it in the reveal sheet. The reveal already has a slot (the fun-fact line).
+- **Themed days:** puzzles take an optional `theme` string, already shown as a pill on Home.
+- **Extra game modes:** add a `Rules` entry in `game/rules.ts`. History, progress and stats are already keyed by `mode`.
+
+## Puzzles
+
+`public/puzzles/YYYY-MM-DD.json`:
+
+```json
+{
+  "date": "2026-12-03",
+  "number": 1,
+  "theme": "optional",
+  "questions": [
+    {
+      "question": "What is the capital of Australia?",
+      "options": ["Sydney", "Canberra", "Melbourne", "Perth"],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Canberra was purpose-built as a compromise…"
+    }
+  ]
+}
+```
+
+- Five questions per day, easy → hard. `odds` is 1 (Evens), 2 (2/1) or 3 (3/1) and must never go down through the day. The sample days use Evens, Evens, 2/1, 2/1, 3/1.
+- `number` = days since `LAUNCH_DATE` + 1, so launch day is Hunch #1. `npm run validate` checks this.
+- The 14 sample days run from **2026-12-03 (#1) to 2026-12-16 (#14)**. On a day with no file, Home shows "No puzzle today".
+- The day switches at the player's **local** midnight. An open app rolls over when the countdown hits zero, or when it comes back to the foreground.
+
+## Rules (v1)
+
+- Start with 100 chips. Minimum stake is 10, maximum is your whole stack. With fewer than 10 chips left you must go all in.
+- Right: win stake × odds. Wrong: lose the stake. At 0 chips you're bust and the game ends.
+- Share emoji: 🟢 right · 🔥 right with a stake ≥ 50% of your stack · 🟡 right at the minimum stake · 🔴 wrong · 💀 wrong with a stake ≥ 50%.
+- Statistics: a **win** means finishing above 100 chips. The **streak** counts consecutive days played.
+- One play per day. Progress is saved after every lock-in, so a refresh resumes the game instead of letting you replay a question.
+
+## PWA
+
+`npm run build` writes `dist/sw.js` with a precache list of every built asset plus the icons and manifest. Its version hash changes whenever any of them change.
+
+- The app shell is cache-first, so it works offline once loaded. A new deploy installs in the background and is used on the next launch.
+- Puzzles are cache-first and refreshed in the background. After loading, the app prefetches **tomorrow's** puzzle in idle time, so the next day also works offline.
+- The manifest includes SVG, 192 and 512 PNG, maskable and Apple touch icons. To regenerate the PNGs after changing `public/icons/icon.svg`, run `node scripts/make-icons.mjs` (needs Playwright).
+
+## Wrap with Capacitor (iOS & Android)
+
+`capacitor.config.json` is already in the repo (`webDir: dist`). The Capacitor packages aren't installed yet. They're only needed for native builds and add nothing to the web bundle.
+
+1. Install Capacitor and the two plugins the app uses:
+
+   ```bash
+   npm i @capacitor/core @capacitor/haptics @capacitor/share
+   ```
+
+   ```bash
+   npm i -D @capacitor/cli @capacitor/ios @capacitor/android
+   ```
+
+2. Point the app at your hosted puzzles, so new days arrive without an app-store update. Create a `.env.production.local` file containing:
+
+   ```
+   VITE_PUZZLE_BASE=https://hunch.game/puzzles/
+   ```
+
+   The host must send CORS headers that allow `capacitor://localhost` (iOS) and `https://localhost` (Android).
+
+3. Build and add the platforms:
+
+   ```bash
+   npm run build
+   ```
+
+   ```bash
+   npx cap add ios
+   ```
+
+   ```bash
+   npx cap add android
+   ```
+
+4. After each web build, sync and open the native project:
+
+   ```bash
+   npm run build && npx cap sync
+   ```
+
+   ```bash
+   npx cap open ios
+   ```
+
+   ```bash
+   npx cap open android
+   ```
+
+**How native features hook in:** the app never imports `@capacitor/*`. It reads `window.Capacitor.Plugins` at runtime (`src/services/native.ts`), so the web bundle has zero Capacitor code. In the native app you get Haptics (a tick on slider detents and answer picks, impact on lock-in, success/error on reveal) and the native Share sheet. On the web, haptics fall back to `navigator.vibrate` (Android only) and sharing falls back to the Web Share API on touch devices, or clipboard plus a toast on desktop. The service worker is skipped inside the native shell.
+
+## Performance
+
+Budget: initial JS < 60 KB gz, first load < 150 KB, Lighthouse mobile ≥ 95.
+
+**Achieved (production build, gzip):**
+
+| | Size |
+|---|---|
+| `index.html` (CSS inlined) | 5.0 KB |
+| App JS (Preact + hooks + app) | 14.3 KB |
+| Today's puzzle JSON | 0.8 KB |
+| **First load total** | **≈ 20 KB** |
+| `sw.js` (after load, off the critical path) | 2 KB |
+
+Lighthouse 12 on the mobile preset (simulated slow 4G, 4× CPU throttle) against `npm run preview`: **Performance 100, Accessibility 100, Best Practices 100**. FCP 0.9 s, LCP 1.4 s, TBT 10 ms, CLS 0. Real devices will vary, but there's a lot of headroom.
+
+How it stays small:
+- System font stack (`ui-rounded` / SF Pro Rounded on Apple, Roboto/Segoe elsewhere) instead of a webfont. This saves around 25–40 KB and avoids a font swap.
+- No images on the critical path: every icon is inline SVG.
+- CSS is inlined into the HTML (one fewer render-blocking request).
+- Animations use transform/opacity via CSS and the Web Animations API, and are all switched off under `prefers-reduced-motion`.
+- Everything for the day (today's puzzle, history, any in-progress game) loads up front, so there are no spinners mid-game.
+
+**Risks to the budget:**
+1. **A custom webfont.** A subset variable font is about 25–40 KB woff2. That's still within budget, but it would be the biggest single asset. If you add one, subset it to Latin, preload it and use `font-display: swap`.
+2. **Capacitor imports in the web bundle.** Importing `@capacitor/core` and the plugins directly adds roughly 5–8 KB gz. The global-bridge pattern above avoids this, so keep it.
+3. **Analytics / crash reporting SDKs.** These are the usual way budgets get blown, often 30–100 KB. Load them after the first interaction, or use a tiny beacon.
+4. **Images in questions.** Picture rounds should lazy-load each image *during the previous question*, so the reveal never waits on the network.
+5. **Rendering library drift.** Preact is about 5 KB gz. Moving to React would add roughly 40 KB.
+
+**Known v1 trade-offs:**
+- With no backend, answers sit in public JSON, and tomorrow's file is prefetched. Anyone who opens devtools can peek. Fixing that needs a server, which is coming anyway with leagues.
+- Stats live on the device only (localStorage), so clearing site data resets them.

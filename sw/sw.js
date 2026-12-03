@@ -1,0 +1,55 @@
+/* Hunch service worker — generated at build (see vite.config.ts). */
+const VERSION = '__VERSION__';
+const SHELL = `hunch-shell-${VERSION}`;
+const PUZZLES = 'hunch-puzzles-v1';
+const PRECACHE = __PRECACHE__;
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(caches.open(SHELL).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches
+      .keys()
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('hunch-shell-') && k !== SHELL).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim()),
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+
+  // Daily puzzles: cache-first, refreshed in the background. The app prefetches
+  // tomorrow's file, so the next day's puzzle is available offline.
+  if (url.pathname.startsWith('/puzzles/')) {
+    event.respondWith(
+      caches.open(PUZZLES).then(async (cache) => {
+        const cached = await cache.match(req, { ignoreSearch: true, ignoreVary: true });
+        const network = fetch(req)
+          .then((res) => {
+            if (res.ok) cache.put(url.pathname, res.clone());
+            return res;
+          })
+          .catch(() => cached || Response.error());
+        if (cached) {
+          event.waitUntil(network.catch(() => {}));
+          return cached;
+        }
+        return network;
+      }),
+    );
+    return;
+  }
+
+  // App shell: navigations are served index.html from cache (instant, offline);
+  // a new deploy installs a new worker and is picked up on the next launch.
+  if (req.mode === 'navigate') {
+    event.respondWith(caches.match('/', { ignoreVary: true }).then((hit) => hit || fetch(req)));
+    return;
+  }
+  event.respondWith(caches.match(req, { ignoreVary: true }).then((hit) => hit || fetch(req)));
+});

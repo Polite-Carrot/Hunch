@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-08",
+  "number": 6,
+  "questions": [
+    {
+      "question": "Which Hogwarts house is Harry Potter sorted into?",
+      "options": [
+        "Hufflepuff",
+        "Gryffindor",
+        "Ravenclaw",
+        "Slytherin"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "UK culture",
+      "funFact": "The Sorting Hat almost put Harry in Slytherin, until he asked it not to."
+    },
+    {
+      "question": "How many legs does a spider have?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Spiders aren't insects, which have six legs. They're arachnids, like scorpions and ticks."
+    },
+    {
+      "question": "What is the smallest country in the world by area?",
+      "options": [
+        "Monaco",
+        "Liechtenstein",
+        "Vatican City",
+        "San Marino"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Vatican City covers about 0.44 km², less than half a square kilometre."
+    },
+    {
+      "question": "How many pieces does each player start with in chess?",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Games",
+      "funFact": "Eight pawns, two rooks, two knights, two bishops, a queen and a king."
+    },
+    {
+      "question": "Which country has won the most men's Rugby World Cups?",
+      "options": [
+        "New Zealand",
+        "England",
+        "South Africa",
+        "Australia"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Sport",
+      "funFact": "South Africa have won four (1995, 2007, 2019 and 2023), including back-to-back titles in the last two."
+    }
+  ]
+}

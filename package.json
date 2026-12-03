@@ -1,0 +1,27 @@
+{
+  "name": "hunch",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Hunch — a daily trivia game where you bet on your own confidence.",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate && tsc --noEmit && vite build && node scripts/size-report.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "validate": "node scripts/validate-puzzles.mjs",
+    "test": "node --test \"test/*.test.ts\"",
+    "size": "node scripts/size-report.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

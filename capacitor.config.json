@@ -1,0 +1,9 @@
+{
+  "appId": "game.hunch.app",
+  "appName": "Hunch",
+  "webDir": "dist",
+  "backgroundColor": "#0b0c14",
+  "plugins": {
+    "SplashScreen": { "launchAutoHide": true, "backgroundColor": "#0b0c14" }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-05",
+  "number": 3,
+  "questions": [
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": [
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Mars"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Mars gets its colour from iron oxide (rust) in its dust and rocks."
+    },
+    {
+      "question": "Which city did The Beatles come from?",
+      "options": [
+        "Liverpool",
+        "Leeds",
+        "Manchester",
+        "Birmingham"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "UK culture",
+      "funFact": "The Beatles played Liverpool's Cavern Club nearly 300 times before they found fame."
+    },
+    {
+      "question": "Which country won the first FIFA World Cup, in 1930?",
+      "options": [
+        "Argentina",
+        "Italy",
+        "Uruguay",
+        "Brazil"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Sport",
+      "funFact": "Uruguay hosted the tournament too, and beat their neighbours Argentina 4–2 in the final."
+    },
+    {
+      "question": "Mount Kilimanjaro is in which country?",
+      "options": [
+        "Kenya",
+        "Uganda",
+        "Ethiopia",
+        "Tanzania"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "At 5,895 m, Kilimanjaro is Africa's highest peak and the tallest free-standing mountain in the world."
+    },
+    {
+      "question": "Which letter does not appear in the name of any US state?",
+      "options": [
+        "Z",
+        "X",
+        "Q",
+        "J"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "J only appears once, in New Jersey. X turns up in Texas and New Mexico, and Z in Arizona."
+    }
+  ]
+}

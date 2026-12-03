@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-04",
+  "number": 2,
+  "questions": [
+    {
+      "question": "How many days are there in a leap year?",
+      "options": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "The next leap day is 29 February 2028."
+    },
+    {
+      "question": "In tennis, what is a score of zero called?",
+      "options": [
+        "Zip",
+        "Duck",
+        "Love",
+        "Nil"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Sport",
+      "funFact": "A popular theory says it comes from the French 'l'œuf' (the egg), because a zero looks like one."
+    },
+    {
+      "question": "What is the longest river in the UK?",
+      "options": [
+        "Wye",
+        "Severn",
+        "Thames",
+        "Trent"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "The Severn runs about 220 miles (354 km) from its source on Plynlimon in mid-Wales to the Bristol Channel."
+    },
+    {
+      "question": "Who wrote the first Paddington Bear book?",
+      "options": [
+        "A. A. Milne",
+        "Roald Dahl",
+        "Michael Bond",
+        "Beatrix Potter"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "UK culture",
+      "funFact": "Bond spotted a lonely teddy in a shop near Paddington station on Christmas Eve 1956. A Bear Called Paddington followed in 1958."
+    },
+    {
+      "question": "How many bones are in a typical adult human body?",
+      "options": [
+        "186",
+        "206",
+        "226",
+        "256"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "Babies are born with roughly 270 to 300 bones. Many of them fuse together as we grow."
+    }
+  ]
+}

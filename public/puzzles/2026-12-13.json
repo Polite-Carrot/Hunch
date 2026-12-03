@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-13",
+  "number": 11,
+  "questions": [
+    {
+      "question": "How many strings does a standard guitar have?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Music",
+      "funFact": "Most bass guitars have four strings, tuned an octave below a guitar's lowest four."
+    },
+    {
+      "question": "At what temperature does water boil at sea level, in Celsius?",
+      "options": [
+        "90°C",
+        "100°C",
+        "110°C",
+        "120°C"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "On the summit of Everest the air pressure is so low that water boils at about 70°C."
+    },
+    {
+      "question": "Which country has the largest population in the world?",
+      "options": [
+        "Indonesia",
+        "China",
+        "India",
+        "USA"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "UN estimates show India overtook China as the most populous country in 2023."
+    },
+    {
+      "question": "What is the oldest university in the English-speaking world?",
+      "options": [
+        "Oxford",
+        "Cambridge",
+        "Edinburgh",
+        "St Andrews"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "UK culture",
+      "funFact": "There was teaching at Oxford by 1096. Cambridge was founded in 1209 by scholars who left Oxford."
+    },
+    {
+      "question": "Which horse won the Grand National three times?",
+      "options": [
+        "Desert Orchid",
+        "Red Rum",
+        "Shergar",
+        "Arkle"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Sport",
+      "funFact": "Red Rum won in 1973, 1974 and 1977, and finished second in the two years in between."
+    }
+  ]
+}
