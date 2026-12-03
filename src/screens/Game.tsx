@@ -5,6 +5,7 @@ import { clampStake, lockIn, minStake, payout, quickStake, tileFor } from '../ga
 import { Header } from '../components/Header.tsx';
 import { ArrowRight, Check, Close } from '../components/Icons.tsx';
 import { ChipStack, discsFor, potDiscs } from '../components/ChipStack.tsx';
+import { pushPot, PUSH_MS } from '../components/dealerArm.ts';
 import { useCountUp } from '../components/useCountUp.ts';
 import { Burst } from '../components/Burst.tsx';
 import { animate, EASE_OUT, reducedMotion } from '../services/motion.ts';
@@ -92,58 +93,38 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
     setPhase('locking');
   };
 
-  // Push the pot: fly the chips from the stake panel onto the chosen answer.
-  // A fixed-position ghost does the flight so the scrolling question area can't clip it.
+  // The dealer's arm pushes the pot from the stake panel onto the chosen answer.
   useLayoutEffect(() => {
     if (phase !== 'locking') return;
     const el = tilePot.current;
     const from = potFrom.current;
     if (!el || !from || reducedMotion() || !el.animate) return;
-    const to = el.getBoundingClientRect();
-    const ghost = el.cloneNode(true) as HTMLElement;
-    ghost.classList.add('pot-ghost');
-    Object.assign(ghost.style, { left: `${to.left}px`, top: `${to.top}px` });
-    document.body.appendChild(ghost);
-    el.style.visibility = 'hidden';
-    const dx = from.right - to.right; // align right edges: the pot sits right-aligned in both places
-    const dy = from.bottom - to.bottom;
-    const s = from.width / to.width || 1; // chip width ratio (stack heights differ)
-    const flight = ghost.animate(
-      [
-        { transform: `translate(${dx}px, ${dy}px) scale(${s})` },
-        { transform: `translate(${dx * 0.4}px, ${Math.min(dy * 0.4, 0) - 56}px) scale(${(s + 1) / 2 + 0.1})`, offset: 0.55 },
-        { transform: 'none' },
-      ],
-      { duration: 560, easing: 'cubic-bezier(.3,.7,.25,1)' },
-    );
-    const land = () => {
-      ghost.remove();
-      el.style.visibility = '';
-    };
-    flight.onfinish = () => {
-      land();
-      haptics.tick();
-      animate(tiles.current[pick ?? 0], [{ transform: 'scale(1)' }, { transform: 'scale(.97)' }, { transform: 'scale(1)' }], {
-        duration: 240,
+    let live = true;
+    pushPot(el, from, () => haptics.tick()).then(() => {
+      if (!live) return;
+      haptics.impact();
+      animate(tiles.current[pick ?? 0], [{ transform: 'scale(1)' }, { transform: 'scale(.96)' }, { transform: 'scale(1)' }], {
+        duration: 260,
         easing: EASE_OUT,
       });
-    };
+    });
     return () => {
-      flight.cancel();
-      land();
+      live = false;
+      document.querySelector('.arm-layer')?.remove();
+      el.style.visibility = '';
     };
   }, [phase]);
 
   // Dramatic beat (after the pot lands), then reveal.
   useEffect(() => {
     if (phase !== 'locking') return;
-    const id = setTimeout(() => setPhase('reveal'), reducedMotion() ? 150 : 1050);
+    const id = setTimeout(() => setPhase('reveal'), reducedMotion() ? 150 : PUSH_MS + 350);
     return () => clearTimeout(id);
   }, [phase]);
 
   useEffect(() => {
     if (phase !== 'reveal' || !turn) return;
-    const flip = [{ transform: 'rotateX(0)' }, { transform: 'rotateX(90deg)', offset: 0.45 }, { transform: 'rotateX(0)' }];
+    const flip = [{ transform: 'rotateY(0)' }, { transform: 'rotateY(90deg)', offset: 0.45 }, { transform: 'rotateY(0)' }];
     animate(tiles.current[turn.pick], flip, { duration: 520, easing: 'ease-in-out' });
     if (!turn.correct) animate(tiles.current[q.correctIndex], flip, { duration: 520, delay: 220, easing: 'ease-in-out' });
     animate(counter.current, [{ transform: 'scale(1)' }, { transform: 'scale(1.12)' }, { transform: 'scale(1)' }], {
@@ -254,26 +235,30 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
                 disabled={phase !== 'pick'}
                 onClick={() => choose(i)}
               >
-                <span class="letter">{LETTERS[i]}</span>
+                <span class="tile-top">
+                  <span class="letter">{LETTERS[i]}</span>
+                  {phase === 'reveal' && i === q.correctIndex && (
+                    <span class="mark ok">
+                      <Check size={16} />
+                    </span>
+                  )}
+                  {phase === 'reveal' && i === turn?.pick && !turn.correct && (
+                    <span class="mark bad">
+                      <Close size={16} />
+                    </span>
+                  )}
+                </span>
                 <span class="opt">{opt}</span>
-                {turn && turn.pick === i && (
-                  <ChipStack
-                    n={potN}
-                    max={Math.max(potN, 1)}
-                    class={'stack-tile pot-tone' + (phase === 'reveal' ? (turn.correct ? ' won' : ' lost') : '')}
-                    innerRef={tilePot}
-                  />
-                )}
-                {phase === 'reveal' && i === q.correctIndex && (
-                  <span class="mark ok">
-                    <Check size={18} />
-                  </span>
-                )}
-                {phase === 'reveal' && i === turn?.pick && !turn.correct && (
-                  <span class="mark bad">
-                    <Close size={18} />
-                  </span>
-                )}
+                <span class="spot" aria-hidden="true">
+                  {turn && turn.pick === i && (
+                    <ChipStack
+                      n={potN}
+                      max={Math.max(potN, 1)}
+                      class={'stack-tile pot-tone' + (phase === 'reveal' ? (turn.correct ? ' won' : ' lost') : '')}
+                      innerRef={tilePot}
+                    />
+                  )}
+                </span>
               </button>
             ))}
           </div>

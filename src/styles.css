@@ -620,17 +620,20 @@ p {
 }
 .tiles {
   display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 10px;
-  perspective: 800px;
+  perspective: 900px;
 }
+/* Answers are betting squares: letter top-left, answer, a chip spot bottom-right. */
 .tile {
   position: relative;
   isolation: isolate;
   display: flex;
-  align-items: center;
-  gap: 14px;
-  min-height: 60px;
-  padding: 12px 14px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 132px;
+  padding: 12px 12px 46px;
   text-align: left;
   border-radius: var(--r);
   background: var(--surface);
@@ -705,13 +708,38 @@ p {
   background: var(--text);
   color: var(--bg);
 }
+.tile-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
 .opt {
-  flex: 1;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+.spot {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 50px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px dashed var(--line-strong);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+.spot .stack {
+  margin-bottom: 4px;
+}
+.tile.picked .spot {
+  border-color: var(--accent);
 }
 .mark {
   flex: none;
-  width: 30px;
-  height: 30px;
+  width: 26px;
+  height: 26px;
   display: grid;
   place-items: center;
   border-radius: 50%;
@@ -1010,7 +1038,6 @@ p {
   --dw: 34px;
   --dh: 12px;
   --step: 3.4px;
-  margin-left: 4px;
 }
 .stack-tile .disc,
 .pot-ghost .disc {
@@ -1021,7 +1048,7 @@ p {
   z-index: 20;
   margin: 0;
   pointer-events: none;
-  transform-origin: 100% 100%;
+  transform-origin: 50% 100%;
   filter: drop-shadow(0 10px 12px rgb(0 0 0 / 0.35));
 }
 .stack-tile.won {
@@ -1241,9 +1268,18 @@ p {
     margin-bottom: 14px;
   }
   .tile {
-    min-height: 50px;
-    padding: 9px 12px;
-    font-size: 16px;
+    min-height: 92px;
+    padding: 9px 9px 34px;
+    gap: 6px;
+    font-size: 15px;
+  }
+  .letter {
+    width: 28px;
+    height: 28px;
+  }
+  .spot {
+    right: 8px;
+    bottom: 8px;
   }
   .tiles {
     gap: 8px;
@@ -1296,4 +1332,48 @@ p {
     transition-delay: 0s !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ───────────────────────── Dealer's arm ───────────────────────── */
+.arm-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+  overflow: hidden;
+}
+.arm {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 70px;
+  transform-origin: 35px 0;
+  filter: drop-shadow(0 12px 16px rgb(0 0 0 / 0.45));
+  will-change: transform;
+}
+.arm svg {
+  display: block;
+}
+.arm-sleeve {
+  fill: #23273a;
+  stroke: rgb(255 255 255 / 0.12);
+  stroke-width: 1.5;
+}
+.arm-cuff {
+  fill: #f4f5f9;
+  stroke: rgb(0 0 0 / 0.12);
+}
+.arm-glove rect {
+  fill: #fbfbfd;
+  stroke: #c9ccd8;
+  stroke-width: 1.4;
+}
+.arm-stitch {
+  fill: none;
+  stroke: #d0d3de;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+[data-theme='light'] .arm-sleeve {
+  fill: #14161f;
 }
