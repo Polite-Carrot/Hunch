@@ -3,7 +3,8 @@ import type { GameState, Puzzle } from '../game/types.ts';
 import type { Rules } from '../game/rules.ts';
 import { clampStake, lockIn, minStake, payout, quickStake, tileFor } from '../game/engine.ts';
 import { Header } from '../components/Header.tsx';
-import { ArrowRight, Check, Chip, Close } from '../components/Icons.tsx';
+import { ArrowRight, Check, Close } from '../components/Icons.tsx';
+import { ChipStack, discsFor, potDiscs } from '../components/ChipStack.tsx';
 import { useCountUp } from '../components/useCountUp.ts';
 import { Burst } from '../components/Burst.tsx';
 import { animate, EASE_OUT, reducedMotion } from '../services/motion.ts';
@@ -45,6 +46,18 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
   const body = useRef<HTMLDivElement>(null);
   const tiles = useRef<(HTMLButtonElement | null)[]>([]);
   const counter = useRef<HTMLDivElement>(null);
+  const pot = useRef<HTMLSpanElement>(null);
+  const tilePot = useRef<HTMLSpanElement>(null);
+  const potFrom = useRef<DOMRect | null>(null);
+
+  // Chips as discs: a fixed number of discs for this question is split between
+  // the player's stack (header) and the pot, so staking visibly moves chips across.
+  const MAX_DISCS = 10;
+  const base = turn ? turn.before : state.chips;
+  const totalDiscs = discsFor(base, MAX_DISCS);
+  const potN = potDiscs(turn ? turn.stake : stake, base, totalDiscs);
+  const stackN =
+    phase === 'reveal' ? discsFor(state.chips, MAX_DISCS) : phase === 'locking' || pick !== null ? totalDiscs - potN : totalDiscs;
 
   // Slide each new question in.
   useLayoutEffect(() => {
@@ -64,24 +77,67 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
   const setStakeTicked = (v: number) => {
     const next = clampStake(v, state.chips, rules);
     // A haptic tick for every 5% of the stack moved, like detents on a dial.
-    const bucket = (n: number) => Math.floor((n / state.chips) * 20);
-    if (bucket(next) !== bucket(stake)) haptics.tick();
+    // One haptic click per chip that moves between the stack and the pot.
+    if (potDiscs(next, state.chips, totalDiscs) !== potDiscs(stake, state.chips, totalDiscs)) haptics.tick();
     setStake(next);
   };
 
   const lock = () => {
     if (pick === null || phase !== 'pick') return;
     const next = lockIn(state, puzzle, rules, pick, stake);
+    potFrom.current = pot.current?.getBoundingClientRect() ?? null;
     haptics.impact();
     onSave(next);
     setState(next);
     setPhase('locking');
   };
 
-  // Dramatic beat, then reveal.
+  // Push the pot: fly the chips from the stake panel onto the chosen answer.
+  // A fixed-position ghost does the flight so the scrolling question area can't clip it.
+  useLayoutEffect(() => {
+    if (phase !== 'locking') return;
+    const el = tilePot.current;
+    const from = potFrom.current;
+    if (!el || !from || reducedMotion() || !el.animate) return;
+    const to = el.getBoundingClientRect();
+    const ghost = el.cloneNode(true) as HTMLElement;
+    ghost.classList.add('pot-ghost');
+    Object.assign(ghost.style, { left: `${to.left}px`, top: `${to.top}px` });
+    document.body.appendChild(ghost);
+    el.style.visibility = 'hidden';
+    const dx = from.right - to.right; // align right edges: the pot sits right-aligned in both places
+    const dy = from.bottom - to.bottom;
+    const s = from.width / to.width || 1; // chip width ratio (stack heights differ)
+    const flight = ghost.animate(
+      [
+        { transform: `translate(${dx}px, ${dy}px) scale(${s})` },
+        { transform: `translate(${dx * 0.4}px, ${Math.min(dy * 0.4, 0) - 56}px) scale(${(s + 1) / 2 + 0.1})`, offset: 0.55 },
+        { transform: 'none' },
+      ],
+      { duration: 560, easing: 'cubic-bezier(.3,.7,.25,1)' },
+    );
+    const land = () => {
+      ghost.remove();
+      el.style.visibility = '';
+    };
+    flight.onfinish = () => {
+      land();
+      haptics.tick();
+      animate(tiles.current[pick ?? 0], [{ transform: 'scale(1)' }, { transform: 'scale(.97)' }, { transform: 'scale(1)' }], {
+        duration: 240,
+        easing: EASE_OUT,
+      });
+    };
+    return () => {
+      flight.cancel();
+      land();
+    };
+  }, [phase]);
+
+  // Dramatic beat (after the pot lands), then reveal.
   useEffect(() => {
     if (phase !== 'locking') return;
-    const id = setTimeout(() => setPhase('reveal'), reducedMotion() ? 150 : 700);
+    const id = setTimeout(() => setPhase('reveal'), reducedMotion() ? 150 : 1050);
     return () => clearTimeout(id);
   }, [phase]);
 
@@ -153,7 +209,7 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
         }
         right={
           <div class="counter" ref={counter} aria-live="polite" aria-label={`${displayChips} chips`}>
-            <Chip size={20} class="ico-chip" />
+            <ChipStack n={stackN} max={MAX_DISCS} class="stack-sm" />
             <span class="counter-n">{fmt(shown)}</span>
             {phase === 'reveal' && turn && (
               <span key={qIndex} class={'delta ' + (turn.correct ? 'up' : 'down')}>
@@ -200,6 +256,14 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
               >
                 <span class="letter">{LETTERS[i]}</span>
                 <span class="opt">{opt}</span>
+                {turn && turn.pick === i && (
+                  <ChipStack
+                    n={potN}
+                    max={Math.max(potN, 1)}
+                    class={'stack-tile pot-tone' + (phase === 'reveal' ? (turn.correct ? ' won' : ' lost') : '')}
+                    innerRef={tilePot}
+                  />
+                )}
                 {phase === 'reveal' && i === q.correctIndex && (
                   <span class="mark ok">
                     <Check size={18} />
@@ -229,6 +293,7 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
                   <span class="unit">{stake === state.chips ? 'all in' : 'chips'}</span>
                 </div>
               </div>
+              <ChipStack n={potN} max={MAX_DISCS} class="stack-pot pot-tone" innerRef={pot} />
               <div class="to-win">
                 <span class="label">To win</span>
                 <b>+{fmt(payout(stake, q.odds))}</b>

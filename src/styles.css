@@ -477,7 +477,7 @@ p {
   display: flex;
   align-items: center;
   gap: 7px;
-  padding: 8px 16px 8px 12px;
+  padding: 6px 16px 6px 12px;
   border-radius: 99px;
   background: var(--surface);
   border: 1px solid var(--line);
@@ -927,6 +927,119 @@ p {
   border-radius: 50%;
   width: 7px;
   height: 7px;
+}
+
+/* ───────────────────────── Chips ───────────────────────── */
+/* Side-on discs: elliptical top face, darker rim band with edge spots. */
+:root {
+  --chip-face: #eceef5;
+  --chip-rim: #8e93ab;
+  --chip-spot: rgb(255 255 255 / 0.75);
+  --pot-face: #c4f542;
+  --pot-rim: #6f9419;
+}
+[data-theme='light'] {
+  --chip-face: #3a3e4f;
+  --chip-rim: #151722;
+  --chip-spot: rgb(255 255 255 / 0.45);
+  --pot-rim: #5d7f10;
+}
+.stack {
+  --dw: 30px;
+  --dh: 11px;
+  --step: 4px;
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: var(--dw);
+  height: calc(var(--dh) + (var(--max) - 1) * var(--step));
+}
+.disc {
+  position: absolute;
+  left: 0;
+  bottom: calc(var(--i) * var(--step));
+  width: var(--dw);
+  height: var(--dh);
+  border-radius: 50%;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 18%, var(--chip-spot) 18% 26%) bottom / 100% 38% no-repeat,
+    var(--chip-rim);
+  box-shadow: 0 1px 1px rgb(0 0 0 / 0.35);
+  animation: disc-drop 0.22s var(--ease) backwards;
+}
+.disc::before {
+  /* the top face */
+  content: '';
+  position: absolute;
+  inset: 0 0 34% 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(closest-side, transparent 52%, rgb(0 0 0 / 0.16) 54% 64%, transparent 66%),
+    var(--chip-face);
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.1);
+}
+.pot-tone .disc {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 18%, rgb(255 255 255 / 0.6) 18% 26%) bottom / 100% 38% no-repeat,
+    var(--pot-rim);
+}
+.pot-tone .disc::before {
+  background:
+    radial-gradient(closest-side, transparent 52%, rgb(0 0 0 / 0.18) 54% 64%, transparent 66%),
+    var(--pot-face);
+}
+@keyframes disc-drop {
+  from {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+}
+.stack-sm {
+  --dw: 26px;
+  --dh: 10px;
+  --step: 2.7px;
+}
+.stack-pot {
+  align-self: flex-end;
+  margin: 0 auto 4px;
+  --dw: 48px;
+  --dh: 17px;
+  --step: 5.2px;
+}
+.stack-tile {
+  --dw: 34px;
+  --dh: 12px;
+  --step: 3.4px;
+  margin-left: 4px;
+}
+.stack-tile .disc,
+.pot-ghost .disc {
+  animation: none;
+}
+.pot-ghost {
+  position: fixed;
+  z-index: 20;
+  margin: 0;
+  pointer-events: none;
+  transform-origin: 100% 100%;
+  filter: drop-shadow(0 10px 12px rgb(0 0 0 / 0.35));
+}
+.stack-tile.won {
+  animation: pot-won 0.5s 0.3s var(--ease);
+}
+.stack-tile.lost {
+  animation: pot-lost 0.55s 0.35s cubic-bezier(0.5, 0, 0.75, 0) forwards;
+}
+@keyframes pot-won {
+  40% {
+    transform: translateY(-6px) scale(1.12);
+  }
+}
+@keyframes pot-lost {
+  to {
+    transform: translate(44px, 6px) rotate(8deg);
+    opacity: 0;
+  }
 }
 
 /* ───────────────────────── Results ───────────────────────── */
