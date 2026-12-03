@@ -1119,17 +1119,19 @@ p {
   color: var(--accent-text);
 }
 .tiles-row {
-  display: flex;
-  gap: 8px;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 44px));
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
   margin: 4px 0 6px;
 }
 .rtile {
-  width: 48px;
-  height: 48px;
+  aspect-ratio: 1;
   display: grid;
   place-items: center;
-  font-size: 26px;
-  border-radius: 14px;
+  font-size: clamp(18px, 5.4vw, 24px);
+  border-radius: 12px;
   background: var(--surface);
   border: 1px solid var(--line);
 }
@@ -1256,6 +1258,7 @@ p {
   transform: translate(-50%, 16px);
   transition: opacity 0.2s, transform 0.25s var(--ease);
   pointer-events: none;
+  white-space: nowrap;
   z-index: 10;
 }
 .toast.show {
@@ -1523,4 +1526,48 @@ p {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+/* ───────────────────────── Daily reminder (native) ───────────────────────── */
+.remind-head {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.remind-ico {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--surface-3);
+  color: var(--accent);
+}
+[data-theme='light'] .remind-ico {
+  color: var(--text);
+}
+.remind-title {
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+.remind-actions {
+  display: grid;
+  margin-top: 18px;
+}
+.btn-soft {
+  background: var(--surface-3);
+  color: var(--text);
+}
+.remind-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.link.inline {
+  padding: 0;
+  font-size: inherit;
 }

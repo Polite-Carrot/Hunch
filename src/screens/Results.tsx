@@ -8,6 +8,7 @@ import { SITE_URL } from '../config.ts';
 import { Header, ThemeToggle } from '../components/Header.tsx';
 import { Check, Close, Flame, Share } from '../components/Icons.tsx';
 import { Countdown } from '../components/Countdown.tsx';
+import { ReminderCard } from '../components/ReminderCard.tsx';
 import { useCountUp } from '../components/useCountUp.ts';
 import { animate } from '../services/motion.ts';
 import { shareResult } from '../services/share.ts';
@@ -22,11 +23,12 @@ interface Props {
   onHome(): void;
   onToast(msg: string): void;
   onRollover(): void;
+  onRemindersOn(): void;
 }
 
 const fmt = (n: number) => n.toLocaleString('en-GB');
 
-export function Results({ result, puzzle, stats, prevBest, fresh, onHome, onToast, onRollover }: Props) {
+export function Results({ result, puzzle, stats, prevBest, fresh, onHome, onToast, onRollover, onRemindersOn }: Props) {
   const chips = useCountUp(result.chips, 1100, fresh ? CLASSIC.startChips : result.chips);
   const row = useRef<HTMLDivElement>(null);
   const bucket = BUCKETS.findIndex((b) => b.test(result));
@@ -96,6 +98,8 @@ export function Results({ result, puzzle, stats, prevBest, fresh, onHome, onToas
             Next Hunch in <Countdown onZero={onRollover} />
           </p>
         </section>
+
+        <ReminderCard onEnabled={onRemindersOn} onToast={onToast} />
 
         <section class="card">
           <h3 class="section-title">Statistics</h3>

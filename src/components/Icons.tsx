@@ -33,6 +33,7 @@ export const Sun = (p: P) =>
     ],
     p,
   );
+export const Bell = (p: P) => svg(<path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 004 0" />, p);
 export const Moon = (p: P) => svg(<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z" />, p);
 export const Flame = (p: P) =>
   svg(

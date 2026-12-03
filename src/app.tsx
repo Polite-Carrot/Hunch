@@ -13,6 +13,8 @@ import { HowTo } from './screens/HowTo.tsx';
 import { Game } from './screens/Game.tsx';
 import { Results } from './screens/Results.tsx';
 import { Toast } from './components/Toast.tsx';
+import { syncReminders } from './services/reminders.ts';
+import { maybeAskForReview } from './services/review.ts';
 
 type Route = 'home' | 'howto' | 'game' | 'results';
 const history = createHistory(kv);
@@ -67,6 +69,14 @@ export function App() {
     [records, today],
   );
 
+  // Keep the next two weeks of 6:30pm reminders in step with today's play (native only).
+  const resyncReminders = useCallback(() => {
+    syncReminders(today, !!result, stats.currentStreak);
+  }, [today, result, stats.currentStreak]);
+  useEffect(() => {
+    if (puzzle !== undefined) resyncReminders();
+  }, [puzzle, resyncReminders]);
+
   const showToast = useCallback((msg: string) => {
     setToast(msg);
     clearTimeout(toastTimer.current);
@@ -103,9 +113,13 @@ export function App() {
       await history.saveProgress(s);
     } else {
       await history.record(s);
-      setRecords(await history.all());
+      const all = await history.all();
+      setRecords(all);
       setProgress(null);
       setFresh(true);
+      // Store review sheet, after the results have counted up (native only, rate-limited).
+      const won = s.status === 'done' && s.chips > CLASSIC.startChips;
+      setTimeout(() => maybeAskForReview(all.filter((r) => r.mode === CLASSIC.id).length, won), 3000);
     }
   };
 
@@ -160,6 +174,7 @@ export function App() {
         }}
         onToast={showToast}
         onRollover={rollover}
+        onRemindersOn={resyncReminders}
       />
     );
   } else {

@@ -10,7 +10,20 @@ interface CapPlugins {
     selectionChanged(): Promise<void>;
   };
   Share?: { share(o: { text: string; title?: string }): Promise<unknown> };
+  /** @capacitor/local-notifications */
+  LocalNotifications?: {
+    checkPermissions(): Promise<{ display: PermissionState }>;
+    requestPermissions(): Promise<{ display: PermissionState }>;
+    schedule(o: {
+      notifications: { id: number; title: string; body: string; schedule: { at: Date; allowWhileIdle?: boolean } }[];
+    }): Promise<unknown>;
+    cancel(o: { notifications: { id: number }[] }): Promise<void>;
+  };
+  /** @capacitor-community/in-app-review */
+  InAppReview?: { requestReview(): Promise<void> };
 }
+
+type PermissionState = 'prompt' | 'prompt-with-rationale' | 'granted' | 'denied';
 
 export function plugins(): CapPlugins {
   const cap = (globalThis as { Capacitor?: { isNativePlatform?: () => boolean; Plugins?: CapPlugins } }).Capacitor;

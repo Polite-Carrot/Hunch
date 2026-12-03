@@ -157,10 +157,10 @@ Pages serves files with a 10-minute cache. That's fine here, because the service
 
 `capacitor.config.json` is already in the repo (`webDir: dist`). The Capacitor packages aren't installed yet. They're only needed for native builds and add nothing to the web bundle.
 
-1. Install Capacitor and the two plugins the app uses:
+1. Install Capacitor and the plugins the app uses:
 
    ```bash
-   npm i @capacitor/core @capacitor/haptics @capacitor/share
+   npm i @capacitor/core @capacitor/haptics @capacitor/share @capacitor/local-notifications @capacitor-community/in-app-review
    ```
 
    ```bash
@@ -204,6 +204,24 @@ Pages serves files with a 10-minute cache. That's fine here, because the service
    ```
 
 **How native features hook in:** the app never imports `@capacitor/*`. It reads `window.Capacitor.Plugins` at runtime (`src/services/native.ts`), so the web bundle has zero Capacitor code. In the native app you get Haptics (a tick on slider detents and answer picks, impact on lock-in, success/error on reveal) and the native Share sheet. On the web, haptics fall back to `navigator.vibrate` (Android only) and sharing falls back to the Web Share API on touch devices, or clipboard plus a toast on desktop. The service worker is skipped inside the native shell.
+
+### Daily reminder (native app)
+
+After a player's first finished game, Results offers a "Daily reminder?" card. Tapping "Remind me" asks the OS for notification permission. Nothing is asked on first launch. Once the card is answered, it becomes a one-line on/off switch.
+
+- `src/data/reminders.ts` plans the notifications. It's a pure function, covered by `test/reminders.test.ts`.
+- **What gets scheduled:** one-off local notifications at **6:30pm local time** for the next 14 days. Today is skipped once it's been played or 6:30pm has passed.
+- **Kept up to date:** the schedule is rewritten on every launch and after every game, so a player who has already played is never nudged.
+- **Lapsed players:** someone who stops opening the app still gets two weeks of reminders, then they stop.
+- **Streak wording:** the next reminder that could break a streak says "Don't lose your N-day streak".
+- **Settings:** the time and copy are constants at the top of `src/data/reminders.ts`.
+- **Android:** notifications use the app icon by default. For a proper monochrome status-bar icon, add a drawable (e.g. `ic_stat_hunch`) and set `"LocalNotifications": { "smallIcon": "ic_stat_hunch", "iconColor": "#C4F542" }` under `plugins` in `capacitor.config.json`. Android 13+ shows the permission prompt; delivery may drift by a few minutes in Doze.
+
+On the web there is no reminder card. A browser can't fire a notification at a set time while the site is closed unless a push server sends it, and Hunch has no server.
+
+### Store review prompt (native app)
+
+`src/services/review.ts` calls the OS review sheet (`SKStoreReviewController` on iOS, Play In-App Review on Android) 3 seconds after a **winning** finish. It only asks once the player has finished at least 3 games, at most 3 times in total, and at least 60 days apart. The OS throttles it further and may show nothing, which is normal. There is no "Enjoying Hunch?" pre-question, because both stores forbid filtering who gets asked. The sheet only appears in builds installed from the store or TestFlight / Play internal testing, not in debug builds.
 
 ## Performance
 
