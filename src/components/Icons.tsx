@@ -34,6 +34,9 @@ export const Sun = (p: P) =>
     p,
   );
 export const Bell = (p: P) => svg(<path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 004 0" />, p);
+export const Star = (p: P) => svg(<path d="M12 2.8l2.85 5.9 6.45.9-4.7 4.5 1.15 6.4L12 17.4l-5.75 3.1 1.15-6.4-4.7-4.5 6.45-.9z" />, p, true);
+export const Lock = (p: P) => svg(<path d="M7 11V8a5 5 0 0110 0v3M5.5 11h13v9.5h-13z" />, p);
+export const ArrowLeft = (p: P) => svg(<path d="M19 12H5M11 6l-6 6 6 6" />, p);
 export const Moon = (p: P) => svg(<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z" />, p);
 export const Flame = (p: P) =>
   svg(

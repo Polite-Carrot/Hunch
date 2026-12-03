@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-11",
+  "number": 40,
+  "questions": [
+    {
+      "question": "Berlin is the capital of which country?",
+      "options": [
+        "Germany",
+        "Bulgaria",
+        "Finland",
+        "The Netherlands"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Berlin is the capital of Germany.",
+      "ref": "capr-germany"
+    },
+    {
+      "question": "Which book would you use to find another word for “big”?",
+      "options": [
+        "An atlas",
+        "An encyclopedia",
+        "A thesaurus",
+        "A diary"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Its name comes from a Greek word meaning “treasury”.",
+      "ref": "words-0494"
+    },
+    {
+      "question": "What is the program you use to look at web pages called?",
+      "options": [
+        "A browser",
+        "A printer",
+        "A battery",
+        "A router"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "It fetches pages from all over the world.",
+      "ref": "science-0809"
+    },
+    {
+      "question": "Which planet is so light for its size it would float in water?",
+      "options": [
+        "Mars",
+        "Saturn",
+        "Jupiter",
+        "Neptune"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Saturn is less dense than water – if you found a big enough bath, it would float!",
+      "ref": "space-0207"
+    },
+    {
+      "question": "Which is the largest living reptile?",
+      "options": [
+        "Green anaconda",
+        "Saltwater crocodile",
+        "Nile monitor",
+        "Komodo dragon"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Big males can grow longer than a small car.",
+      "ref": "nature-0504"
+    },
+    {
+      "question": "Which Scottish engineer greatly improved the steam engine in the 1700s?",
+      "options": [
+        "Thomas Telford",
+        "John Logie Baird",
+        "James Watt",
+        "George Stephenson"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "History",
+      "funFact": "The unit of power, the watt, is named after him.",
+      "ref": "history-0280"
+    },
+    {
+      "question": "What are the beams under railway tracks that hold the rails in place called?",
+      "options": [
+        "Joists",
+        "Pylons",
+        "Girders",
+        "Sleepers"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "They are traditionally made of wood, now often concrete.",
+      "ref": "general-0575"
+    },
+    {
+      "question": "What is it called when conjunctions are left out, as in “I came, I saw, I conquered”?",
+      "options": [
+        "Anaphora",
+        "Alliteration",
+        "Litotes",
+        "Asyndeton"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "The missing “and”s give the line a quick, punchy beat.",
+      "ref": "words-0943"
+    }
+  ]
+}

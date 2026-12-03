@@ -143,13 +143,46 @@ BASE_PATH=/Hunch/ npm run build && BASE_PATH=/Hunch/ npm run preview
 
 Pages serves files with a 10-minute cache. That's fine here, because the service worker controls caching for returning players.
 
+## Levels
+
+Alongside the daily puzzle there are **level packs**: Geography, Science, Space, Nature, History, Words and General Knowledge, with 10 levels each.
+
+- **Rules:** a level plays exactly like the daily (100 chips, 8 questions, same stakes and hedging), and levels get harder through a pack.
+- **Stars:** finish without going bust for ★, reach 200 chips for ★★, 400 for ★★★. The best score per level is kept (`levels.v1` in storage).
+- **Unlocking:** any star unlocks the next level. Every pack's level 1 is open from the start.
+- **Code:** `src/game/levels.ts` holds the star rules (tested), `src/data/levels.ts` handles loading and progress, and the screens are `src/screens/Levels.tsx` and `src/screens/LevelDone.tsx`.
+- **Content:** packs are JSON in `public/puzzles/levels/` (`index.json` plus one file per pack, about 7 KB gzipped each). They're fetched when opened and cached by the service worker. Because they sit next to the daily puzzles, the app picks up new levels from the hosted URL without a store update.
+
+### Question bank and `npm run content`
+
+Level packs and daily puzzles from 17 December onwards are dealt from the **Endless Puzzle question bank** (about 7,400 fact-checked questions), copied into `content/endless-bank/`. The bank isn't shipped to players.
+
+```bash
+npm run content
+```
+
+- **What it does:** tops up every pack to its `levels` count, and adds daily puzzles for any missing day up to the end of next month. Pass `-- --until 2027-06-30` to go further.
+- **Stable:** existing levels and day files are never changed, so players' stars and past answer pages stay valid.
+- **No repeats:** no fact is used twice across all levels and days, including the hand-written early days.
+- **Odds:** bank difficulties map to odds as easy/normal → Evens, hard → 2/1, extra hard → 3/1.
+- **Mix:** levels blend from mostly easy (level 1) to mostly hard (level 10). A daily puzzle is easy, normal ×2, hard ×3, extra hard ×2 across 7 categories.
+- **Settings:** to add a pack or grow one, edit `PACKS` in `scripts/build-content.mjs` and run the command again.
+
+The monthly refresh is now `npm run content`, then commit.
+
 ## SEO & sharing
 
 - **Site URL:** set `VITE_SITE_URL` in `.env` (currently the GitHub Pages URL). It's used for the share link, the canonical URL, social preview tags, `robots.txt` and `sitemap.xml`. Change it if you move to a custom domain.
 - **Share text:** ends with a challenge and a link: `Think you can beat me? 👉 <site>` (or `Think you can do better?` after a bust).
 - **Crawlable content:** `index.html` contains a static, server-visible version of the home screen hero plus a "How to play" section. The app replaces it on boot without any layout shift.
 - **Metadata:** title, description, Open Graph and Twitter cards, the `og.jpg` preview image (1200×630, regenerate with `node scripts/make-og.mjs`), and `WebApplication` structured data.
-- **Lighthouse:** SEO 100.
+- **Answer pages (the main source of search traffic):** every past day gets a static page at `/answers/YYYY-MM-DD/`, titled e.g. "Hunch #12 answers – Monday 14 December 2026". It lists the questions, options, answer and fun fact, with `Quiz` structured data and prev/next links. The archive at `/answers/` lists them all, and the sitemap includes every page.
+  - **No spoilers:** a day is only published once it has ended everywhere on Earth, 36 hours after it starts in UTC.
+  - **Nightly publishing:** the Pages workflow rebuilds every day at 12:20 UTC to publish the newest day.
+  - **Code:** the generator is `build/answers.ts`. Set `ANSWERS_NOW=YYYY-MM-DD` to preview future pages locally.
+  - **Not cached:** answer pages are plain HTML and the service worker leaves them to the network.
+- **Links in:** Home and the crawlable `index.html` block both link to `/answers/`.
+- **Lighthouse:** SEO 100 on the app and on answer pages.
 - **Google Search Console:** to get indexed, add the site as a URL-prefix property, verify it (HTML-tag method: add the `<meta name="google-site-verification">` tag to `index.html`), then submit `sitemap.xml`.
 - **GitHub Pages limitation:** crawlers only read `robots.txt` at the domain root, which a project site at `/Hunch/` doesn't control. A custom domain fixes this and is better for SEO generally.
 

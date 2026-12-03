@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-19",
+  "number": 17,
+  "questions": [
+    {
+      "question": "What do we call a bridge that carries a canal or water pipe across a valley?",
+      "options": [
+        "A drawbridge",
+        "A viaduct",
+        "An aqueduct",
+        "A causeway"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The Romans built many, some still standing.",
+      "ref": "geography-0824"
+    },
+    {
+      "question": "What does yeast feed on to make bread dough rise?",
+      "options": [
+        "Salt",
+        "Pepper",
+        "Oil",
+        "Sugar"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "It gives off gas bubbles that puff up the dough.",
+      "ref": "science-0309"
+    },
+    {
+      "question": "Which Russian spacecraft has been flying crews since 1967?",
+      "options": [
+        "Soyuz",
+        "Voskhod",
+        "Apollo",
+        "Vostok"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Its name is the Russian word for “union”.",
+      "ref": "space-0730"
+    },
+    {
+      "question": "Who was the first Tudor king of England?",
+      "options": [
+        "Henry VII",
+        "Henry VIII",
+        "Richard III",
+        "Edward VI"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Henry VII won the crown at the Battle of Bosworth in 1485.",
+      "ref": "history-0141"
+    },
+    {
+      "question": "In basketball, how many points is a shot from beyond the arc worth?",
+      "options": [
+        "5",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "The arc is called the three-point line.",
+      "ref": "general-0283"
+    },
+    {
+      "question": "What do we call tropical trees that grow in salty coastal water on tangled roots?",
+      "options": [
+        "Willows",
+        "Mangroves",
+        "Palms",
+        "Baobabs"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Their roots shelter young fish.",
+      "ref": "nature-0625"
+    },
+    {
+      "question": "Which Cyclops, son of Poseidon, is tricked by a man calling himself “Nobody”?",
+      "options": [
+        "Argus",
+        "Polyphemus",
+        "Talos",
+        "Typhon"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "He shouted that “Nobody” was hurting him, so no one came to help.",
+      "ref": "words-1058"
+    },
+    {
+      "question": "What is the change in a siren’s pitch as it passes you called?",
+      "options": [
+        "The Coriolis effect",
+        "The greenhouse effect",
+        "The Doppler effect",
+        "The domino effect"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "Sound waves bunch up as the siren comes closer and stretch as it leaves.",
+      "ref": "science-0200"
+    }
+  ]
+}

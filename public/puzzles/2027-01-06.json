@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-06",
+  "number": 35,
+  "questions": [
+    {
+      "question": "What does “PTO” mean at the bottom of a page?",
+      "options": [
+        "Pay the owner",
+        "Please turn over",
+        "Pass the orange",
+        "Put things out"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "It tells you there is more on the other side.",
+      "ref": "words-0280"
+    },
+    {
+      "question": "Which nutrient helps your muscles grow and repair?",
+      "options": [
+        "Salt",
+        "Water",
+        "Fibre",
+        "Protein"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Eggs, beans, fish and meat are rich in it.",
+      "ref": "science-0402"
+    },
+    {
+      "question": "How did the Space Shuttle land back on Earth?",
+      "options": [
+        "On rocket legs",
+        "Using a giant balloon",
+        "By parachute into the sea",
+        "It glided like a plane"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "It touched down on a long runway.",
+      "ref": "space-0736"
+    },
+    {
+      "question": "Which architect designed the Guggenheim Museum in Bilbao?",
+      "options": [
+        "Renzo Piano",
+        "Norman Foster",
+        "Frank Gehry",
+        "Zaha Hadid"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "Its curves are covered in shiny titanium.",
+      "ref": "general-0441"
+    },
+    {
+      "question": "What is the capital of Colombia?",
+      "options": [
+        "Cali",
+        "Cartagena",
+        "Medellín",
+        "Bogotá"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Bogotá is the capital of Colombia. Medellín is another city there.",
+      "ref": "cap-colombia"
+    },
+    {
+      "question": "What is a baby goat called?",
+      "options": [
+        "Joey",
+        "Kitten",
+        "Cygnet",
+        "Kid"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "A baby goat is called a kid.",
+      "ref": "baby-goat"
+    },
+    {
+      "question": "Which emperor, dying in AD 395, was the last to rule the whole Roman Empire?",
+      "options": [
+        "Theodosius I",
+        "Constantine",
+        "Justinian",
+        "Diocletian"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "History",
+      "funFact": "It was then divided between his sons Arcadius and Honorius.",
+      "ref": "history-0985"
+    },
+    {
+      "question": "Which element has the symbol W?",
+      "options": [
+        "Sulfur",
+        "Lithium",
+        "Silicon",
+        "Tungsten"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "W is the symbol for tungsten. It comes from “wolfram”, its old Latin name.",
+      "ref": "elr-tungsten"
+    }
+  ]
+}

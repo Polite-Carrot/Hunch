@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-23",
+  "number": 21,
+  "questions": [
+    {
+      "question": "Which part of a plant grows under the ground?",
+      "options": [
+        "The flowers",
+        "The leaves",
+        "The petals",
+        "The roots"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Roots hold a plant in place and soak up water from the soil.",
+      "ref": "nature-0133"
+    },
+    {
+      "question": "Complete the saying: “Two wrongs don’t make a ___”.",
+      "options": [
+        "Win",
+        "Right",
+        "Rule",
+        "Lie"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Being unkind back does not fix things.",
+      "ref": "words-0800"
+    },
+    {
+      "question": "How many teeth are in a full adult set, including wisdom teeth?",
+      "options": [
+        "28",
+        "36",
+        "32",
+        "20"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Children have just 20 baby teeth.",
+      "ref": "science-0169"
+    },
+    {
+      "question": "Which Baroque composer wrote the “Brandenburg Concertos”?",
+      "options": [
+        "Purcell",
+        "Vivaldi",
+        "J. S. Bach",
+        "Haydn"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "There are six, dedicated to the Margrave of Brandenburg.",
+      "ref": "general-0759"
+    },
+    {
+      "question": "What is the Harvest Moon?",
+      "options": [
+        "Full moon nearest autumn",
+        "The first new moon of spring",
+        "A moon seen only at dawn",
+        "A moon coloured like wheat"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Farmers once worked late by its bright light.",
+      "ref": "space-0454"
+    },
+    {
+      "question": "Which Australian outlaw wore homemade iron armour at Glenrowan in 1880?",
+      "options": [
+        "Ned Kelly",
+        "Ben Hall",
+        "Captain Moonlite",
+        "Dan Morgan"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "The armour was hammered out of plough parts.",
+      "ref": "history-0864"
+    },
+    {
+      "question": "Which strait separates the US state of Florida from Cuba?",
+      "options": [
+        "The Straits of Florida",
+        "The Yucatán Channel",
+        "The Bahama Banks",
+        "The Windward Passage"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "The warm Gulf Stream begins to flow through it.",
+      "ref": "geography-0797"
+    },
+    {
+      "question": "Which pen name did Carlo Lorenzini use for “The Adventures of Pinocchio”?",
+      "options": [
+        "Carlo Collodi",
+        "Carlo Verdi",
+        "Carlo Rossi",
+        "Carlo Calvino"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "He took it from his mother’s home town.",
+      "ref": "words-0843"
+    }
+  ]
+}

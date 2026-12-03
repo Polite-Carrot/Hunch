@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-16",
+  "number": 45,
+  "questions": [
+    {
+      "question": "What does the Sun seem to do during the day?",
+      "options": [
+        "Move across the sky",
+        "Shrink to a dot",
+        "Turn bright blue",
+        "Stay in one spot"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "It isn’t really the Sun moving – it’s our planet turning.",
+      "ref": "space-1018"
+    },
+    {
+      "question": "Which Scottish instrument has a bag and several pipes called drones?",
+      "options": [
+        "Bugle",
+        "Banjo",
+        "Bagpipes",
+        "Harmonium"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "The player squeezes the bag to keep the notes going.",
+      "ref": "general-0336"
+    },
+    {
+      "question": "Who is usually credited with inventing the telephone?",
+      "options": [
+        "John Logie Baird",
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Guglielmo Marconi"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Bell was granted a patent for the telephone in 1876.",
+      "ref": "science-0158"
+    },
+    {
+      "question": "Which duke led the English army to victory at Blenheim in 1704?",
+      "options": [
+        "Duke of Marlborough",
+        "Duke of Monmouth",
+        "Duke of Wellington",
+        "Duke of Cumberland"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Queen Anne rewarded him with Blenheim Palace.",
+      "ref": "history-0762"
+    },
+    {
+      "question": "Abu Dhabi is the capital of which country?",
+      "options": [
+        "Nepal",
+        "The United Arab Emirates",
+        "South Korea",
+        "The Philippines"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Abu Dhabi is the capital of the United Arab Emirates.",
+      "ref": "capr-united-arab-emirates"
+    },
+    {
+      "question": "Where are a cricket’s ears?",
+      "options": [
+        "On its head",
+        "On its front legs",
+        "On its back legs",
+        "On its antennae"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Each front leg has a tiny eardrum.",
+      "ref": "nature-0735"
+    },
+    {
+      "question": "The word “disaster” literally means what, from “dis-” and “astro”?",
+      "options": [
+        "Bad star",
+        "Broken land",
+        "Sudden storm",
+        "Great fall"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "People once believed the stars controlled events.",
+      "ref": "words-0535"
+    },
+    {
+      "question": "The rich woven fabric damask is named after which city?",
+      "options": [
+        "Damascus",
+        "Dresden",
+        "Delhi",
+        "Dubai"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "Its patterns come from the weave itself, not printing.",
+      "ref": "general-0563"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-05",
+  "number": 34,
+  "questions": [
+    {
+      "question": "Who copied books by hand in medieval monasteries?",
+      "options": [
+        "Knights",
+        "Blacksmiths",
+        "Jesters",
+        "Monks"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "History",
+      "funFact": "Before printing, a single book could take months to copy.",
+      "ref": "history-0328"
+    },
+    {
+      "question": "In which African country is the Maasai Mara reserve?",
+      "options": [
+        "Kenya",
+        "Zambia",
+        "Ghana",
+        "Nigeria"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Lions and wildebeest roam its open grassland.",
+      "ref": "geography-0455"
+    },
+    {
+      "question": "For about how long should you wash your hands?",
+      "options": [
+        "20 seconds",
+        "2 seconds",
+        "20 minutes",
+        "2 minutes"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Enough time to scrub away germs properly.",
+      "ref": "science-0913"
+    },
+    {
+      "question": "Which tiny ocean drifters form the base of most marine food webs?",
+      "options": [
+        "Phytoplankton",
+        "Barnacles",
+        "Jellyfish",
+        "Sponges"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "They also make much of the oxygen we breathe.",
+      "ref": "nature-0415"
+    },
+    {
+      "question": "Which planet is fifth from the Sun?",
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Mars",
+        "Earth"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "In order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+      "ref": "planet-5"
+    },
+    {
+      "question": "What is the name of the Weasley family’s home in “Harry Potter”?",
+      "options": [
+        "The Den",
+        "The Nest",
+        "The Warren",
+        "The Burrow"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "It is tall, crooked and magical.",
+      "ref": "words-0830"
+    },
+    {
+      "question": "In golf, what is a friendly free replay of a bad shot informally called?",
+      "options": [
+        "A gimme",
+        "A birdie",
+        "A bunker",
+        "A mulligan"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "It is not allowed in official rules.",
+      "ref": "general-0568"
+    },
+    {
+      "question": "What is a small mountain lake in a glacier-carved hollow often called?",
+      "options": [
+        "A fen",
+        "A burn",
+        "A broad",
+        "A tarn"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "The Lake District is dotted with little tarns!",
+      "ref": "geography-0251"
+    }
+  ]
+}

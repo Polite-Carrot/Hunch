@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-03",
+  "number": 32,
+  "questions": [
+    {
+      "question": "What do we call a huge, slow-moving river of ice?",
+      "options": [
+        "A delta",
+        "A lagoon",
+        "A glacier",
+        "A geyser"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Glaciers creep along so slowly you can’t see them move, but they carve out whole valleys.",
+      "ref": "geography-0112"
+    },
+    {
+      "question": "How does a 3D printer make an object?",
+      "options": [
+        "By cutting it with scissors",
+        "By building it up in layers",
+        "By melting it in a mould",
+        "By carving a solid block"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Plastic is laid down thin layer by thin layer.",
+      "ref": "science-0606"
+    },
+    {
+      "question": "What did the ancient Greeks call their independent city-states?",
+      "options": [
+        "Legions",
+        "Poleis",
+        "Ziggurats",
+        "Provinces"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "History",
+      "funFact": "Each had its own laws and army.",
+      "ref": "history-0747"
+    },
+    {
+      "question": "Which astronomer, who wore a metal nose, charted stars before telescopes?",
+      "options": [
+        "Johannes Kepler",
+        "Nicolaus Copernicus",
+        "Tycho Brahe",
+        "Edmond Halley"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "He lost part of his nose in a duel and wore a replacement.",
+      "ref": "space-0349"
+    },
+    {
+      "question": "In rugby union, what is the tight huddle where forwards push against each other?",
+      "options": [
+        "A lineout",
+        "A scrum",
+        "A maul",
+        "A ruck"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "It is used to restart play after a minor mistake.",
+      "ref": "general-0547"
+    },
+    {
+      "question": "Which African bird is famous for weaving hanging nests from grass?",
+      "options": [
+        "A shoebill",
+        "A weaver bird",
+        "A secretary bird",
+        "A hornbill"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Males weave several nests to impress a mate.",
+      "ref": "nature-0615"
+    },
+    {
+      "question": "The leotard is named after a Frenchman who was what?",
+      "options": [
+        "A gymnastics coach",
+        "A fashion designer",
+        "A ballet dancer",
+        "A trapeze artist"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "Jules Léotard inspired the song “The Daring Young Man on the Flying Trapeze”.",
+      "ref": "words-1041"
+    },
+    {
+      "question": "What does “DNA” stand for?",
+      "options": [
+        "Deoxyribonucleic acid",
+        "Dynamic nuclear atom",
+        "Double nitrogen acid",
+        "Dinitro ammonia"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "It is a very long molecule found in nearly every cell.",
+      "ref": "science-0759"
+    }
+  ]
+}

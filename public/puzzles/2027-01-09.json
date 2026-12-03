@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-09",
+  "number": 38,
+  "questions": [
+    {
+      "question": "Which garden tool is used to gather up fallen leaves?",
+      "options": [
+        "A rake",
+        "A trowel",
+        "A ladder",
+        "A hosepipe"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "Rakes have long spikes that drag leaves into a pile.",
+      "ref": "general-0722"
+    },
+    {
+      "question": "In “Rumpelstiltskin”, what is the little man asked to spin straw into?",
+      "options": [
+        "Rope",
+        "Silk",
+        "Wool",
+        "Gold"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "The miller boasted that his daughter could do this.",
+      "ref": "words-0713"
+    },
+    {
+      "question": "What happened when an Apollo 15 astronaut dropped a hammer and a feather on the Moon?",
+      "options": [
+        "They landed together",
+        "The hammer bounced",
+        "The feather floated away",
+        "The feather landed first"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "With no air to slow it, the feather fell as fast as the hammer.",
+      "ref": "space-0417"
+    },
+    {
+      "question": "What is the standard unit of energy?",
+      "options": [
+        "The joule",
+        "The newton",
+        "The pascal",
+        "The ampere"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It’s named after English brewer and physicist James Prescott Joule.",
+      "ref": "science-0264"
+    },
+    {
+      "question": "Who reached the top of Everest with Tenzing Norgay in 1953?",
+      "options": [
+        "Ernest Shackleton",
+        "Edmund Hillary",
+        "George Mallory",
+        "Reinhold Messner"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Edmund Hillary and Tenzing Norgay were the first known to reach the summit.",
+      "ref": "history-0137"
+    },
+    {
+      "question": "Which river carved out the Grand Canyon?",
+      "options": [
+        "The Mississippi",
+        "The Rio Grande",
+        "The Colorado",
+        "The Columbia"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "The Colorado River took millions of years to cut the canyon over a mile deep.",
+      "ref": "geography-0155"
+    },
+    {
+      "question": "Which flavouring comes from the seed pods of an orchid?",
+      "options": [
+        "Cinnamon",
+        "Nutmeg",
+        "Pepper",
+        "Vanilla"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "Vanilla orchid flowers must be pollinated by hand on farms.",
+      "ref": "nature-0351"
+    },
+    {
+      "question": "What is the opposite of “verbose”?",
+      "options": [
+        "Chatty",
+        "Concise",
+        "Wordy",
+        "Rambling"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "The opposite of “verbose” is “concise”. The others mean something close to “verbose” or nothing like it.",
+      "ref": "opp-verbose"
+    }
+  ]
+}

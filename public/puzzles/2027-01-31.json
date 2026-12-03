@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-31",
+  "number": 60,
+  "questions": [
+    {
+      "question": "What is bread dough mainly made from?",
+      "options": [
+        "Gravel",
+        "Flour",
+        "Soap",
+        "Wool"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Mixed with water and yeast, it is then baked until golden.",
+      "ref": "science-0380"
+    },
+    {
+      "question": "What does the Moon’s gravity cause in Earth’s seas?",
+      "options": [
+        "Icebergs",
+        "Hurricanes",
+        "Whirlpools",
+        "Tides"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "The Moon tugs on the oceans, making the sea rise and fall twice a day.",
+      "ref": "space-0178"
+    },
+    {
+      "question": "Which lively Latin dance shares its name with a spicy sauce?",
+      "options": [
+        "Salsa",
+        "Foxtrot",
+        "Polka",
+        "Waltz"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "It comes from Cuba and Puerto Rico.",
+      "ref": "general-0628"
+    },
+    {
+      "question": "Which giant extinct shark’s name means “big tooth”?",
+      "options": [
+        "Dunkleosteus",
+        "Basilosaurus",
+        "Helicoprion",
+        "Megalodon"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Its fossil teeth are larger than a human hand.",
+      "ref": "nature-0419"
+    },
+    {
+      "question": "Which English explorer gave his name to a huge Canadian bay he sailed into in 1610?",
+      "options": [
+        "Martin Frobisher",
+        "Henry Hudson",
+        "James Cook",
+        "John Cabot"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "History",
+      "funFact": "His crew mutinied, and he was never seen again.",
+      "ref": "history-0955"
+    },
+    {
+      "question": "Which Atlantic island group, famous for its wine, belongs to Portugal?",
+      "options": [
+        "The Azores",
+        "Madeira",
+        "The Canaries",
+        "The Faroes"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Its flower festival fills the streets each spring.",
+      "ref": "geography-0590"
+    },
+    {
+      "question": "“Mortgage” comes from Old French words meaning “dead” and what?",
+      "options": [
+        "Wage",
+        "Home",
+        "Pledge",
+        "Debt"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "The pledge is “dead” once the loan is repaid.",
+      "ref": "words-0958"
+    },
+    {
+      "question": "Who holds the record for most total time in space, over 1,100 days?",
+      "options": [
+        "Gennady Padalka",
+        "Peggy Whitson",
+        "Sergei Krikalev",
+        "Oleg Kononenko"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Space",
+      "funFact": "The Russian cosmonaut built up the total on ISS missions from 2008 to 2024.",
+      "ref": "space-1072"
+    }
+  ]
+}

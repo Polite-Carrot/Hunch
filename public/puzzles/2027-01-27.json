@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-27",
+  "number": 56,
+  "questions": [
+    {
+      "question": "What did the first astronauts on the Moon plant in the ground?",
+      "options": [
+        "A fence",
+        "A tree",
+        "A sunflower",
+        "A flag"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "The Apollo astronauts planted the flag of the United States.",
+      "ref": "space-0234"
+    },
+    {
+      "question": "What do red blood cells carry around the body?",
+      "options": [
+        "Salt",
+        "Oxygen",
+        "Sugar",
+        "Fat"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Red blood cells contain haemoglobin, which grabs oxygen in the lungs.",
+      "ref": "science-0167"
+    },
+    {
+      "question": "What do we call the flat land beside a river that floods when it overflows?",
+      "options": [
+        "A plateau",
+        "A delta",
+        "A floodplain",
+        "A desert"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Floodplains have rich soil, which makes them good for farming.",
+      "ref": "geography-0948"
+    },
+    {
+      "question": "Which spelling means “standing still”?",
+      "options": [
+        "Stationory",
+        "Stationairy",
+        "Stationary",
+        "Stationery"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Tip: stationEry is for Envelopes; stationAry is for standing.",
+      "ref": "words-1028"
+    },
+    {
+      "question": "Which Antarctic seal hunts penguins?",
+      "options": [
+        "The leopard seal",
+        "The harp seal",
+        "The elephant seal",
+        "The crabeater seal"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Its spotted coat gives it its name.",
+      "ref": "nature-0933"
+    },
+    {
+      "question": "Which Andean city was the capital of the Inca Empire?",
+      "options": [
+        "Cusco",
+        "Machu Picchu",
+        "Lima",
+        "Quito"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Its name is said to mean “navel” of the Inca world.",
+      "ref": "history-0373"
+    },
+    {
+      "question": "What does the French dessert name “crème brûlée” mean in English?",
+      "options": [
+        "Cooked egg",
+        "Sweet milk",
+        "Frozen cream",
+        "Burnt cream"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "A hard caramel crust covers the creamy custard.",
+      "ref": "general-0583"
+    },
+    {
+      "question": "Which part of a cell releases energy from food?",
+      "options": [
+        "Ribosomes",
+        "Vacuole",
+        "Chloroplast",
+        "Mitochondria"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "Often called the cell’s powerhouse.",
+      "ref": "science-0441"
+    }
+  ]
+}

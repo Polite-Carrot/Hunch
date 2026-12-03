@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-29",
+  "number": 58,
+  "questions": [
+    {
+      "question": "In “The Jungle Book”, which animal is Shere Khan?",
+      "options": [
+        "A tiger",
+        "A snake",
+        "A bear",
+        "A panther"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "He is the fierce enemy of Mowgli.",
+      "ref": "words-0383"
+    },
+    {
+      "question": "What is the capital of Wales?",
+      "options": [
+        "Wrexham",
+        "Newport",
+        "Swansea",
+        "Cardiff"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Cardiff is the capital of Wales. Swansea is another city there.",
+      "ref": "cap-wales"
+    },
+    {
+      "question": "What is a three-wheeled taxi, common in Thailand and India, called?",
+      "options": [
+        "A sleigh",
+        "A gondola",
+        "A tuk-tuk",
+        "A segway"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "Its name imitates the sound of its little engine.",
+      "ref": "general-0924"
+    },
+    {
+      "question": "What is the upward force of water on a floating object called?",
+      "options": [
+        "Tension",
+        "Drag",
+        "Torque",
+        "Upthrust"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It equals the weight of the water the object pushes aside.",
+      "ref": "science-0509"
+    },
+    {
+      "question": "Roughly how long does daylight last at one spot on the Moon?",
+      "options": [
+        "About 24 hours",
+        "About 12 hours",
+        "About two weeks",
+        "About a year"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The Moon turns very slowly, so its days are long.",
+      "ref": "space-0754"
+    },
+    {
+      "question": "Which city’s battle of 1942–43 turned the tide on the Eastern Front in World War II?",
+      "options": [
+        "Stalingrad",
+        "Kyiv",
+        "Berlin",
+        "Leningrad"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "It is now called Volgograd.",
+      "ref": "history-0960"
+    },
+    {
+      "question": "Which is the tallest flying bird in the world?",
+      "options": [
+        "The sarus crane",
+        "The grey heron",
+        "The bustard",
+        "The stork"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "It can stand about as tall as an adult man.",
+      "ref": "nature-1059"
+    },
+    {
+      "question": "Which river forms much of the border between the USA and Mexico?",
+      "options": [
+        "The Brazos",
+        "The Pecos",
+        "The Rio Grande",
+        "The Colorado"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "In Mexico the same river is called the Río Bravo.",
+      "ref": "geography-0171"
+    }
+  ]
+}

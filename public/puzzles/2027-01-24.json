@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-24",
+  "number": 53,
+  "questions": [
+    {
+      "question": "What do we call a report telling us what the weather will be like?",
+      "options": [
+        "A postcard",
+        "A forecast",
+        "A diary",
+        "A recipe"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Weather forecasters use satellites and computers to make predictions.",
+      "ref": "geography-0907"
+    },
+    {
+      "question": "What job do fungi do in a woodland?",
+      "options": [
+        "Pollinate flowers",
+        "Break down dead material",
+        "Make honey",
+        "Catch insects"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "They recycle dead material back into the soil.",
+      "ref": "nature-0895"
+    },
+    {
+      "question": "What does “RAF” stand for?",
+      "options": [
+        "Royal Army Fleet",
+        "Royal Air Force",
+        "Royal Aero Force",
+        "Real Air Fighters"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Its pilots fly planes and jets.",
+      "ref": "words-0812"
+    },
+    {
+      "question": "In physics, what do you get by multiplying mass by velocity?",
+      "options": [
+        "Pressure",
+        "Density",
+        "Power",
+        "Momentum"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "A heavy lorry moving fast has huge momentum.",
+      "ref": "science-1041"
+    },
+    {
+      "question": "Which red supergiant star marks Orion’s shoulder?",
+      "options": [
+        "Rigel",
+        "Betelgeuse",
+        "Vega",
+        "Sirius"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Betelgeuse is so big it would swallow the orbit of Mars.",
+      "ref": "space-0281"
+    },
+    {
+      "question": "Who was the first person to walk on the Moon?",
+      "options": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Neil Armstrong stepped onto the Moon in 1969. Buzz Aldrin followed him minutes later.",
+      "ref": "history-0002"
+    },
+    {
+      "question": "In darts, how many points is the outer bull worth?",
+      "options": [
+        "50",
+        "10",
+        "25",
+        "20"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "The outer bull scores 25; the bullseye in the middle scores 50.",
+      "ref": "general-0223"
+    },
+    {
+      "question": "Wireworms, pests of crops, are the larvae of which beetles?",
+      "options": [
+        "Click beetles",
+        "Ground beetles",
+        "Ladybirds",
+        "Weevils"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "The adults can flip themselves over with a loud click.",
+      "ref": "nature-0842"
+    }
+  ]
+}

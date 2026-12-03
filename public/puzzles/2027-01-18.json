@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-18",
+  "number": 47,
+  "questions": [
+    {
+      "question": "What kind of animal is Winnie-the-Pooh?",
+      "options": [
+        "A rabbit",
+        "A bear",
+        "A donkey",
+        "A pig"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Pooh is a bear of very little brain who loves honey.",
+      "ref": "words-0218"
+    },
+    {
+      "question": "Which chocolate bar has the slogan “Have a break”?",
+      "options": [
+        "Bounty",
+        "Twix",
+        "KitKat",
+        "Mars"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "Its four-finger shape snaps apart.",
+      "ref": "general-0332"
+    },
+    {
+      "question": "What do we call a person who draws maps?",
+      "options": [
+        "A geologist",
+        "A pilot",
+        "A cartographer",
+        "A botanist"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The job’s name comes from Greek and Latin for “map” and “write”.",
+      "ref": "geography-0372"
+    },
+    {
+      "question": "What is the point on the ground directly above an earthquake’s origin called?",
+      "options": [
+        "The focus",
+        "The fault",
+        "The epicentre",
+        "The crater"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It usually suffers the strongest shaking.",
+      "ref": "science-0528"
+    },
+    {
+      "question": "Which group of long-necked dinosaurs includes the biggest land animals ever?",
+      "options": [
+        "Raptors",
+        "Sauropods",
+        "Ceratopsians",
+        "Theropods"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Sauropods walked on four pillar-like legs and ate plants.",
+      "ref": "nature-1019"
+    },
+    {
+      "question": "Which British king was on the throne during the American Revolution?",
+      "options": [
+        "George III",
+        "William IV",
+        "George IV",
+        "George II"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "He reigned for sixty years, from 1760 to 1820.",
+      "ref": "history-0660"
+    },
+    {
+      "question": "What has been found in the shadowed craters at Mercury’s poles?",
+      "options": [
+        "Water ice",
+        "Frozen methane",
+        "Liquid water",
+        "Ancient seas"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Space",
+      "funFact": "Sunlight never reaches the bottom of those craters.",
+      "ref": "space-0794"
+    },
+    {
+      "question": "In old British slang, how much money was a “monkey”?",
+      "options": [
+        "£50",
+        "£500",
+        "£5",
+        "£25"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "A “pony” was a smaller sum.",
+      "ref": "general-0688"
+    }
+  ]
+}

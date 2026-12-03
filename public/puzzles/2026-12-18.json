@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-18",
+  "number": 16,
+  "questions": [
+    {
+      "question": "Which language is spoken in Wales as well as English?",
+      "options": [
+        "Cornish",
+        "Welsh",
+        "Scots",
+        "Gaelic"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Road signs there are often in both languages.",
+      "ref": "geography-0524"
+    },
+    {
+      "question": "Why does a metal spoon feel colder than a wooden one?",
+      "options": [
+        "It is heavier",
+        "It is magnetic",
+        "It pulls heat away faster",
+        "It is wetter"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Both are the same temperature really.",
+      "ref": "science-0818"
+    },
+    {
+      "question": "What do Americans call a British “jumper”?",
+      "options": [
+        "A tunic",
+        "A sweater",
+        "A vest",
+        "A cardigan"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "The British word suggests it is something to leap in.",
+      "ref": "words-0581"
+    },
+    {
+      "question": "Which Apollo mission was the first to carry a lunar rover?",
+      "options": [
+        "Apollo 12",
+        "Apollo 17",
+        "Apollo 15",
+        "Apollo 13"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The rover folded up like origami to fit on the lander.",
+      "ref": "space-0662"
+    },
+    {
+      "question": "Which is the largest species of seal?",
+      "options": [
+        "Grey seal",
+        "Common seal",
+        "Leopard seal",
+        "Southern elephant seal"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Males have a big, trunk-like nose.",
+      "ref": "nature-0723"
+    },
+    {
+      "question": "Which explorer gave his first name to America?",
+      "options": [
+        "Marco Polo",
+        "John Cabot",
+        "Amerigo Vespucci",
+        "Christopher Columbus"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "History",
+      "funFact": "A 1507 map was the first to use the name “America”.",
+      "ref": "history-0295"
+    },
+    {
+      "question": "In ballet, what is a “plié”?",
+      "options": [
+        "A tiptoe stand",
+        "A spin",
+        "A bending of the knees",
+        "A high leap"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "The word is French for “bent”.",
+      "ref": "general-0470"
+    },
+    {
+      "question": "How many oxygen atoms are in one molecule of ozone?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "Ozone high in the sky shields us from the Sun’s ultraviolet rays.",
+      "ref": "science-0280"
+    }
+  ]
+}

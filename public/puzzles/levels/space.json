@@ -1,0 +1,1169 @@
+{
+  "id": "space",
+  "title": "Space",
+  "icon": "🪐",
+  "colour": "#9a53ef",
+  "blurb": "Planets, stars and missions",
+  "levels": [
+    {
+      "questions": [
+        {
+          "question": "What colour is Yoda’s lightsaber?",
+          "options": [
+            "Red",
+            "Yellow",
+            "Purple",
+            "Green"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Yoda’s lightsaber is green, just like his skin.",
+          "ref": "space-0706"
+        },
+        {
+          "question": "What do we call a place where rockets are built and launched, like Cape Canaveral?",
+          "options": [
+            "A spaceport",
+            "A harbour",
+            "A depot",
+            "An airfield"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Spaceports have launch pads, control rooms and huge buildings for rockets.",
+          "ref": "space-0908"
+        },
+        {
+          "question": "What did the Apollo astronauts wear on their feet on the Moon?",
+          "options": [
+            "Flip-flops",
+            "Big boots",
+            "Roller skates",
+            "Slippers"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Thick boots with ridged soles gripped the dusty ground.",
+          "ref": "space-0992"
+        },
+        {
+          "question": "How many bright stars make up Orion’s Belt?",
+          "options": [
+            "4",
+            "7",
+            "3",
+            "2"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "They line up in a neat row.",
+          "ref": "space-0428"
+        },
+        {
+          "question": "Which planet is named after a Greek god rather than a Roman one?",
+          "options": [
+            "Neptune",
+            "Saturn",
+            "Uranus",
+            "Mars"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Uranus is the Greek sky god; the other planets carry Roman names.",
+          "ref": "space-0919"
+        },
+        {
+          "question": "In which city is the European Space Agency’s headquarters?",
+          "options": [
+            "Berlin",
+            "Brussels",
+            "Rome",
+            "Paris"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "ESA also has big centres in the Netherlands, Germany and Italy.",
+          "ref": "space-0932"
+        },
+        {
+          "question": "Which constellation is named after a unicorn?",
+          "options": [
+            "Monoceros",
+            "Centaurus",
+            "Pegasus",
+            "Taurus"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "Monoceros is a faint star pattern lying just east of Orion.",
+          "ref": "space-1048"
+        },
+        {
+          "question": "In how many languages does the Voyager Golden Record say hello?",
+          "options": [
+            "55",
+            "20",
+            "12",
+            "100"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "Greetings range from ancient Sumerian to modern tongues.",
+          "ref": "space-0788"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What twinkles in the sky on a clear night?",
+          "options": [
+            "Clouds",
+            "Stars",
+            "Butterflies",
+            "Rainbows"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Stars seem to twinkle because their light wobbles as it passes through our air.",
+          "ref": "space-0166"
+        },
+        {
+          "question": "What shape was Sputnik 1, the first satellite?",
+          "options": [
+            "A cone",
+            "A cube",
+            "A ball",
+            "A star"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "It was a shiny metal sphere with four long aerials.",
+          "ref": "space-0801"
+        },
+        {
+          "question": "What is a dome-shaped theatre that shows the night sky on its ceiling?",
+          "options": [
+            "An aquarium",
+            "A stadium",
+            "A planetarium",
+            "A museum"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "You can see thousands of stars on a cloudy day.",
+          "ref": "space-0395"
+        },
+        {
+          "question": "What is the name of SpaceX’s giant rocket tested in Texas?",
+          "options": [
+            "Starliner",
+            "Falcon Max",
+            "Starship",
+            "Dragon Heavy"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "It is built from shiny stainless steel.",
+          "ref": "space-0633"
+        },
+        {
+          "question": "What is NASA?",
+          "options": [
+            "A telescope",
+            "A planet",
+            "A rocket",
+            "The US space agency"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "NASA stands for the National Aeronautics and Space Administration.",
+          "ref": "space-0119"
+        },
+        {
+          "question": "What is a telescope used for?",
+          "options": [
+            "Seeing faraway things",
+            "Weighing planets",
+            "Making rockets fly",
+            "Measuring heat"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Telescopes gather light so we can see things too far away for our eyes alone.",
+          "ref": "space-0122"
+        },
+        {
+          "question": "What is the solid centre of a comet called?",
+          "options": [
+            "The tail",
+            "The coma",
+            "The nucleus",
+            "The corona"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "It is a dirty snowball only a few kilometres across.",
+          "ref": "space-0352"
+        },
+        {
+          "question": "About how much Moon rock did the Apollo missions bring back?",
+          "options": [
+            "About 38 kg",
+            "About 3,800 kg",
+            "About 38,000 kg",
+            "About 380 kg"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "That is roughly 2,200 samples, still studied today.",
+          "ref": "space-0964"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which season is usually the warmest in the UK?",
+          "options": [
+            "Summer",
+            "Spring",
+            "Autumn",
+            "Winter"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "The Sun climbs highest in the sky then.",
+          "ref": "space-0718"
+        },
+        {
+          "question": "Besides craters, what can you find on the Moon?",
+          "options": [
+            "Sandy beaches",
+            "Forests",
+            "Rivers of water",
+            "Mountains"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Some Moon mountains are taller than any in Britain.",
+          "ref": "space-1005"
+        },
+        {
+          "question": "Who created the Star Wars films?",
+          "options": [
+            "George Lucas",
+            "James Cameron",
+            "Steven Spielberg",
+            "Gene Roddenberry"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "The first film came out in 1977.",
+          "ref": "space-0734"
+        },
+        {
+          "question": "Which of these comes closest to describing outer space?",
+          "options": [
+            "Almost totally empty",
+            "Full of air",
+            "Packed with dust",
+            "Full of water"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Space holds only a few atoms in each cubic centimetre.",
+          "ref": "space-1045"
+        },
+        {
+          "question": "What is the name of the moon where the film Avatar is set?",
+          "options": [
+            "Endor",
+            "Pandora",
+            "Krypton",
+            "Vulcan"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "It orbits a giant planet called Polyphemus.",
+          "ref": "space-0620"
+        },
+        {
+          "question": "Which Canadian astronaut filmed “Space Oddity” on the ISS in 2013?",
+          "options": [
+            "Julie Payette",
+            "Roberta Bondar",
+            "Marc Garneau",
+            "Chris Hadfield"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "The video went viral with millions of views.",
+          "ref": "space-0651"
+        },
+        {
+          "question": "What do astronomers call the scale used to measure how bright a star looks?",
+          "options": [
+            "Redshift",
+            "Magnitude",
+            "Spectrum",
+            "Parallax"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "On this scale, smaller or negative numbers mean brighter stars.",
+          "ref": "space-0847"
+        },
+        {
+          "question": "Who became the first Canadian in space, in October 1984?",
+          "options": [
+            "Marc Garneau",
+            "Steve MacLean",
+            "Roberta Bondar",
+            "Chris Hadfield"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "He flew aboard Space Shuttle Challenger and later became a politician.",
+          "ref": "space-1086"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which everyday gadget can show you the Moon’s craters better than your eyes?",
+          "options": [
+            "A magnifying glass",
+            "A torch",
+            "A mirror",
+            "Binoculars"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Even simple binoculars show craters, and Jupiter’s biggest moons on a dark night.",
+          "ref": "space-0905"
+        },
+        {
+          "question": "How many legs did the Apollo Moon landers have?",
+          "options": [
+            "4",
+            "6",
+            "2",
+            "3"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Four spindly legs held the lander steady on the dusty Moon.",
+          "ref": "space-0894"
+        },
+        {
+          "question": "Which 2016 film tells of Black women mathematicians working at NASA?",
+          "options": [
+            "Hidden Figures",
+            "Apollo 13",
+            "Interstellar",
+            "Gravity"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "It stars Taraji P. Henson, Octavia Spencer and Janelle Monáe.",
+          "ref": "space-0930"
+        },
+        {
+          "question": "In The Hitchhiker’s Guide to the Galaxy, what is the answer to everything?",
+          "options": [
+            "42",
+            "100",
+            "1,000",
+            "7"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "The trouble is, nobody knows what the question was.",
+          "ref": "space-0617"
+        },
+        {
+          "question": "What is the glowing ring sometimes seen around the Moon called?",
+          "options": [
+            "A crater rim",
+            "A shadow band",
+            "A halo",
+            "An aurora"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Ice crystals high in the air bend the moonlight.",
+          "ref": "space-0519"
+        },
+        {
+          "question": "Which NASA probe is flying through the Sun’s outer atmosphere?",
+          "options": [
+            "Juno",
+            "Parker Solar Probe",
+            "Dawn",
+            "Voyager 1"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "It uses a thick heat shield to survive.",
+          "ref": "space-0646"
+        },
+        {
+          "question": "Why do we always see the same side of the Moon?",
+          "options": [
+            "It doesn’t spin at all",
+            "Its far side is always dark",
+            "Earth hides the other side",
+            "It spins once each orbit"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "The Moon turns exactly once each time it circles Earth, so one face always points at us.",
+          "ref": "space-0211"
+        },
+        {
+          "question": "What does the name of Japan’s Kibo module on the ISS mean?",
+          "options": [
+            "Friendship",
+            "Sunrise",
+            "Hope",
+            "Dragon"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "It is the biggest single module on the station.",
+          "ref": "space-0790"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Why do planets shine in the night sky?",
+          "options": [
+            "They glow in the dark",
+            "The Moon lights them",
+            "They burn like stars",
+            "They reflect sunlight"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Planets make no light of their own; they bounce back light from the Sun.",
+          "ref": "space-0892"
+        },
+        {
+          "question": "What does the Milky Way look like in a very dark sky?",
+          "options": [
+            "A rainbow",
+            "A single bright star",
+            "A hazy band of light",
+            "A dark cloud"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "We see our galaxy from the inside, as a pale stripe across the sky.",
+          "ref": "space-0899"
+        },
+        {
+          "question": "What is the name of the galaxy we live in?",
+          "options": [
+            "The Milky Way",
+            "The Sombrero",
+            "Andromeda",
+            "The Whirlpool"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "We live in the Milky Way. Andromeda is the nearest big galaxy to ours.",
+          "ref": "space-0007"
+        },
+        {
+          "question": "What does “UFO” stand for?",
+          "options": [
+            "Unknown floating orb",
+            "Unusual flying orbiter",
+            "Unidentified flying object",
+            "Universal flying object"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "A UFO is anything in the sky that people can’t identify.",
+          "ref": "space-0269"
+        },
+        {
+          "question": "Which animal was the first to orbit the Earth?",
+          "options": [
+            "Félicette the cat",
+            "Laika the dog",
+            "Albert the monkey",
+            "Ham the chimpanzee"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "Laika orbited Earth on Sputnik 2 in 1957.",
+          "ref": "space-0140"
+        },
+        {
+          "question": "How many moons does Mars have?",
+          "options": [
+            "1",
+            "2",
+            "0",
+            "4"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "Mars has two small moons, Phobos and Deimos.",
+          "ref": "space-0004"
+        },
+        {
+          "question": "Which engineer spotted the first volcanic plume on Io in Voyager 1 pictures?",
+          "options": [
+            "Carolyn Porco",
+            "Linda Morabito",
+            "Annie Cannon",
+            "Vera Rubin"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "She noticed a huge cloud off Io’s edge while checking navigation images.",
+          "ref": "space-0860"
+        },
+        {
+          "question": "Which planet has a moon called Triton?",
+          "options": [
+            "Uranus",
+            "Neptune",
+            "Saturn",
+            "Jupiter"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "Triton orbits Neptune backwards — the opposite way to the planet’s spin.",
+          "ref": "space-0151"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What shape is a typical rocket?",
+          "options": [
+            "Triangular like a pyramid",
+            "Square",
+            "Round and flat",
+            "Long and pointed"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Its slim shape helps it slice through the air.",
+          "ref": "space-0720"
+        },
+        {
+          "question": "Which November meteor shower seems to come from the constellation Leo?",
+          "options": [
+            "The Perseids",
+            "The Leonids",
+            "The Geminids",
+            "The Lyrids"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "It is named after the lion whose stars it seems to radiate from.",
+          "ref": "space-0822"
+        },
+        {
+          "question": "How many degrees of the sky does each zodiac sign cover?",
+          "options": [
+            "90",
+            "12",
+            "360",
+            "30"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Twelve equal slices of the 360-degree circle make 30 degrees each.",
+          "ref": "space-0925"
+        },
+        {
+          "question": "What is the largest planet in the solar system?",
+          "options": [
+            "Neptune",
+            "Saturn",
+            "Jupiter",
+            "Earth"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Jupiter is so big that more than 1,300 Earths could fit inside it.",
+          "ref": "space-0001"
+        },
+        {
+          "question": "Which comet, visible to the naked eye for months, appeared in 1997?",
+          "options": [
+            "Hale–Bopp",
+            "Halley’s Comet",
+            "Hyakutake",
+            "Swift–Tuttle"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "Hale–Bopp was one of the brightest comets of the 1900s.",
+          "ref": "space-0385"
+        },
+        {
+          "question": "Which star’s return warned ancient Egyptians that the Nile would soon flood?",
+          "options": [
+            "Sirius",
+            "Vega",
+            "Betelgeuse",
+            "Polaris"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "They watched for it rising at dawn and used it to mark their new year.",
+          "ref": "space-0952"
+        },
+        {
+          "question": "Which ESA satellite, launched in 2009, mapped the Big Bang’s afterglow in great detail?",
+          "options": [
+            "Hipparcos",
+            "Herschel",
+            "Planck",
+            "Gaia"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "It was named after a famous German physicist.",
+          "ref": "space-0879"
+        },
+        {
+          "question": "What does the Chandrasekhar limit describe?",
+          "options": [
+            "Max mass of a white dwarf",
+            "Min mass of a star",
+            "Max size of a planet",
+            "Max age of a galaxy"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "Beyond it, a dying star collapses further.",
+          "ref": "space-0569"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Why does the Moon shine?",
+          "options": [
+            "It glows by itself",
+            "It is on fire",
+            "Sunlight bounces off it",
+            "It has lights inside"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "The Moon makes no light of its own — it reflects light from the Sun.",
+          "ref": "space-0104"
+        },
+        {
+          "question": "Besides rock, which metal makes up many meteorites?",
+          "options": [
+            "Tin",
+            "Iron",
+            "Copper",
+            "Gold"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Some fall to Earth as heavy lumps of it.",
+          "ref": "space-0749"
+        },
+        {
+          "question": "Which company, founded by Elon Musk, builds reusable rockets?",
+          "options": [
+            "SpaceX",
+            "Boeing",
+            "Blue Horizon",
+            "Virgin Orbit"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Its rocket boosters can land back on Earth.",
+          "ref": "space-0426"
+        },
+        {
+          "question": "What does a returning capsule’s heat shield protect it from?",
+          "options": [
+            "Radio signals",
+            "Freezing in space",
+            "Meteor strikes",
+            "The heat of re-entry"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "The shield glows red-hot as the capsule plunges into the air.",
+          "ref": "space-0340"
+        },
+        {
+          "question": "Which private company’s Odysseus lander touched down on the Moon in 2024?",
+          "options": [
+            "Rocket Lab",
+            "SpaceX",
+            "Blue Origin",
+            "Intuitive Machines"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "It was the first US Moon landing since 1972.",
+          "ref": "space-0949"
+        },
+        {
+          "question": "Which constellation honours a Greek hero, son of Zeus and Danaë?",
+          "options": [
+            "Cepheus",
+            "Perseus",
+            "Hercules",
+            "Orion"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "This hero rescued the princess Andromeda from a sea monster.",
+          "ref": "space-1049"
+        },
+        {
+          "question": "Roughly how high above Earth are geostationary satellites?",
+          "options": [
+            "About 400 km",
+            "About 384,000 km",
+            "About 3,000 km",
+            "About 36,000 km"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "At that height they take a day to orbit and seem to hover.",
+          "ref": "space-0463"
+        },
+        {
+          "question": "What is the nearest big galaxy to the Milky Way?",
+          "options": [
+            "The Large Magellanic Cloud",
+            "The Whirlpool",
+            "The Sombrero",
+            "Andromeda"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "Andromeda is about 2.5 million light years away — and heading our way.",
+          "ref": "space-0143"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What is the cone-shaped part that carries astronauts back to Earth called?",
+          "options": [
+            "A launch pad",
+            "A capsule",
+            "A satellite",
+            "A booster"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "The crew sit inside it for the trip home.",
+          "ref": "space-0323"
+        },
+        {
+          "question": "About how long is a year on Mars?",
+          "options": [
+            "About ten Earth years",
+            "Exactly one Earth year",
+            "About 3 months",
+            "Nearly two Earth years"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Mars is farther from the Sun, so its orbit is longer.",
+          "ref": "space-0750"
+        },
+        {
+          "question": "Which country’s space agency is called JAXA?",
+          "options": [
+            "South Korea",
+            "Canada",
+            "Brazil",
+            "Japan"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Its name stands for Japan Aerospace Exploration Agency.",
+          "ref": "space-0622"
+        },
+        {
+          "question": "Which planet is eighth from the Sun?",
+          "options": [
+            "Uranus",
+            "Jupiter",
+            "Saturn",
+            "Neptune"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "In order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+          "ref": "planet-8"
+        },
+        {
+          "question": "On the spring and autumn equinoxes, where does the Sun rise?",
+          "options": [
+            "Due south",
+            "South-east",
+            "Due east",
+            "North-east"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "It sets due west on those days too.",
+          "ref": "space-1061"
+        },
+        {
+          "question": "Which space telescope, launched in 2021, is seen as Hubble’s successor?",
+          "options": [
+            "Spitzer",
+            "Chandra",
+            "Kepler",
+            "James Webb"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "The James Webb Space Telescope uses a giant gold mirror to see in infrared light.",
+          "ref": "space-0198"
+        },
+        {
+          "question": "Who is the oldest person to have walked on the Moon?",
+          "options": [
+            "Edgar Mitchell",
+            "John Young",
+            "Alan Shepard",
+            "Buzz Aldrin"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "He was 47 when he stepped on to the Moon in February 1971.",
+          "ref": "space-1074"
+        },
+        {
+          "question": "Which was the last Apollo mission to land on the Moon?",
+          "options": [
+            "Apollo 18",
+            "Apollo 20",
+            "Apollo 15",
+            "Apollo 17"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "Apollo 17 landed in December 1972, ending the Apollo Moon landings.",
+          "ref": "space-0306"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which zodiac sign is shown as a pair of fish?",
+          "options": [
+            "Capricorn",
+            "Pisces",
+            "Aquarius",
+            "Cancer"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "The two fish are tied together by a cord.",
+          "ref": "space-0337"
+        },
+        {
+          "question": "Which cartoon beagle is NASA’s mascot for astronaut safety?",
+          "options": [
+            "Odie",
+            "Scooby-Doo",
+            "Snoopy",
+            "Gromit"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "The Silver Snoopy award is given to workers.",
+          "ref": "space-0434"
+        },
+        {
+          "question": "Who was the first American to orbit the Earth, in 1962?",
+          "options": [
+            "John Glenn",
+            "Gus Grissom",
+            "Neil Armstrong",
+            "Alan Shepard"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "He flew again aged 77 on the Space Shuttle.",
+          "ref": "space-0550"
+        },
+        {
+          "question": "In which year is Halley’s Comet next due to return?",
+          "options": [
+            "2041",
+            "2076",
+            "2061",
+            "2100"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "It was last seen in the 1980s.",
+          "ref": "space-0759"
+        },
+        {
+          "question": "Which Swedish make of camera took the famous Apollo photos on the Moon?",
+          "options": [
+            "Polaroid",
+            "Leica",
+            "Hasselblad",
+            "Kodak"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "The cameras were left behind on the Moon; only the film came home.",
+          "ref": "space-0935"
+        },
+        {
+          "question": "How long does light from the Andromeda galaxy take to reach us?",
+          "options": [
+            "About 25 years",
+            "About 2.5 billion years",
+            "About 2.5 million years",
+            "About 2,500 years"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "We see it as it was long before modern humans existed.",
+          "ref": "space-0371"
+        },
+        {
+          "question": "Which of these is a dwarf planet?",
+          "options": [
+            "Ceres",
+            "Ganymede",
+            "Europa",
+            "Titan"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "Ceres is the biggest object in the asteroid belt. The others are moons.",
+          "ref": "space-0153"
+        },
+        {
+          "question": "Which 2020 mission brought back the first Moon samples in over 40 years?",
+          "options": [
+            "Chang’e 5",
+            "Hayabusa2",
+            "Luna 25",
+            "Chandrayaan 2"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "The Soviet Luna 24 had been the last to return Moon rock, in 1976.",
+          "ref": "space-0965"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "In The Clangers, where do the pink knitted creatures live?",
+          "options": [
+            "On a small planet",
+            "In a castle",
+            "Under the sea",
+            "In a lighthouse"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "They whistle to each other instead of talking.",
+          "ref": "space-0737"
+        },
+        {
+          "question": "Which British astronaut ran the London Marathon on the ISS in 2016?",
+          "options": [
+            "Helen Sharman",
+            "Piers Sellers",
+            "Michael Foale",
+            "Tim Peake"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Space",
+          "funFact": "Strapped to a treadmill, he finished in just over three and a half hours.",
+          "ref": "space-0928"
+        },
+        {
+          "question": "What was wrong with Hubble’s first images in 1990?",
+          "options": [
+            "Its camera was cracked",
+            "Its mirror was misshapen",
+            "Its solar panels failed",
+            "It faced the wrong way"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "Astronauts fitted it with “glasses” in 1993.",
+          "ref": "space-0673"
+        },
+        {
+          "question": "Which bright star marks the heart of Leo the lion?",
+          "options": [
+            "Capella",
+            "Spica",
+            "Procyon",
+            "Regulus"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "Its name means “little king”.",
+          "ref": "space-0766"
+        },
+        {
+          "question": "Which blue supergiant marks Orion’s foot?",
+          "options": [
+            "Spica",
+            "Rigel",
+            "Vega",
+            "Capella"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Space",
+          "funFact": "It is one of the brightest stars in our sky.",
+          "ref": "space-0665"
+        },
+        {
+          "question": "What mix-up doomed NASA’s Mars Climate Orbiter in 1999?",
+          "options": [
+            "Two different clocks",
+            "Two different languages",
+            "Imperial and metric units",
+            "Two different maps"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "One team used pound-force seconds, the other newton-seconds.",
+          "ref": "space-0877"
+        },
+        {
+          "question": "Which is the third-largest galaxy in our Local Group, after Andromeda and the Milky Way?",
+          "options": [
+            "Whirlpool Galaxy",
+            "Large Magellanic Cloud",
+            "Triangulum Galaxy",
+            "Sombrero Galaxy"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "It lies about three million light years away.",
+          "ref": "space-0967"
+        },
+        {
+          "question": "Roughly how high above Earth do GPS satellites orbit?",
+          "options": [
+            "About 384,000 km",
+            "About 36,000 km",
+            "About 400 km",
+            "About 20,000 km"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Space",
+          "funFact": "Each one circles Earth twice a day.",
+          "ref": "space-0977"
+        }
+      ]
+    }
+  ]
+}

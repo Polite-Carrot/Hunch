@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-28",
+  "number": 26,
+  "questions": [
+    {
+      "question": "What did people use a spinning wheel to make?",
+      "options": [
+        "Thread",
+        "Bread",
+        "Paper",
+        "Flour"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "History",
+      "funFact": "It twisted wool or flax fibres into yarn for weaving cloth.",
+      "ref": "history-1005"
+    },
+    {
+      "question": "What is the highest-value Bank of England note in everyday use?",
+      "options": [
+        "£5",
+        "£20",
+        "£100",
+        "£50"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "The £50 note is the biggest note you are likely to see in a shop.",
+      "ref": "general-0522"
+    },
+    {
+      "question": "Which small mammal digs tunnels and has tiny eyes and velvety fur?",
+      "options": [
+        "A mole",
+        "A rabbit",
+        "A hedgehog",
+        "A squirrel"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Moles leave behind little hills of soil called molehills.",
+      "ref": "nature-0316"
+    },
+    {
+      "question": "Which side of the body does the left half of your brain mainly control?",
+      "options": [
+        "The right side",
+        "The left side",
+        "Only the face",
+        "Only the legs"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "The signals cross over on their way down.",
+      "ref": "science-0930"
+    },
+    {
+      "question": "Which island in the Irish Sea has its own parliament, the Tynwald?",
+      "options": [
+        "Anglesey",
+        "Rathlin Island",
+        "The Isle of Man",
+        "Lambay Island"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Its TT motorcycle races are held on public roads.",
+      "ref": "geography-0585"
+    },
+    {
+      "question": "What is a pair of stars that orbit each other called?",
+      "options": [
+        "A binary star",
+        "A twin nebula",
+        "A double comet",
+        "A star cluster"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Binary stars are common – lots of the stars we see are actually pairs.",
+      "ref": "space-0205"
+    },
+    {
+      "question": "Who wrote “Don Quixote”?",
+      "options": [
+        "Miguel de Cervantes",
+        "Lope de Vega",
+        "Gabriel García Márquez",
+        "Dante Alighieri"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "Don Quixote famously charges at windmills he thinks are giants.",
+      "ref": "words-0198"
+    },
+    {
+      "question": "Which company invented the Post-it Note?",
+      "options": [
+        "Bic",
+        "Kodak",
+        "Xerox",
+        "3M"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "Its gentle glue came from a failed attempt to make a strong one.",
+      "ref": "general-0295"
+    }
+  ]
+}

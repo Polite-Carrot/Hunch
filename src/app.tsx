@@ -13,10 +13,14 @@ import { HowTo } from './screens/HowTo.tsx';
 import { Game } from './screens/Game.tsx';
 import { Results } from './screens/Results.tsx';
 import { Toast } from './components/Toast.tsx';
+import { PackLevels, PackList } from './screens/Levels.tsx';
+import { LevelDone } from './screens/LevelDone.tsx';
+import { loadLevelProgress, loadPack, loadPacks, recordLevel, type LevelProgress, type Pack, type PackMeta } from './data/levels.ts';
+import { LEVEL_RULES, packStars } from './game/levels.ts';
 import { syncReminders } from './services/reminders.ts';
 import { maybeAskForReview } from './services/review.ts';
 
-type Route = 'home' | 'howto' | 'game' | 'results';
+type Route = 'home' | 'howto' | 'game' | 'results' | 'packs' | 'pack' | 'level' | 'leveldone';
 const history = createHistory(kv);
 const SEEN_HOWTO = 'seenHowTo';
 
@@ -38,6 +42,14 @@ export function App() {
   const [fresh, setFresh] = useState(false);
   const [howtoThenPlay, setHowtoThenPlay] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
+  // Levels
+  const [packs, setPacks] = useState<PackMeta[] | null | undefined>(undefined);
+  const [levelProgress, setLevelProgress] = useState<LevelProgress>({});
+  const [packId, setPackId] = useState<string | null>(null);
+  const [pack, setPack] = useState<Pack | null | undefined>(undefined);
+  const [level, setLevel] = useState(0);
+  const [attempt, setAttempt] = useState(0);
+  const [levelEnd, setLevelEnd] = useState<{ state: GameState; prevBest: number | null } | null>(null);
   const toastTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
   // Load everything for the day up front so there are no spinners mid-game.
@@ -61,6 +73,32 @@ export function App() {
       live = false;
     };
   }, [today]);
+
+  // Level packs load in idle time after the daily, so Home can show stars without delaying first paint.
+  useEffect(() => {
+    if (puzzle === undefined || packs !== undefined) return;
+    loadPacks().then(setPacks);
+    loadLevelProgress().then(setLevelProgress);
+  }, [puzzle]);
+
+  const openPack = (id: string) => {
+    setPackId(id);
+    setPack(undefined);
+    loadPack(id).then(setPack);
+    setRoute('pack');
+  };
+  const playLevel = (i: number) => {
+    setLevel(i);
+    setAttempt((a) => a + 1);
+    setRoute('level');
+  };
+  const finishLevel = async (s: GameState) => {
+    if (s.status === 'playing' || !packId) return;
+    const prevBest = levelProgress[packId]?.[level] ?? null;
+    setLevelEnd({ state: s, prevBest });
+    setLevelProgress(await recordLevel(packId, level, s.status === 'bust' ? 0 : s.chips));
+  };
+  const packMeta = packs?.find((p) => p.id === packId);
 
   const result = useMemo(() => records.find((r) => r.date === today && r.mode === CLASSIC.id) ?? null, [records, today]);
   const stats = useMemo(() => computeStats(records, today, CLASSIC.startChips), [records, today]);
@@ -138,7 +176,51 @@ export function App() {
   const number = puzzle?.number ?? puzzleNumber(today, LAUNCH_DATE);
 
   let view;
-  if (route === 'howto') {
+  if (route === 'packs') {
+    view = (
+      <PackList
+        packs={packs}
+        progress={levelProgress}
+        onPack={openPack}
+        onBack={() => setRoute('home')}
+      />
+    );
+  } else if (route === 'pack' && packMeta) {
+    view = (
+      <PackLevels
+        meta={packMeta}
+        pack={pack}
+        best={levelProgress[packMeta.id] ?? []}
+        onLevel={playLevel}
+        onBack={() => setRoute('packs')}
+      />
+    );
+  } else if (route === 'level' && packMeta && pack?.levels[level]) {
+    view = (
+      <Game
+        key={`${packMeta.id}-${level}-${attempt}`}
+        puzzle={{ date: `${packMeta.id}-${level + 1}`, number: level + 1, theme: packMeta.title, questions: pack.levels[level].questions }}
+        rules={LEVEL_RULES}
+        initial={newGame({ date: `${packMeta.id}-${level + 1}`, number: level + 1, questions: pack.levels[level].questions }, LEVEL_RULES)}
+        onSave={finishLevel}
+        onDone={() => setRoute('leveldone')}
+        onQuit={() => setRoute('pack')}
+      />
+    );
+  } else if (route === 'leveldone' && packMeta && levelEnd) {
+    view = (
+      <LevelDone
+        key={`${level}-${attempt}`}
+        meta={packMeta}
+        level={level}
+        state={levelEnd.state}
+        prevBest={levelEnd.prevBest}
+        onNext={() => playLevel(level + 1)}
+        onReplay={() => playLevel(level)}
+        onBack={() => setRoute('pack')}
+      />
+    );
+  } else if (route === 'howto') {
     view = (
       <HowTo
         cta={howtoThenPlay ? 'Let’s play' : 'Got it'}
@@ -189,6 +271,8 @@ export function App() {
         onPlay={play}
         onHowTo={() => setRoute('howto')}
         onResults={() => setRoute('results')}
+        levels={packs ? { packs: packs.length, levels: packs.reduce((n, p) => n + p.levels, 0), stars: packs.reduce((n, p) => n + packStars(levelProgress[p.id] ?? []), 0) } : null}
+        onLevels={() => setRoute('packs')}
         onRollover={rollover}
       />
     );

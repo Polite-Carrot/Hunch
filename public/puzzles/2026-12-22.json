@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-22",
+  "number": 20,
+  "questions": [
+    {
+      "question": "What was the biggest room in a medieval castle, used for feasts, called?",
+      "options": [
+        "The great hall",
+        "The chapel",
+        "The armoury",
+        "The dungeon"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "History",
+      "funFact": "Lords, knights and servants often ate there together.",
+      "ref": "history-0807"
+    },
+    {
+      "question": "What is the plural of “sheep”?",
+      "options": [
+        "sheeps",
+        "sheep",
+        "shoop",
+        "sheepes"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "One sheep, two sheep.",
+      "ref": "plural-sheep"
+    },
+    {
+      "question": "Which subtitle is given to Star Wars Episode IV, the first film released?",
+      "options": [
+        "A New Hope",
+        "The Empire Strikes Back",
+        "The Phantom Menace",
+        "Return of the Jedi"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "It first reached cinemas in 1977.",
+      "ref": "space-0818"
+    },
+    {
+      "question": "Which high-kicking dance is famously performed at the Moulin Rouge in Paris?",
+      "options": [
+        "The foxtrot",
+        "The polka",
+        "The waltz",
+        "The can-can"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "Dancers flick up their frilly skirts in a line.",
+      "ref": "general-0955"
+    },
+    {
+      "question": "What is the chemical symbol for platinum?",
+      "options": [
+        "Pa",
+        "P",
+        "Pt",
+        "Pl"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "The symbol for platinum is Pt.",
+      "ref": "el-platinum"
+    },
+    {
+      "question": "Hanoi is the capital of which country?",
+      "options": [
+        "Iraq",
+        "Vietnam",
+        "Saudi Arabia",
+        "Jordan"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Hanoi is the capital of Vietnam.",
+      "ref": "capr-vietnam"
+    },
+    {
+      "question": "Which tiny insect pollinates figs from inside the fruit?",
+      "options": [
+        "The honeybee",
+        "The fruit fly",
+        "The fig wasp",
+        "The hoverfly"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "Each type of fig usually has its own wasp species.",
+      "ref": "nature-0544"
+    },
+    {
+      "question": "In poetry, what is a dactyl?",
+      "options": [
+        "Two stressed beats",
+        "A ten-syllable line",
+        "One unstressed, one stressed",
+        "One stressed, two unstressed"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "Its name comes from the Greek for “finger”.",
+      "ref": "words-0857"
+    }
+  ]
+}

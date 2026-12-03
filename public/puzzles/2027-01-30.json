@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-30",
+  "number": 59,
+  "questions": [
+    {
+      "question": "Before sugar was common, what did ancient Egyptians and Romans use to sweeten food?",
+      "options": [
+        "Treacle",
+        "Maple syrup",
+        "Jam",
+        "Honey"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "History",
+      "funFact": "It was collected from wild nests and later from kept hives.",
+      "ref": "history-0612"
+    },
+    {
+      "question": "Which plant, kissed under at Christmas, grows on trees as a parasite?",
+      "options": [
+        "Mistletoe",
+        "Holly",
+        "Ivy",
+        "Moss"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Its white berries are poisonous to us.",
+      "ref": "nature-0402"
+    },
+    {
+      "question": "What does the suffix “-er” often show, as in “teacher”?",
+      "options": [
+        "The past",
+        "A question",
+        "A person who does it",
+        "More than one"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "A baker bakes and a singer sings.",
+      "ref": "words-0910"
+    },
+    {
+      "question": "Which planet is an “ice giant” along with Neptune?",
+      "options": [
+        "Saturn",
+        "Uranus",
+        "Mars",
+        "Jupiter"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Ice giants contain lots of water, ammonia and methane ices.",
+      "ref": "space-0283"
+    },
+    {
+      "question": "Which science studies how living things and their surroundings affect each other?",
+      "options": [
+        "Ecology",
+        "Anatomy",
+        "Astronomy",
+        "Geology"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Ecologists study food webs, habitats and how nature fits together.",
+      "ref": "science-0365"
+    },
+    {
+      "question": "What is the capital of Finland?",
+      "options": [
+        "Helsinki",
+        "Turku",
+        "Oulu",
+        "Tampere"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Helsinki is the capital of Finland. Tampere is another city there.",
+      "ref": "cap-finland"
+    },
+    {
+      "question": "What does a horologist make and repair?",
+      "options": [
+        "Clocks and watches",
+        "Violins",
+        "Telescopes",
+        "Maps"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "Its name comes from the Greek for “hour”.",
+      "ref": "general-0477"
+    },
+    {
+      "question": "Which dinosaur had a tall sail on its back?",
+      "options": [
+        "Diplodocus",
+        "Spinosaurus",
+        "Iguanodon",
+        "Allosaurus"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "Spinosaurus probably spent much of its time hunting fish.",
+      "ref": "nature-0274"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-13",
+  "number": 42,
+  "questions": [
+    {
+      "question": "Which clever sea animal clicks and whistles to talk?",
+      "options": [
+        "A jellyfish",
+        "A starfish",
+        "A dolphin",
+        "A crab"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Dolphins even seem to have whistles that work like names.",
+      "ref": "nature-0216"
+    },
+    {
+      "question": "What is it called when a spacecraft comes back into Earth’s air?",
+      "options": [
+        "Docking",
+        "Lift-off",
+        "Countdown",
+        "Re-entry"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Re-entry makes the spacecraft glow red hot as it plunges through the air.",
+      "ref": "space-0267"
+    },
+    {
+      "question": "In which sport do racers weave between pairs of flags down a snowy slope in a slalom?",
+      "options": [
+        "Swimming",
+        "Cycling",
+        "Rowing",
+        "Skiing"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "The skier must pass between each pair of gates.",
+      "ref": "general-0824"
+    },
+    {
+      "question": "What is a poem written in praise of something called?",
+      "options": [
+        "A riddle",
+        "A ballad",
+        "An ode",
+        "An elegy"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Keats wrote one to a nightingale.",
+      "ref": "words-0324"
+    },
+    {
+      "question": "What was the codename for Germany’s 1941 invasion of the Soviet Union?",
+      "options": [
+        "Operation Overlord",
+        "Operation Market Garden",
+        "Operation Sea Lion",
+        "Operation Barbarossa"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "History",
+      "funFact": "It was named after a medieval emperor.",
+      "ref": "history-0775"
+    },
+    {
+      "question": "Which US city is home to the 192-metre Gateway Arch?",
+      "options": [
+        "Denver",
+        "St. Louis",
+        "Memphis",
+        "Kansas City"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "It celebrates the city as the “Gateway to the West”.",
+      "ref": "geography-0466"
+    },
+    {
+      "question": "Which compound is the main ingredient of limestone and chalk?",
+      "options": [
+        "Iron oxide",
+        "Calcium carbonate",
+        "Silicon dioxide",
+        "Sodium chloride"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "Vinegar makes it fizz.",
+      "ref": "science-0457"
+    },
+    {
+      "question": "Who commanded Apollo 12?",
+      "options": [
+        "Alan Shepard",
+        "Jim Lovell",
+        "Pete Conrad",
+        "Gene Cernan"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Space",
+      "funFact": "He was the third person to walk on the Moon.",
+      "ref": "space-0775"
+    }
+  ]
+}

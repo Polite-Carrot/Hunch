@@ -4,7 +4,7 @@ import { CLASSIC } from '../game/rules.ts';
 import { emojiRow } from '../game/share.ts';
 import { fromKey } from '../data/date.ts';
 import { Header, ThemeToggle } from '../components/Header.tsx';
-import { ArrowRight, Chip, Flame, Help } from '../components/Icons.tsx';
+import { ArrowRight, Chip, Flame, Help, Star } from '../components/Icons.tsx';
 import { Countdown } from '../components/Countdown.tsx';
 
 interface Props {
@@ -18,6 +18,8 @@ interface Props {
   onHowTo(): void;
   onResults(): void;
   onRollover(): void;
+  levels: { packs: number; levels: number; stars: number } | null;
+  onLevels(): void;
 }
 
 export function Home(p: Props) {
@@ -99,6 +101,22 @@ export function Home(p: Props) {
           )}
         </section>
 
+        {p.levels && (
+          <button class="card levels-card" onClick={p.onLevels}>
+            <span class="levels-card-body">
+              <span class="eyebrow">More to play</span>
+              <b>Levels</b>
+              <span class="muted small">
+                {p.levels.packs} packs · {p.levels.levels} levels · <Star size={12} class="on" /> {p.levels.stars}/{p.levels.levels * 3}
+              </span>
+            </span>
+            <span class="levels-card-icons" aria-hidden="true">
+              🌍🧪🪐
+            </span>
+            <ArrowRight />
+          </button>
+        )}
+
         {p.stats.played > 0 && (
           <section class="mini-stats" aria-label="Your stats">
             <div>
@@ -115,9 +133,14 @@ export function Home(p: Props) {
             </div>
           </section>
         )}
-        <button class="link" onClick={p.onHowTo}>
-          How to play
-        </button>
+        <nav class="home-links">
+          <button class="link" onClick={p.onHowTo}>
+            How to play
+          </button>
+          <a class="link" href={`${import.meta.env.BASE_URL}answers/`}>
+            Past answers
+          </a>
+        </nav>
       </main>
     </div>
   );

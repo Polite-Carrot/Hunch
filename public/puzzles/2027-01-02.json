@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-02",
+  "number": 31,
+  "questions": [
+    {
+      "question": "Which of these can cause tooth decay if you eat too much?",
+      "options": [
+        "Carrots",
+        "Cucumber",
+        "Sticky sweets",
+        "Celery"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Bacteria in your mouth turn sugar into acid that harms teeth.",
+      "ref": "science-0293"
+    },
+    {
+      "question": "Dartmoor National Park, famous for its wild ponies, lies in which English county?",
+      "options": [
+        "Cornwall",
+        "Kent",
+        "Devon",
+        "Norfolk"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Rocky granite tors poke up from the open moorland.",
+      "ref": "geography-0734"
+    },
+    {
+      "question": "What do trees form in winter that open into leaves in spring?",
+      "options": [
+        "Buds",
+        "Cones",
+        "Roots",
+        "Berries"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Tight little buds hold the new leaves folded up inside.",
+      "ref": "nature-0809"
+    },
+    {
+      "question": "What is the currency of Switzerland?",
+      "options": [
+        "The krone",
+        "The euro",
+        "The pound",
+        "The Swiss franc"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "Switzerland kept its own franc instead of joining the euro.",
+      "ref": "general-0203"
+    },
+    {
+      "question": "Which Hawaiian volcano has some of the world’s best telescopes?",
+      "options": [
+        "Vesuvius",
+        "Krakatoa",
+        "Mount Etna",
+        "Mauna Kea"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Above the clouds, its summit has dark, clear skies.",
+      "ref": "space-0556"
+    },
+    {
+      "question": "Which English king was executed in 1649?",
+      "options": [
+        "Richard III",
+        "Charles I",
+        "Charles II",
+        "James II"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "History",
+      "funFact": "After his death, England had no monarch for 11 years.",
+      "ref": "history-0204"
+    },
+    {
+      "question": "Which language gave English the word “robot”?",
+      "options": [
+        "Czech",
+        "Japanese",
+        "German",
+        "Russian"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "It first appeared in Karel Čapek’s 1920 play R.U.R., from “robota”, forced labour.",
+      "ref": "words-0194"
+    },
+    {
+      "question": "Which strait separates Sri Lanka from India?",
+      "options": [
+        "The Sunda Strait",
+        "The Bab-el-Mandeb",
+        "The Palk Strait",
+        "The Strait of Malacca"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "It is shallow, with a chain of islets called Adam’s Bridge.",
+      "ref": "geography-0694"
+    }
+  ]
+}

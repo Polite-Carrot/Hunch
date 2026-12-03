@@ -6,6 +6,9 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # Nightly, to publish the answer page for the day that has just ended everywhere.
+  schedule:
+    - cron: '20 12 * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,6 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Scheduled runs start from the default branch; always deploy main.
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22

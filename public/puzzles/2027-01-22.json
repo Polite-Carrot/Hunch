@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-22",
+  "number": 51,
+  "questions": [
+    {
+      "question": "Which country’s people are nicknamed “Kiwis”?",
+      "options": [
+        "Ireland",
+        "Australia",
+        "Canada",
+        "New Zealand"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The nickname comes from the country’s flightless bird.",
+      "ref": "geography-0421"
+    },
+    {
+      "question": "What is the main chip that carries out a computer’s instructions called?",
+      "options": [
+        "The keyboard",
+        "The router",
+        "The monitor",
+        "The processor"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "It is often called the “brain” of the computer.",
+      "ref": "science-0506"
+    },
+    {
+      "question": "Which is the only big cat that lives in social groups?",
+      "options": [
+        "Leopard",
+        "Jaguar",
+        "Lion",
+        "Tiger"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Related females often stay together for life.",
+      "ref": "nature-0695"
+    },
+    {
+      "question": "Who showed in 1628 that blood circulates around the body?",
+      "options": [
+        "William Harvey",
+        "Andreas Vesalius",
+        "Galen",
+        "Hippocrates"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "His book on the heart’s pumping upset many old ideas.",
+      "ref": "history-0374"
+    },
+    {
+      "question": "Which planet is often called the Morning Star?",
+      "options": [
+        "Venus",
+        "Saturn",
+        "Jupiter",
+        "Mars"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Venus shines brilliantly near the horizon before sunrise, so it earned this nickname.",
+      "ref": "space-0196"
+    },
+    {
+      "question": "Who wrote “The Wind in the Willows”?",
+      "options": [
+        "Lewis Carroll",
+        "A.A. Milne",
+        "J.M. Barrie",
+        "Kenneth Grahame"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Kenneth Grahame first told stories of Mole, Ratty and Toad to his young son.",
+      "ref": "words-0241"
+    },
+    {
+      "question": "What is a chesterfield?",
+      "options": [
+        "A folding table",
+        "A deep-buttoned leather sofa",
+        "A tall chest of drawers",
+        "A bedside lamp"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "Its arms and back are the same height.",
+      "ref": "general-0577"
+    },
+    {
+      "question": "Which type of low, flat, grey cloud often covers the whole sky like a blanket?",
+      "options": [
+        "Cumulus",
+        "Cirrus",
+        "Altocumulus",
+        "Stratus"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "Its name comes from the Latin for “layer”.",
+      "ref": "science-0556"
+    }
+  ]
+}

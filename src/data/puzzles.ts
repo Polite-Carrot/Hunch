@@ -51,4 +51,5 @@ export function staticSource(base: string): PuzzleSource {
  * Web: same-origin /puzzles/. Native apps should set VITE_PUZZLE_BASE to the hosted
  * puzzles URL (e.g. https://example.com/puzzles/) so new days arrive without an app update.
  */
-export const puzzles: PuzzleSource = staticSource(import.meta.env.VITE_PUZZLE_BASE || `${import.meta.env.BASE_URL}puzzles/`);
+export const PUZZLE_BASE = import.meta.env.VITE_PUZZLE_BASE || `${import.meta.env.BASE_URL}puzzles/`;
+export const puzzles: PuzzleSource = staticSource(PUZZLE_BASE);

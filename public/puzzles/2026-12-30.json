@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-30",
+  "number": 28,
+  "questions": [
+    {
+      "question": "Which small blue-and-yellow garden bird hangs upside down on feeders?",
+      "options": [
+        "Blue tit",
+        "Blackbird",
+        "Robin",
+        "Magpie"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "It is a very agile acrobat.",
+      "ref": "nature-0688"
+    },
+    {
+      "question": "What were the bouncing bombs of the 1943 Dambusters raid used to attack?",
+      "options": [
+        "Railways",
+        "Dams",
+        "Warships",
+        "Bridges"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "History",
+      "funFact": "The bombs were spun backwards so they skipped across the water.",
+      "ref": "history-0931"
+    },
+    {
+      "question": "Which dance from Argentina is performed by couples in a close hold?",
+      "options": [
+        "The tango",
+        "The jig",
+        "The conga",
+        "The polka"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "It began in Buenos Aires.",
+      "ref": "general-0429"
+    },
+    {
+      "question": "In August 2026, which mainland European country saw a total solar eclipse?",
+      "options": [
+        "Italy",
+        "Spain",
+        "Germany",
+        "France"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The Moon’s shadow crossed Greenland, Iceland and Spain as the Sun hung low.",
+      "ref": "space-0956"
+    },
+    {
+      "question": "What does it mean to get “cold feet”?",
+      "options": [
+        "To have last-minute nerves",
+        "To be unfriendly",
+        "To feel lazy",
+        "To catch a chill"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "People often get cold feet just before a big step, like a wedding.",
+      "ref": "words-0249"
+    },
+    {
+      "question": "The Achilles tendon joins your calf muscles to which part of the body?",
+      "options": [
+        "Your toes",
+        "Your heel",
+        "Your knee",
+        "Your hip"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It is named after a Greek hero.",
+      "ref": "science-0836"
+    },
+    {
+      "question": "Bucharest is the capital of which country?",
+      "options": [
+        "Romania",
+        "Lithuania",
+        "Switzerland",
+        "Spain"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "Bucharest is the capital of Romania.",
+      "ref": "capr-romania"
+    },
+    {
+      "question": "Which British explorer named Africa’s largest lake after the queen in 1858?",
+      "options": [
+        "Richard Burton",
+        "Henry Stanley",
+        "Mungo Park",
+        "John Hanning Speke"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "History",
+      "funFact": "He believed, rightly, that it was a source of the Nile.",
+      "ref": "history-1086"
+    }
+  ]
+}

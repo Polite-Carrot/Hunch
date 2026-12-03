@@ -1,0 +1,1169 @@
+{
+  "id": "geography",
+  "title": "Geography",
+  "icon": "🌍",
+  "colour": "#3b7bf7",
+  "blurb": "Capitals, rivers, flags and far-off places",
+  "levels": [
+    {
+      "questions": [
+        {
+          "question": "In which season is it usually coldest in Britain?",
+          "options": [
+            "Winter",
+            "Summer",
+            "Autumn",
+            "Spring"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Time for woolly hats, scarves and maybe snowmen!",
+          "ref": "geography-0197"
+        },
+        {
+          "question": "What weather brings thunder and lightning?",
+          "options": [
+            "A heatwave",
+            "A drought",
+            "A thunderstorm",
+            "A breeze"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Count the seconds between flash and bang to guess how far away it is.",
+          "ref": "geography-0429"
+        },
+        {
+          "question": "In which direction does the Sun rise?",
+          "options": [
+            "North",
+            "East",
+            "West",
+            "South"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The Sun rises in the east and sets in the west because the Earth spins.",
+          "ref": "geography-0122"
+        },
+        {
+          "question": "Which US city is nicknamed “the Big Apple”?",
+          "options": [
+            "Boston",
+            "Los Angeles",
+            "New York",
+            "Chicago"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "New York City is made up of five boroughs, including Manhattan!",
+          "ref": "geography-0214"
+        },
+        {
+          "question": "What is the capital of Sweden?",
+          "options": [
+            "Stockholm",
+            "Uppsala",
+            "Gothenburg",
+            "Malmö"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Stockholm is the capital of Sweden. Gothenburg is another city there.",
+          "ref": "cap-sweden"
+        },
+        {
+          "question": "In which country are Cappadocia’s “fairy chimney” rock towers?",
+          "options": [
+            "Egypt",
+            "Turkey",
+            "Iran",
+            "Greece"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Visitors float over them in hot-air balloons.",
+          "ref": "geography-0463"
+        },
+        {
+          "question": "What is the capital of Chile?",
+          "options": [
+            "Concepción",
+            "Santiago",
+            "Antofagasta",
+            "Valparaíso"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Santiago is the capital of Chile. Valparaíso is another city there.",
+          "ref": "cap-chile"
+        },
+        {
+          "question": "Which busy shipping strait lies between Malaysia and Indonesia’s Sumatra?",
+          "options": [
+            "The Strait of Dover",
+            "The Bering Strait",
+            "The Strait of Malacca",
+            "The Strait of Hormuz"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "A big share of the world’s sea trade passes through it.",
+          "ref": "geography-0329"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "In which country is the Eiffel Tower?",
+          "options": [
+            "Spain",
+            "Italy",
+            "Germany",
+            "France"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The Eiffel Tower stands in Paris. It was finished in 1889.",
+          "ref": "geography-0021"
+        },
+        {
+          "question": "What is the North Pole mostly covered in?",
+          "options": [
+            "Trees",
+            "Sand",
+            "Ice",
+            "Grass"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "There’s no land at the North Pole – just thick ice floating on the Arctic Ocean.",
+          "ref": "geography-0124"
+        },
+        {
+          "question": "What do we call a big area of countryside protected for its wildlife and views?",
+          "options": [
+            "A car park",
+            "A national park",
+            "A building site",
+            "A theme park"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "People can walk, camp and spot animals in many national parks.",
+          "ref": "geography-0711"
+        },
+        {
+          "question": "What is the currency of Norway?",
+          "options": [
+            "The Swedish krona",
+            "The euro",
+            "The Norwegian krone",
+            "The pound"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Norway is not in the European Union, so it keeps its own money.",
+          "ref": "geography-0562"
+        },
+        {
+          "question": "What is the nickname of Sydney Harbour Bridge?",
+          "options": [
+            "The Rainbow",
+            "The Big Arch",
+            "The Iron Bow",
+            "The Coathanger"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Its shape inspired the name.",
+          "ref": "geography-0444"
+        },
+        {
+          "question": "In Australia, what are wildfires in the countryside usually called?",
+          "options": [
+            "Firestorms",
+            "Bushfires",
+            "Sandstorms",
+            "Heatwaves"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Australia’s countryside is often called “the bush”.",
+          "ref": "geography-0946"
+        },
+        {
+          "question": "What usually carves out a U-shaped valley?",
+          "options": [
+            "A river",
+            "The wind",
+            "The sea",
+            "A glacier"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Rivers tend to cut V-shaped valleys instead!",
+          "ref": "geography-0245"
+        },
+        {
+          "question": "What is the capital of Nigeria?",
+          "options": [
+            "Kano",
+            "Lagos",
+            "Abuja",
+            "Ibadan"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Abuja is the capital of Nigeria. Lagos is another city there.",
+          "ref": "cap-nigeria"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which of these cities is in England?",
+          "options": [
+            "Lagos",
+            "Leeds",
+            "Lima",
+            "Lyon"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "It lies in West Yorkshire.",
+          "ref": "geography-0819"
+        },
+        {
+          "question": "What do we call the open land with farms and fields outside towns?",
+          "options": [
+            "The countryside",
+            "A city centre",
+            "A glacier",
+            "A harbour"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Cows, sheep and tractors are all common sights there.",
+          "ref": "geography-0630"
+        },
+        {
+          "question": "What is the capital of India?",
+          "options": [
+            "New Delhi",
+            "Mumbai",
+            "Kolkata",
+            "Bengaluru"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "New Delhi is the capital of India. Mumbai is another city there.",
+          "ref": "cap-india"
+        },
+        {
+          "question": "Ibiza, a Mediterranean party island, belongs to which country?",
+          "options": [
+            "Spain",
+            "Greece",
+            "Italy",
+            "Portugal"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "It is one of the Balearic Islands.",
+          "ref": "geography-0851"
+        },
+        {
+          "question": "Which language is widely spoken in Kenya and Tanzania?",
+          "options": [
+            "Hindi",
+            "Zulu",
+            "Arabic",
+            "Swahili"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "“Jambo!” is a friendly Swahili greeting.",
+          "ref": "geography-0954"
+        },
+        {
+          "question": "Which country was once known as Rhodesia?",
+          "options": [
+            "Zimbabwe",
+            "Malawi",
+            "Zambia",
+            "Botswana"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Zimbabwe means “houses of stone” in the Shona language.",
+          "ref": "geography-0988"
+        },
+        {
+          "question": "What is the capital of Cuba?",
+          "options": [
+            "Trinidad",
+            "Havana",
+            "Varadero",
+            "Santiago de Cuba"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Havana is the capital of Cuba. Santiago de Cuba is another city there.",
+          "ref": "cap-cuba"
+        },
+        {
+          "question": "Which line mostly follows 180° longitude?",
+          "options": [
+            "The equator",
+            "The prime meridian",
+            "The Tropic of Capricorn",
+            "The International Date Line"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Cross it heading west and you jump forward a whole day!",
+          "ref": "geography-0183"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What do we call the number of people who live in a place?",
+          "options": [
+            "Its population",
+            "Its altitude",
+            "Its climate",
+            "Its border"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Cities have far larger populations than villages.",
+          "ref": "geography-0724"
+        },
+        {
+          "question": "What word describes air that feels damp and sticky?",
+          "options": [
+            "Humid",
+            "Parched",
+            "Frosty",
+            "Breezy"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Rainforests are humid all year round.",
+          "ref": "geography-0643"
+        },
+        {
+          "question": "In which country is the ancient city of Machu Picchu?",
+          "options": [
+            "Mexico",
+            "Chile",
+            "Peru",
+            "Bolivia"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The Incas built Machu Picchu high in the Andes mountains.",
+          "ref": "geography-0130"
+        },
+        {
+          "question": "Which famous waterfalls lie on the border of the USA and Canada?",
+          "options": [
+            "Angel Falls",
+            "Iguazu Falls",
+            "Victoria Falls",
+            "Niagara Falls"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Niagara is really three waterfalls together, including the Horseshoe Falls.",
+          "ref": "geography-0138"
+        },
+        {
+          "question": "Which Australian state is the city of Melbourne in?",
+          "options": [
+            "Queensland",
+            "Tasmania",
+            "Victoria",
+            "South Australia"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The state shares its name with a famous queen.",
+          "ref": "geography-0379"
+        },
+        {
+          "question": "Which US city is nicknamed the “Mile High City”?",
+          "options": [
+            "Denver",
+            "Phoenix",
+            "Dallas",
+            "Seattle"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Denver sits about one mile above sea level.",
+          "ref": "geography-0969"
+        },
+        {
+          "question": "Durdle Door, a famous natural limestone arch, is on the coast of which English county?",
+          "options": [
+            "Dorset",
+            "Devon",
+            "Cornwall",
+            "Kent"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "It is part of the Jurassic Coast World Heritage Site.",
+          "ref": "geography-0861"
+        },
+        {
+          "question": "What is the highest mountain in Austria?",
+          "options": [
+            "The Dachstein",
+            "The Zugspitze",
+            "The Grossglockner",
+            "The Matterhorn"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "A scenic high alpine road leads up near it.",
+          "ref": "geography-0893"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What do we call a fast, spinning funnel of wind?",
+          "options": [
+            "A rainbow",
+            "A tornado",
+            "A breeze",
+            "A drizzle"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The fastest tornado winds can whirl at over 300 miles per hour!",
+          "ref": "geography-0116"
+        },
+        {
+          "question": "What trick of the eye can make travellers see water in a hot desert?",
+          "options": [
+            "A rainbow",
+            "An oasis",
+            "A mirage",
+            "A dune"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Hot air bends light so the ground seems to shimmer.",
+          "ref": "geography-0805"
+        },
+        {
+          "question": "Which large bay lies to the east of India?",
+          "options": [
+            "Hudson Bay",
+            "The Bay of Biscay",
+            "The Bay of Bengal",
+            "Botany Bay"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "It touches India, Bangladesh and Myanmar.",
+          "ref": "geography-0737"
+        },
+        {
+          "question": "Which US national park in California is famous for El Capitan and Half Dome?",
+          "options": [
+            "Zion",
+            "Yellowstone",
+            "Yosemite",
+            "Acadia"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Tall granite cliffs and waterfalls draw millions of visitors.",
+          "ref": "geography-0740"
+        },
+        {
+          "question": "What is the capital of Iraq?",
+          "options": [
+            "Basra",
+            "Erbil",
+            "Mosul",
+            "Baghdad"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Baghdad is the capital of Iraq. Basra is another city there.",
+          "ref": "cap-iraq"
+        },
+        {
+          "question": "What is a huge bowl-shaped volcanic crater formed by a collapse called?",
+          "options": [
+            "A moraine",
+            "A fjord",
+            "A caldera",
+            "A geyser"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Yellowstone sits inside a giant one.",
+          "ref": "geography-0480"
+        },
+        {
+          "question": "What is the capital of Uganda?",
+          "options": [
+            "Entebbe",
+            "Gulu",
+            "Jinja",
+            "Kampala"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Kampala is the capital of Uganda. Entebbe is another city there.",
+          "ref": "cap-uganda"
+        },
+        {
+          "question": "What is the world’s largest river delta?",
+          "options": [
+            "The Niger Delta",
+            "The Nile Delta",
+            "The Mekong Delta",
+            "The Ganges Delta"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "It’s home to the Sundarbans, land of the Bengal tiger!",
+          "ref": "geography-0264"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "On most maps, which way is north?",
+          "options": [
+            "Towards the bottom",
+            "Towards the right",
+            "Towards the left",
+            "Towards the top"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "That is why maps have a little arrow to check.",
+          "ref": "geography-0533"
+        },
+        {
+          "question": "Which mountain range runs down the west of South America?",
+          "options": [
+            "The Andes",
+            "The Alps",
+            "The Rockies",
+            "The Urals"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The Andes is the longest mountain range above water in the world.",
+          "ref": "geography-0129"
+        },
+        {
+          "question": "What is the longest river in South America?",
+          "options": [
+            "The Amazon",
+            "The Magdalena",
+            "The Paraná",
+            "The Orinoco"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The Amazon carries more water than any other river on Earth.",
+          "ref": "geography-0128"
+        },
+        {
+          "question": "Which is the second-largest ocean in the world?",
+          "options": [
+            "The Southern",
+            "The Indian",
+            "The Atlantic",
+            "The Arctic"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The Atlantic covers about a fifth of Earth’s surface.",
+          "ref": "geography-0950"
+        },
+        {
+          "question": "Lake Tahoe lies on the border of California and which other state?",
+          "options": [
+            "Utah",
+            "Oregon",
+            "Nevada",
+            "Arizona"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "It is famous for clear blue water and skiing nearby.",
+          "ref": "geography-0770"
+        },
+        {
+          "question": "What is the capital of Kenya?",
+          "options": [
+            "Mombasa",
+            "Kisumu",
+            "Nairobi",
+            "Nakuru"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Nairobi is the capital of Kenya. Mombasa is another city there.",
+          "ref": "cap-kenya"
+        },
+        {
+          "question": "What is the capital of Madagascar?",
+          "options": [
+            "Mahajanga",
+            "Toamasina",
+            "Antsirabe",
+            "Antananarivo"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Antananarivo is the capital of Madagascar. Toamasina is another city there.",
+          "ref": "cap-madagascar"
+        },
+        {
+          "question": "Lake Bled, with its tiny island church, is in which country?",
+          "options": [
+            "Croatia",
+            "Austria",
+            "Switzerland",
+            "Slovenia"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Its backdrop is the Julian Alps.",
+          "ref": "geography-0904"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which continent is Canada in?",
+          "options": [
+            "Asia",
+            "Europe",
+            "North America",
+            "South America"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "It shares the continent with its southern neighbour.",
+          "ref": "geography-0353"
+        },
+        {
+          "question": "In which US state is the city of Atlanta?",
+          "options": [
+            "Alabama",
+            "Georgia",
+            "Tennessee",
+            "Florida"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Coca-Cola was invented there in 1886.",
+          "ref": "geography-0542"
+        },
+        {
+          "question": "What is the capital of Mexico?",
+          "options": [
+            "Monterrey",
+            "Guadalajara",
+            "Cancún",
+            "Mexico City"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Mexico City is the capital of Mexico. Cancún is another city there.",
+          "ref": "cap-mexico"
+        },
+        {
+          "question": "Which country does Greenland belong to?",
+          "options": [
+            "Denmark",
+            "Canada",
+            "Norway",
+            "Iceland"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "It governs most of its own affairs.",
+          "ref": "geography-0545"
+        },
+        {
+          "question": "In which US state is Death Valley, one of the hottest places on Earth?",
+          "options": [
+            "California",
+            "Arizona",
+            "Texas",
+            "Utah"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "It holds a record air temperature of 134°F (56.7°C).",
+          "ref": "geography-0470"
+        },
+        {
+          "question": "Which Indian state is famous for its peaceful backwaters and houseboats?",
+          "options": [
+            "Rajasthan",
+            "Kerala",
+            "Punjab",
+            "Assam"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Coconut palms line its calm waterways.",
+          "ref": "geography-0869"
+        },
+        {
+          "question": "What is the longest river in Italy?",
+          "options": [
+            "The Po",
+            "The Adige",
+            "The Tiber",
+            "The Arno"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "It flows across the north into the Adriatic.",
+          "ref": "geography-0404"
+        },
+        {
+          "question": "Which US state borders only one other state?",
+          "options": [
+            "Hawaii",
+            "Florida",
+            "Maine",
+            "Alaska"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Maine’s only neighbour is New Hampshire.",
+          "ref": "geography-0333"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What do you need to travel to most other countries?",
+          "options": [
+            "A compass",
+            "An atlas",
+            "A passport",
+            "A globe"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "It shows who you are and which country you come from.",
+          "ref": "geography-0636"
+        },
+        {
+          "question": "Which US city is nicknamed the “City of Angels”?",
+          "options": [
+            "San Francisco",
+            "San Diego",
+            "Los Angeles",
+            "Las Vegas"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "“Los Angeles” is Spanish for “the angels”.",
+          "ref": "geography-0961"
+        },
+        {
+          "question": "Into which ocean does the Amazon River flow?",
+          "options": [
+            "The Arctic",
+            "The Indian",
+            "The Pacific",
+            "The Atlantic"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Its plume of fresh water spreads far out to sea.",
+          "ref": "geography-0826"
+        },
+        {
+          "question": "Which line of latitude lies about 23.5° north of the equator?",
+          "options": [
+            "The Tropic of Capricorn",
+            "The Antarctic Circle",
+            "The Arctic Circle",
+            "The Tropic of Cancer"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "On midsummer’s day the Sun is directly overhead there at noon!",
+          "ref": "geography-0230"
+        },
+        {
+          "question": "What is the capital of Northern Ireland?",
+          "options": [
+            "Belfast",
+            "Armagh",
+            "Lisburn",
+            "Newry"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Belfast is the capital of Northern Ireland. Armagh is another city there.",
+          "ref": "cap-northern-ireland"
+        },
+        {
+          "question": "Lake Nasser in Egypt was created by building which dam?",
+          "options": [
+            "The Aswan High Dam",
+            "The Kariba Dam",
+            "The Hoover Dam",
+            "The Three Gorges Dam"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Lake Nasser is one of the largest man-made lakes in the world.",
+          "ref": "geography-0993"
+        },
+        {
+          "question": "Which of these countries is doubly landlocked?",
+          "options": [
+            "Luxembourg",
+            "Austria",
+            "Switzerland",
+            "Liechtenstein"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Liechtenstein is surrounded only by countries that have no coast themselves.",
+          "ref": "geography-0170"
+        },
+        {
+          "question": "Which is the most populous city in the US state of Florida?",
+          "options": [
+            "Tampa",
+            "Jacksonville",
+            "Miami",
+            "Orlando"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "It sprawls over a huge area beside the St Johns River.",
+          "ref": "geography-0897"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "In which US state is the city of Seattle?",
+          "options": [
+            "Washington",
+            "Idaho",
+            "Oregon",
+            "Montana"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "It shares its name with the first US president.",
+          "ref": "geography-0383"
+        },
+        {
+          "question": "What is the capital of Russia?",
+          "options": [
+            "Kazan",
+            "Novosibirsk",
+            "Moscow",
+            "St Petersburg"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Moscow is the capital of Russia. St Petersburg is another city there.",
+          "ref": "cap-russia"
+        },
+        {
+          "question": "Which very salty lake makes swimmers float easily?",
+          "options": [
+            "The Dead Sea",
+            "The Red Sea",
+            "The Black Sea",
+            "The Caspian Sea"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "It’s so salty that almost no fish or plants can live in it.",
+          "ref": "geography-0162"
+        },
+        {
+          "question": "The Trans-Siberian Railway runs from Moscow to which Pacific port city?",
+          "options": [
+            "Irkutsk",
+            "Murmansk",
+            "Vladivostok",
+            "Novosibirsk"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "The journey takes about a week and crosses seven time-zone changes.",
+          "ref": "geography-0768"
+        },
+        {
+          "question": "Which English city is nicknamed the “Steel City”?",
+          "options": [
+            "Leicester",
+            "Sheffield",
+            "Newcastle",
+            "Coventry"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Its cutlery and stainless steel made it world famous.",
+          "ref": "geography-0570"
+        },
+        {
+          "question": "Galway is in which of Ireland’s four traditional provinces?",
+          "options": [
+            "Munster",
+            "Ulster",
+            "Leinster",
+            "Connacht"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Connacht lies in the west of the island.",
+          "ref": "geography-0689"
+        },
+        {
+          "question": "Which huge tropical wetland is shared by Brazil, Bolivia and Paraguay?",
+          "options": [
+            "The Sundarbans",
+            "The Pantanal",
+            "The Everglades",
+            "The Okavango Delta"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "It is a famous place to spot jaguars and capybaras.",
+          "ref": "geography-0800"
+        },
+        {
+          "question": "What is the largest natural lake in Wales?",
+          "options": [
+            "Llyn Brianne",
+            "Bala Lake",
+            "Lake Vyrnwy",
+            "Llyn Padarn"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "It lies in the Snowdonia National Park.",
+          "ref": "geography-0601"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Cairo is the capital of which country?",
+          "options": [
+            "Zimbabwe",
+            "Ghana",
+            "Morocco",
+            "Egypt"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Cairo is the capital of Egypt.",
+          "ref": "capr-egypt"
+        },
+        {
+          "question": "In which English county is the city of Norwich?",
+          "options": [
+            "Norfolk",
+            "Essex",
+            "Cumbria",
+            "Suffolk"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "It lies in the east of England, near the Broads.",
+          "ref": "geography-0651"
+        },
+        {
+          "question": "Which Indian city lies beside the Yamuna river, close to the Taj Mahal?",
+          "options": [
+            "Mumbai",
+            "Jaipur",
+            "Kolkata",
+            "Agra"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Agra was once the capital of the Mughal Empire.",
+          "ref": "geography-0665"
+        },
+        {
+          "question": "What is the currency of Saudi Arabia?",
+          "options": [
+            "The dinar",
+            "The riyal",
+            "The dirham",
+            "The lira"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Its symbol is a bit like a curly letter R.",
+          "ref": "geography-0680"
+        },
+        {
+          "question": "Which former prison island lies in San Francisco Bay?",
+          "options": [
+            "Staten Island",
+            "Ellis Island",
+            "Long Island",
+            "Alcatraz"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Its prison closed in 1963.",
+          "ref": "geography-0769"
+        },
+        {
+          "question": "Which sea lies between India and the Arabian Peninsula?",
+          "options": [
+            "The Bay of Bengal",
+            "The Timor Sea",
+            "The Andaman Sea",
+            "The Arabian Sea"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Summer winds blow across it, bringing rain to the land.",
+          "ref": "geography-0599"
+        },
+        {
+          "question": "In which Irish county are the Cliffs of Moher?",
+          "options": [
+            "County Cork",
+            "County Kerry",
+            "County Clare",
+            "County Donegal"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "They rise over 200 metres above the Atlantic.",
+          "ref": "geography-0487"
+        },
+        {
+          "question": "The Thar Desert straddles India and which other country?",
+          "options": [
+            "Nepal",
+            "Iran",
+            "Pakistan",
+            "Afghanistan"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "It is also called the Great Indian Desert.",
+          "ref": "geography-0605"
+        }
+      ]
+    }
+  ]
+}

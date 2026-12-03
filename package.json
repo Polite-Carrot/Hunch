@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-puzzles.mjs",
+    "content": "node scripts/build-content.mjs",
     "test": "node --test \"test/*.test.ts\"",
     "size": "node scripts/size-report.mjs"
   },

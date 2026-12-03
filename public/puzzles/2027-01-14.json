@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-14",
+  "number": 43,
+  "questions": [
+    {
+      "question": "Why do astronaut helmets have a gold-coloured visor?",
+      "options": [
+        "To look smart",
+        "To keep air in",
+        "To block bright sunlight",
+        "To see in the dark"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "The thin gold layer works like sunglasses.",
+      "ref": "space-0507"
+    },
+    {
+      "question": "Which grumpy green character stole Christmas in a Dr Seuss book?",
+      "options": [
+        "Kermit",
+        "The Hulk",
+        "The Grinch",
+        "Yoda"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "His heart was “two sizes too small”.",
+      "ref": "general-0430"
+    },
+    {
+      "question": "Which revolutionary took power in Cuba in 1959?",
+      "options": [
+        "Hugo Chávez",
+        "Simón Bolívar",
+        "Fidel Castro",
+        "Che Guevara"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "History",
+      "funFact": "He led Cuba for nearly fifty years.",
+      "ref": "history-1042"
+    },
+    {
+      "question": "Which Scottish mountain bird turns white in winter?",
+      "options": [
+        "The ptarmigan",
+        "The capercaillie",
+        "The golden eagle",
+        "The snow goose"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Its winter feathers blend in with the snow.",
+      "ref": "nature-0931"
+    },
+    {
+      "question": "What is the longest river in Europe?",
+      "options": [
+        "The Danube",
+        "The Dnieper",
+        "The Volga",
+        "The Rhine"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "The Volga flows through Russia and empties into the Caspian Sea.",
+      "ref": "geography-0166"
+    },
+    {
+      "question": "What is the dome-shaped muscle beneath the lungs that helps you breathe?",
+      "options": [
+        "The bladder",
+        "The pancreas",
+        "The spleen",
+        "The diaphragm"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It flattens when you breathe in and draws air into the lungs.",
+      "ref": "science-0430"
+    },
+    {
+      "question": "The word “companion” literally means someone you share what with?",
+      "options": [
+        "Wine",
+        "A home",
+        "Bread",
+        "A road"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "It comes from the Latin “com” (with) and “panis”.",
+      "ref": "words-0534"
+    },
+    {
+      "question": "What is a fear of the number 13 called?",
+      "options": [
+        "Acrophobia",
+        "Claustrophobia",
+        "Agoraphobia",
+        "Triskaidekaphobia"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "From the Greek for “three and ten”.",
+      "ref": "general-0152"
+    }
+  ]
+}

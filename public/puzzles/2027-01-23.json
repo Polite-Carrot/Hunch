@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-23",
+  "number": 52,
+  "questions": [
+    {
+      "question": "How many wheels does a unicycle have?",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "Riders have to balance very carefully.",
+      "ref": "general-0808"
+    },
+    {
+      "question": "Which English seaside resort is famous for its tower and Pleasure Beach?",
+      "options": [
+        "Bournemouth",
+        "Blackpool",
+        "Margate",
+        "Skegness"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Its tower was inspired by the one in Paris.",
+      "ref": "geography-0646"
+    },
+    {
+      "question": "What do Americans call a British “torch”?",
+      "options": [
+        "A spotlight",
+        "A candle",
+        "A lantern",
+        "A flashlight"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Used to find your way in the dark.",
+      "ref": "words-0398"
+    },
+    {
+      "question": "Which sea turtle is the largest in the world?",
+      "options": [
+        "Green turtle",
+        "Loggerhead",
+        "Leatherback",
+        "Hawksbill"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Its shell is leathery, and it can weigh over 500 kg.",
+      "ref": "nature-0722"
+    },
+    {
+      "question": "What is it called when the Moon passes in front of a star and hides it?",
+      "options": [
+        "A conjunction",
+        "An eclipse",
+        "An occultation",
+        "A transit"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The star winks out in an instant, because the Moon has no air.",
+      "ref": "space-1050"
+    },
+    {
+      "question": "Who developed the first successful polio vaccine in the 1950s?",
+      "options": [
+        "Edward Jenner",
+        "Florence Nightingale",
+        "Robert Koch",
+        "Jonas Salk"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It protected millions of children.",
+      "ref": "science-0437"
+    },
+    {
+      "question": "Which Welsh prince led a major revolt against English rule from 1400?",
+      "options": [
+        "Owain Glyndŵr",
+        "Hywel Dda",
+        "Rhodri Mawr",
+        "Llywelyn the Great"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "History",
+      "funFact": "His supporters proclaimed him Prince of Wales.",
+      "ref": "history-0701"
+    },
+    {
+      "question": "Which volcano on Martinique destroyed the town of Saint-Pierre in 1902?",
+      "options": [
+        "Mount Etna",
+        "Mount Pelée",
+        "Soufrière Hills",
+        "Popocatépetl"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "A survivor was found in a thick-walled prison cell.",
+      "ref": "geography-0994"
+    }
+  ]
+}

@@ -1,0 +1,1169 @@
+{
+  "id": "nature",
+  "title": "Nature",
+  "icon": "🐾",
+  "colour": "#ff8700",
+  "blurb": "Animals, plants and the living world",
+  "levels": [
+    {
+      "questions": [
+        {
+          "question": "What colour are most crows?",
+          "options": [
+            "Pink",
+            "Orange",
+            "Black",
+            "Yellow"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Crows are glossy black and very clever birds.",
+          "ref": "nature-0208"
+        },
+        {
+          "question": "What is a pig’s home on a farm called?",
+          "options": [
+            "A stable",
+            "A sty",
+            "A coop",
+            "A hutch"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Pigs love a muddy wallow to stay cool.",
+          "ref": "nature-0465"
+        },
+        {
+          "question": "What is a baby plant called when it first pushes up out of its seed?",
+          "options": [
+            "A seedling",
+            "A stem",
+            "A branch",
+            "A bulb"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "A seedling’s first leaves help it start making food.",
+          "ref": "nature-0295"
+        },
+        {
+          "question": "Which bat feeds on blood?",
+          "options": [
+            "The pipistrelle",
+            "The horseshoe bat",
+            "The vampire bat",
+            "The fruit bat"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Vampire bats live in Central and South America.",
+          "ref": "nature-0308"
+        },
+        {
+          "question": "Which stripy insect builds a papery nest and stings?",
+          "options": [
+            "A ladybird",
+            "A wasp",
+            "A moth",
+            "A dragonfly"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Wasps make paper by chewing wood into a pulp.",
+          "ref": "nature-0315"
+        },
+        {
+          "question": "Which spiky trees provide much of a giraffe’s food?",
+          "options": [
+            "Pines",
+            "Willows",
+            "Acacias",
+            "Palms"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "A giraffe’s tough tongue wraps around the thorns.",
+          "ref": "nature-0998"
+        },
+        {
+          "question": "What do we call an animal that is active at night?",
+          "options": [
+            "Migratory",
+            "Dormant",
+            "Nocturnal",
+            "Diurnal"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Owls, bats and hedgehogs are nocturnal. Animals active in the day are diurnal.",
+          "ref": "nature-0107"
+        },
+        {
+          "question": "Which ‘shy’ plant folds its leaves when touched?",
+          "options": [
+            "The Venus flytrap",
+            "The sensitive plant",
+            "The waterlily",
+            "The aloe"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "The leaves close within seconds and slowly reopen.",
+          "ref": "nature-0845"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which farm animal gives us bacon and ham?",
+          "options": [
+            "A hen",
+            "A goat",
+            "A sheep",
+            "A pig"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Pigs are clever and curious animals.",
+          "ref": "nature-0569"
+        },
+        {
+          "question": "Which small animal squeaks and nibbles cheese in cartoons?",
+          "options": [
+            "A hedgehog",
+            "A mouse",
+            "A frog",
+            "A hen"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Real mice prefer seeds and grain.",
+          "ref": "nature-0576"
+        },
+        {
+          "question": "What do pet tortoises mostly eat?",
+          "options": [
+            "Leafy plants",
+            "Fish",
+            "Meat",
+            "Bread"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Dandelion leaves are a favourite.",
+          "ref": "nature-0776"
+        },
+        {
+          "question": "Which is the smallest breed of dog?",
+          "options": [
+            "The Chihuahua",
+            "The Poodle",
+            "The Dachshund",
+            "The Beagle"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Many Chihuahuas weigh less than a bag of sugar.",
+          "ref": "nature-0989"
+        },
+        {
+          "question": "Where do polar bears live?",
+          "options": [
+            "The Arctic",
+            "The Sahara",
+            "Antarctica",
+            "The Amazon"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Polar bears live around the North Pole. Penguins live in the south — they never meet in the wild.",
+          "ref": "nature-0025"
+        },
+        {
+          "question": "What happens to an animal’s body temperature during hibernation?",
+          "options": [
+            "It rises",
+            "It doubles",
+            "It stays the same",
+            "It drops"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Cooling down saves energy through the long winter.",
+          "ref": "nature-0999"
+        },
+        {
+          "question": "What is a group of lions called?",
+          "options": [
+            "A flock",
+            "A pride",
+            "A pack",
+            "A herd"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Lions live in prides. Wolves live in packs.",
+          "ref": "nature-0009"
+        },
+        {
+          "question": "Which giant flightless New Zealand birds were hunted to extinction by about 1500?",
+          "options": [
+            "Elephant birds",
+            "Great auks",
+            "Dodos",
+            "Moas"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "The biggest stood taller than a man.",
+          "ref": "nature-0540"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which farm bird goes “cluck”?",
+          "options": [
+            "A hen",
+            "A swan",
+            "A goose",
+            "A turkey"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Hens chatter softly to their chicks.",
+          "ref": "nature-0583"
+        },
+        {
+          "question": "Which animal croaks and hops about near ponds?",
+          "options": [
+            "A fox",
+            "A bee",
+            "A frog",
+            "A mouse"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Male frogs croak loudly to attract a mate.",
+          "ref": "nature-0215"
+        },
+        {
+          "question": "What kind of animal is a whale?",
+          "options": [
+            "Reptile",
+            "Amphibian",
+            "Fish",
+            "Mammal"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Whales breathe air and feed their young milk, so they are mammals, not fish.",
+          "ref": "kind-a-whale"
+        },
+        {
+          "question": "Which monkeys in Japan are famous for bathing in hot springs?",
+          "options": [
+            "Japanese macaques",
+            "Spider monkeys",
+            "Howler monkeys",
+            "Capuchins"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "They keep warm in snowy winters.",
+          "ref": "nature-0707"
+        },
+        {
+          "question": "Which British garden bird is known for its red breast?",
+          "options": [
+            "The magpie",
+            "The blackbird",
+            "The robin",
+            "The sparrow"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Robins often appear on Christmas cards and sing all through winter.",
+          "ref": "nature-0151"
+        },
+        {
+          "question": "Which dinosaur had a thick, dome-shaped skull?",
+          "options": [
+            "Allosaurus",
+            "Pachycephalosaurus",
+            "Iguanodon",
+            "Brachiosaurus"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Its name means “thick-headed lizard”.",
+          "ref": "nature-1017"
+        },
+        {
+          "question": "Which frog can survive being frozen solid in winter?",
+          "options": [
+            "Poison dart frog",
+            "Wood frog",
+            "Red-eyed tree frog",
+            "American bullfrog"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Its heart stops beating until it thaws.",
+          "ref": "nature-0734"
+        },
+        {
+          "question": "Which birds feed their chicks on “crop milk”?",
+          "options": [
+            "Owls",
+            "Eagles",
+            "Pigeons",
+            "Swans"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "Both parent pigeons make the milky food in their throats.",
+          "ref": "nature-0337"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which tall wading bird often stands on one leg?",
+          "options": [
+            "A hen",
+            "A duck",
+            "A flamingo",
+            "A penguin"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "It may do so to save body heat.",
+          "ref": "nature-0365"
+        },
+        {
+          "question": "Which tiny sea animal has a head shaped like a horse’s?",
+          "options": [
+            "A jellyfish",
+            "A crab",
+            "A seahorse",
+            "A starfish"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Seahorses swim upright, unlike most fish.",
+          "ref": "nature-0297"
+        },
+        {
+          "question": "What is a group of wolves called?",
+          "options": [
+            "A herd",
+            "A pack",
+            "A pride",
+            "A school"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "A group of wolves is called a pack.",
+          "ref": "group-wolves"
+        },
+        {
+          "question": "Why do some people cut small holes in their garden fences?",
+          "options": [
+            "So hedgehogs can roam",
+            "To keep bees out",
+            "To measure the wind",
+            "To let in sunlight"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Hedgehogs need to travel far each night to find food.",
+          "ref": "nature-0905"
+        },
+        {
+          "question": "Which snake kills its prey by squeezing it?",
+          "options": [
+            "A cobra",
+            "A rattlesnake",
+            "A python",
+            "An adder"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Constrictors coil round prey until it can’t breathe.",
+          "ref": "nature-0304"
+        },
+        {
+          "question": "Which is the largest frog in the world?",
+          "options": [
+            "The tree frog",
+            "The cane toad",
+            "The bullfrog",
+            "The goliath frog"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "It lives in West Africa and can weigh over three kilograms.",
+          "ref": "nature-0816"
+        },
+        {
+          "question": "Which garden bird smashes snails on a stone “anvil”?",
+          "options": [
+            "The house sparrow",
+            "The robin",
+            "The wren",
+            "The song thrush"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "It repeats each song phrase two or three times.",
+          "ref": "nature-0634"
+        },
+        {
+          "question": "Which Madagascan animal taps trees and pulls out grubs with a long thin finger?",
+          "options": [
+            "The tarsier",
+            "The sloth",
+            "The meerkat",
+            "The aye-aye"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "The aye-aye is a lemur with a very long middle finger.",
+          "ref": "nature-0355"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which purple flower smells lovely and is loved by bees?",
+          "options": [
+            "Lavender",
+            "Thistle",
+            "Nettle",
+            "Dandelion"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Its oil is used in soaps and perfumes.",
+          "ref": "nature-0374"
+        },
+        {
+          "question": "Which red fruit has its tiny seeds on the outside?",
+          "options": [
+            "A cherry",
+            "A strawberry",
+            "A tomato",
+            "A raspberry"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Each “seed” is actually a separate little fruit.",
+          "ref": "nature-0581"
+        },
+        {
+          "question": "Which shaggy, long-horned cattle breed is iconic in Scotland?",
+          "options": [
+            "The Highland cow",
+            "The Hereford",
+            "The Jersey",
+            "The Friesian"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Its long shaggy coat keeps out wind and rain.",
+          "ref": "nature-0607"
+        },
+        {
+          "question": "Which wild cat has tufts of black hair on the tips of its ears?",
+          "options": [
+            "The leopard",
+            "The jaguar",
+            "The lynx",
+            "The cheetah"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Lynx ear tufts may help with hearing and signalling.",
+          "ref": "nature-0986"
+        },
+        {
+          "question": "What do we call a plant that lives for many years?",
+          "options": [
+            "An ephemeral",
+            "A perennial",
+            "A biennial",
+            "An annual"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Annuals live just one year, biennials two – perennials keep coming back.",
+          "ref": "nature-0163"
+        },
+        {
+          "question": "Seaweeds belong to which group of living things?",
+          "options": [
+            "Ferns",
+            "Algae",
+            "Mosses",
+            "Fungi"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "They have no true roots, stems or leaves.",
+          "ref": "nature-0407"
+        },
+        {
+          "question": "In which forest does the famous Major Oak stand?",
+          "options": [
+            "Kielder Forest",
+            "The New Forest",
+            "Epping Forest",
+            "Sherwood Forest"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "The Major Oak is said to be Robin Hood’s hideout.",
+          "ref": "nature-0344"
+        },
+        {
+          "question": "Whales, dolphins and porpoises all belong to which group?",
+          "options": [
+            "Cetaceans",
+            "Pinnipeds",
+            "Sirenians",
+            "Crustaceans"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "Pinnipeds are seals, sea lions and walruses.",
+          "ref": "nature-0346"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What is the thick main stem of a tree called?",
+          "options": [
+            "The trunk",
+            "The crown",
+            "The leaf",
+            "The twig"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "The trunk holds up the branches and carries water and food.",
+          "ref": "nature-0860"
+        },
+        {
+          "question": "Gloucester Old Spot is a breed of which farm animal?",
+          "options": [
+            "Sheep",
+            "Pig",
+            "Cow",
+            "Goat"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "These pigs have floppy ears and black spots.",
+          "ref": "nature-1002"
+        },
+        {
+          "question": "Why can coconuts reach beaches on far-off islands?",
+          "options": [
+            "Volcanoes throw them",
+            "They swim using tiny fins",
+            "They float on ocean currents",
+            "Birds always carry them"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "A thick husk keeps the seed afloat for months.",
+          "ref": "nature-0897"
+        },
+        {
+          "question": "What is a baby kangaroo called?",
+          "options": [
+            "Owlet",
+            "Joey",
+            "Leveret",
+            "Fawn"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "A baby kangaroo is called a joey.",
+          "ref": "baby-kangaroo"
+        },
+        {
+          "question": "Quinine, once used to fight malaria, comes from the bark of which tree?",
+          "options": [
+            "Cedar",
+            "Cinchona",
+            "Yew",
+            "Willow"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Tonic water still contains a little of it.",
+          "ref": "nature-0511"
+        },
+        {
+          "question": "What are deer antlers made of?",
+          "options": [
+            "Cartilage",
+            "Keratin",
+            "Bone",
+            "Ivory"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Male deer shed their bony antlers and grow a new set every year.",
+          "ref": "nature-0169"
+        },
+        {
+          "question": "Which rare wild cat lives in the Scottish Highlands?",
+          "options": [
+            "Puma",
+            "Ocelot",
+            "Lynx",
+            "Scottish wildcat"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "It is nicknamed the “Highland tiger”.",
+          "ref": "nature-0345"
+        },
+        {
+          "question": "What do some humpback whales blow to trap fish?",
+          "options": [
+            "Jets of mud",
+            "Clouds of sand",
+            "A net of bubbles",
+            "A cloud of ink"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "They swim in a spiral and blow bubbles around their prey.",
+          "ref": "nature-0963"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which bird do many families eat on Christmas Day?",
+          "options": [
+            "Parrot",
+            "Owl",
+            "Turkey",
+            "Robin"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Turkeys are big birds that gobble loudly on farms.",
+          "ref": "nature-0447"
+        },
+        {
+          "question": "What kind of animal is a penguin?",
+          "options": [
+            "Fish",
+            "Amphibian",
+            "Bird",
+            "Reptile"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Penguins can’t fly, but they have feathers and lay eggs — they’re birds.",
+          "ref": "kind-a-penguin"
+        },
+        {
+          "question": "Which bird can turn its head about 270 degrees?",
+          "options": [
+            "The robin",
+            "The owl",
+            "The pigeon",
+            "The duck"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Its eyes are fixed in place so it must turn its neck.",
+          "ref": "nature-0382"
+        },
+        {
+          "question": "What do bears do in autumn to get ready for winter?",
+          "options": [
+            "Eat huge amounts of food",
+            "Fly south",
+            "Build a nest in a tree",
+            "Dig for gold"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "They put on thick layers of fat to live on.",
+          "ref": "nature-0907"
+        },
+        {
+          "question": "What is the biggest kind of shark?",
+          "options": [
+            "The whale shark",
+            "The tiger shark",
+            "The hammerhead",
+            "The great white"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Whale sharks can be over 12 metres long — but they eat tiny plankton.",
+          "ref": "nature-0110"
+        },
+        {
+          "question": "What is the long winter sleep of some animals called?",
+          "options": [
+            "Migration",
+            "Metamorphosis",
+            "Hibernation",
+            "Camouflage"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Hedgehogs and some bears hibernate to survive the winter.",
+          "ref": "nature-0108"
+        },
+        {
+          "question": "What does a cuttlefish’s cuttlebone help it do?",
+          "options": [
+            "Dig into sand",
+            "Crack open shells",
+            "Control its buoyancy",
+            "Change colour"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "Gas and liquid in its chambers adjust how it floats.",
+          "ref": "nature-0846"
+        },
+        {
+          "question": "T. rex and Velociraptor both belonged to which dinosaur group?",
+          "options": [
+            "Theropods",
+            "Sauropods",
+            "Ceratopsians",
+            "Ornithopods"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "Theropods walked on two legs and mostly ate meat.",
+          "ref": "nature-0840"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which big farm building stores hay and shelters animals?",
+          "options": [
+            "A windmill",
+            "A castle",
+            "A barn",
+            "A lighthouse"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Many old barns have huge wooden doors.",
+          "ref": "nature-0565"
+        },
+        {
+          "question": "Why do emperor penguins huddle together in winter?",
+          "options": [
+            "To hunt",
+            "To sleep standing up",
+            "To hide",
+            "To keep warm"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "They take turns to stand on the cold outside.",
+          "ref": "nature-0593"
+        },
+        {
+          "question": "Which crop is grown in flooded paddy fields?",
+          "options": [
+            "Wheat",
+            "Rice",
+            "Oats",
+            "Barley"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "It feeds around half the people on Earth.",
+          "ref": "nature-0597"
+        },
+        {
+          "question": "Which is the world’s longest venomous snake?",
+          "options": [
+            "Inland taipan",
+            "King cobra",
+            "Adder",
+            "Black mamba"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "King cobras can grow to over 4 metres long.",
+          "ref": "nature-0323"
+        },
+        {
+          "question": "What do we call a scientist who studies insects?",
+          "options": [
+            "An ornithologist",
+            "A geologist",
+            "An entomologist",
+            "A botanist"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "There are more known kinds of insect than of any other animal.",
+          "ref": "nature-0244"
+        },
+        {
+          "question": "What is a group of geese on the ground called?",
+          "options": [
+            "A pod",
+            "A gaggle",
+            "A school",
+            "A pride"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "A group of geese on the ground is called a gaggle.",
+          "ref": "group-geese-on-the-ground"
+        },
+        {
+          "question": "Which is the only continent with no native ants?",
+          "options": [
+            "South America",
+            "Europe",
+            "Australia",
+            "Antarctica"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "Ants live on every continent except icy Antarctica.",
+          "ref": "nature-0123"
+        },
+        {
+          "question": "Which fish-eating dinosaur, with a huge thumb claw, was found in Surrey in 1983?",
+          "options": [
+            "Hadrosaurus",
+            "Allosaurus",
+            "Velociraptor",
+            "Baryonyx"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "Its name means “heavy claw”.",
+          "ref": "nature-1046"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What is the largest animal on Earth?",
+          "options": [
+            "Great white shark",
+            "Giraffe",
+            "Blue whale",
+            "African elephant"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "The blue whale can grow to about 30 metres long — the biggest animal ever known.",
+          "ref": "nature-0003"
+        },
+        {
+          "question": "What is a group of ants called?",
+          "options": [
+            "A pod",
+            "A pride",
+            "A colony",
+            "A gaggle"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "A group of ants is called a colony.",
+          "ref": "group-ants"
+        },
+        {
+          "question": "What does a frog use to help push food down its throat?",
+          "options": [
+            "Its front feet",
+            "Its back legs",
+            "Its tail",
+            "Its eyeballs"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Frogs blink their eyes down into the mouth to shove food along.",
+          "ref": "nature-1030"
+        },
+        {
+          "question": "What colour are a beaver’s big front teeth?",
+          "options": [
+            "Orange",
+            "Grey",
+            "Yellow",
+            "White"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Iron in the enamel makes them extra tough as well as orange.",
+          "ref": "nature-0622"
+        },
+        {
+          "question": "What is a group of dolphins called?",
+          "options": [
+            "A pride",
+            "A troop",
+            "A pod",
+            "A gaggle"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "A group of dolphins is called a pod.",
+          "ref": "group-dolphins"
+        },
+        {
+          "question": "What are the fallen nuts of beech trees, a feast for wildlife, called?",
+          "options": [
+            "Burrs",
+            "Keys",
+            "Conkers",
+            "Mast"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "In “mast years” beeches drop huge crops of nuts.",
+          "ref": "nature-1037"
+        },
+        {
+          "question": "Which flightless North Atlantic seabird went extinct in 1844?",
+          "options": [
+            "The puffin",
+            "The great auk",
+            "The guillemot",
+            "The razorbill"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "It looked rather like a large penguin.",
+          "ref": "nature-0427"
+        },
+        {
+          "question": "Which golden-furred British mammal hibernates in a woven nest on the ground?",
+          "options": [
+            "The water vole",
+            "The hazel dormouse",
+            "The harvest mouse",
+            "The wood mouse"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "It can sleep for over half the year.",
+          "ref": "nature-0549"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which snake spreads a wide hood when it feels threatened?",
+          "options": [
+            "Cobra",
+            "Adder",
+            "Boa constrictor",
+            "Python"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "The hood is a flap of loose skin around its neck.",
+          "ref": "nature-0480"
+        },
+        {
+          "question": "Which Australian bird is famous for a call like loud laughter?",
+          "options": [
+            "Emu",
+            "Kookaburra",
+            "Cockatoo",
+            "Lyrebird"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "It calls out at dawn and dusk.",
+          "ref": "nature-0613"
+        },
+        {
+          "question": "Which farmland bird is named after its “pee-wit” call?",
+          "options": [
+            "The curlew",
+            "The skylark",
+            "The partridge",
+            "The lapwing"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Lapwings have a wispy crest and tumble through the air in spring.",
+          "ref": "nature-1032"
+        },
+        {
+          "question": "Which animal can sleep standing up by locking its legs?",
+          "options": [
+            "The cat",
+            "The horse",
+            "The pig",
+            "The dog"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Horses lie down for their deepest sleep, though.",
+          "ref": "nature-0250"
+        },
+        {
+          "question": "Pet cats are descended from which wild cat?",
+          "options": [
+            "The African wildcat",
+            "The jaguarundi",
+            "The lynx",
+            "The Scottish wildcat"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Nature",
+          "funFact": "Farmers valued early cats for keeping mice away from grain.",
+          "ref": "nature-0937"
+        },
+        {
+          "question": "Dragonflies and damselflies belong to which insect order?",
+          "options": [
+            "Coleoptera",
+            "Odonata",
+            "Mantodea",
+            "Neuroptera"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "The name comes from a Greek word for “tooth”.",
+          "ref": "nature-0743"
+        },
+        {
+          "question": "Which desert lizard can squirt blood from its eyes to scare predators?",
+          "options": [
+            "Gecko",
+            "Horned lizard",
+            "Monitor lizard",
+            "Iguana"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "Its blood tastes foul to dogs and coyotes.",
+          "ref": "nature-0349"
+        },
+        {
+          "question": "What is a group of flamingos called?",
+          "options": [
+            "A flamboyance",
+            "A parliament",
+            "A troop",
+            "A murder"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "A group of flamingos is called a flamboyance.",
+          "ref": "group-flamingos"
+        }
+      ]
+    }
+  ]
+}

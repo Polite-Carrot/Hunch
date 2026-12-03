@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-19",
+  "number": 48,
+  "questions": [
+    {
+      "question": "What fills a hot air balloon to make it rise?",
+      "options": [
+        "Cold air",
+        "Sand",
+        "Hot air",
+        "Water"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "A burner roars to keep the balloon aloft.",
+      "ref": "science-0470"
+    },
+    {
+      "question": "Who wrote the “Harry Potter” books?",
+      "options": [
+        "Jacqueline Wilson",
+        "J.K. Rowling",
+        "C.S. Lewis",
+        "Enid Blyton"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "The first book came out in 1997 – and the boy wizard became a worldwide hit.",
+      "ref": "words-0145"
+    },
+    {
+      "question": "In which country is Kruger National Park, famous for safaris?",
+      "options": [
+        "Kenya",
+        "South Africa",
+        "Namibia",
+        "Botswana"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "You might spot lions, rhinos, elephants and buffalo.",
+      "ref": "geography-0553"
+    },
+    {
+      "question": "Which British surgeon pioneered using carbolic acid to keep operations germ-free?",
+      "options": [
+        "James Simpson",
+        "Humphry Davy",
+        "Joseph Lister",
+        "Edward Jenner"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "History",
+      "funFact": "His spray cut deaths from infection after surgery.",
+      "ref": "history-0368"
+    },
+    {
+      "question": "Which star cluster is also called the Seven Sisters?",
+      "options": [
+        "The Southern Cross",
+        "The Pleiades",
+        "The Plough",
+        "The Hyades"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "In Greek myth the Pleiades were seven sisters, daughters of Atlas.",
+      "ref": "space-0282"
+    },
+    {
+      "question": "Many lizards can drop and regrow what?",
+      "options": [
+        "Their eyes",
+        "Their tongue",
+        "Their tail",
+        "Their legs"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "The dropped tail wriggles to distract the predator.",
+      "ref": "nature-0245"
+    },
+    {
+      "question": "How many players does a baseball team have on the field when fielding?",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "8"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "Nine fielders cover the diamond, including the pitcher and catcher.",
+      "ref": "general-0229"
+    },
+    {
+      "question": "Who wrote the 1869 novel “Lorna Doone”?",
+      "options": [
+        "R.D. Blackmore",
+        "Wilkie Collins",
+        "Thomas Hardy",
+        "Anthony Trollope"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "It is a romance set on Exmoor.",
+      "ref": "words-0961"
+    }
+  ]
+}

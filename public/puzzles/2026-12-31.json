@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-31",
+  "number": 29,
+  "questions": [
+    {
+      "question": "Which spacecraft can you spot crossing the night sky like a fast, bright star?",
+      "options": [
+        "The ISS",
+        "A Mars rover",
+        "Voyager 1",
+        "The Moon lander"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Look soon after sunset or before sunrise.",
+      "ref": "space-0500"
+    },
+    {
+      "question": "Sound cannot travel through which of these?",
+      "options": [
+        "Air",
+        "Steel",
+        "A vacuum",
+        "Water"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Sound needs particles to pass it on, and empty space has none.",
+      "ref": "science-0805"
+    },
+    {
+      "question": "Which triangular chocolate bar from Switzerland has honey and almond nougat?",
+      "options": [
+        "Twirl",
+        "Wispa",
+        "Mars",
+        "Toblerone"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "Its peaks are shaped like a mountain range.",
+      "ref": "general-0928"
+    },
+    {
+      "question": "Which giant South American snake is among the heaviest in the world?",
+      "options": [
+        "Black mamba",
+        "Rattlesnake",
+        "Green anaconda",
+        "Grass snake"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "It lives in swamps and slow rivers.",
+      "ref": "nature-0633"
+    },
+    {
+      "question": "Which Italian astronomer was put on trial in 1633 for his views on the heavens?",
+      "options": [
+        "Tycho Brahe",
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Johannes Kepler"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "History",
+      "funFact": "His book argued that the Earth moves round the Sun.",
+      "ref": "history-0558"
+    },
+    {
+      "question": "How many lines does a traditional haiku have?",
+      "options": [
+        "14",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "A haiku has three lines of five, seven and five syllables.",
+      "ref": "words-0167"
+    },
+    {
+      "question": "What is the capital of Tanzania?",
+      "options": [
+        "Arusha",
+        "Zanzibar City",
+        "Dodoma",
+        "Dar es Salaam"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "Dodoma is the capital of Tanzania. Dar es Salaam is another city there.",
+      "ref": "cap-tanzania"
+    },
+    {
+      "question": "At about what temperature is liquid water at its densest?",
+      "options": [
+        "100 °C",
+        "10 °C",
+        "4 °C",
+        "0 °C"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "Colder than that, it starts to expand again.",
+      "ref": "science-0867"
+    }
+  ]
+}

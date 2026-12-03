@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-25",
+  "number": 54,
+  "questions": [
+    {
+      "question": "In Toy Story, what do the squeaky green aliens worship?",
+      "options": [
+        "The Moon",
+        "The Claw",
+        "A rocket",
+        "Buzz"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "“The Claw is our master!”",
+      "ref": "space-0595"
+    },
+    {
+      "question": "Which small Australian marsupial looks as though it is always smiling?",
+      "options": [
+        "The bilby",
+        "The numbat",
+        "The quokka",
+        "The wombat"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Its curved mouth makes it a popular selfie star.",
+      "ref": "nature-0887"
+    },
+    {
+      "question": "What do we call unwanted junk email sent to lots of people?",
+      "options": [
+        "Scrap",
+        "Spam",
+        "Slush",
+        "Spud"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Most email services filter it into a separate folder.",
+      "ref": "science-1016"
+    },
+    {
+      "question": "Which Turkish and Greek dessert layers filo pastry with nuts and syrup?",
+      "options": [
+        "Tiramisu",
+        "Strudel",
+        "Baklava",
+        "Churros"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "It is cut into diamond shapes.",
+      "ref": "general-0664"
+    },
+    {
+      "question": "Brasília is the capital of which country?",
+      "options": [
+        "Paraguay",
+        "Cuba",
+        "Brazil",
+        "Uruguay"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Brasília is the capital of Brazil.",
+      "ref": "capr-brazil"
+    },
+    {
+      "question": "Who became the first president of modern Turkey in 1923?",
+      "options": [
+        "İsmet İnönü",
+        "Enver Pasha",
+        "Suleiman",
+        "Mustafa Kemal Atatürk"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "History",
+      "funFact": "His surname, given in 1934, means “Father of the Turks”.",
+      "ref": "history-0872"
+    },
+    {
+      "question": "What is a “retronym”, such as “acoustic guitar”?",
+      "options": [
+        "A word from a person’s name",
+        "A name to tell old from new",
+        "A word spelt backwards",
+        "A rude nickname"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "It was needed once electric versions came along.",
+      "ref": "words-0670"
+    },
+    {
+      "question": "Which small, colourful sea creature strikes with a spring-loaded club?",
+      "options": [
+        "The mantis shrimp",
+        "The seahorse",
+        "The barnacle",
+        "The sea slug"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "The strike is among the fastest movements in the animal world.",
+      "ref": "nature-0943"
+    }
+  ]
+}

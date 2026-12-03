@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-17",
+  "number": 46,
+  "questions": [
+    {
+      "question": "What do we call the cabins on a wire that carry people up a mountain?",
+      "options": [
+        "A cable car",
+        "A tram",
+        "A hovercraft",
+        "A ferry"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Skiers and walkers ride them to the top.",
+      "ref": "geography-0825"
+    },
+    {
+      "question": "How does the Sun’s heat reach us across empty space?",
+      "options": [
+        "Convection",
+        "Conduction",
+        "Radiation",
+        "Evaporation"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "It travels as invisible waves, needing nothing to carry it.",
+      "ref": "science-0502"
+    },
+    {
+      "question": "In David Bowie’s song “Space Oddity”, what is the astronaut called?",
+      "options": [
+        "Major Tom",
+        "Sergeant Pepper",
+        "Captain Kirk",
+        "Colonel Dan"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Ground Control keeps calling him.",
+      "ref": "space-0430"
+    },
+    {
+      "question": "Which tropical tree’s milky latex is used to make natural rubber?",
+      "options": [
+        "The rubber tree",
+        "The teak",
+        "The ebony",
+        "The mahogany"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Workers collect the latex by tapping the bark.",
+      "ref": "nature-0521"
+    },
+    {
+      "question": "Which Norman king was killed by an arrow while hunting in the New Forest in 1100?",
+      "options": [
+        "William II",
+        "Henry I",
+        "Stephen",
+        "William I"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "He was nicknamed Rufus, probably for his red face.",
+      "ref": "history-0663"
+    },
+    {
+      "question": "What is the name of Dumbledore’s pet phoenix?",
+      "options": [
+        "Pigwidgeon",
+        "Fawkes",
+        "Errol",
+        "Crookshanks"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "It bursts into flames and is reborn from its ashes.",
+      "ref": "words-0637"
+    },
+    {
+      "question": "Who painted “American Gothic”, with a farmer holding a pitchfork beside a woman?",
+      "options": [
+        "Andrew Wyeth",
+        "Norman Rockwell",
+        "Edward Hopper",
+        "Grant Wood"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "The house behind them is in Iowa.",
+      "ref": "general-0677"
+    },
+    {
+      "question": "Burning coal releases which gas that is a main cause of acid rain?",
+      "options": [
+        "Hydrogen",
+        "Argon",
+        "Methane",
+        "Sulfur dioxide"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "Power stations now scrub it from their smoke.",
+      "ref": "science-0554"
+    }
+  ]
+}
