@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import type { GameState, Puzzle } from '../game/types.ts';
 import type { Rules } from '../game/rules.ts';
-import { clampStake, lockIn, minStake, payout, quickStake, tileFor } from '../game/engine.ts';
+import { clampStake, lockIn, minStake, quickStake, settle, splitStake, tileFor } from '../game/engine.ts';
 import { Header } from '../components/Header.tsx';
 import { ArrowRight, Check, Close } from '../components/Icons.tsx';
 import { ChipStack, discsFor, potDiscs } from '../components/ChipStack.tsx';
@@ -32,6 +32,10 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
   const [phase, setPhase] = useState<Phase>('pick');
   const [pick, setPick] = useState<number | null>(null);
   const [stake, setStake] = useState(() => minStake(initial.chips, rules));
+  // Hedge: optional second answer taking `share` of the stake.
+  const [hedging, setHedging] = useState(false);
+  const [hedge, setHedge] = useState<number | null>(null);
+  const [share, setShare] = useState(rules.hedge.min);
 
   const total = Math.min(rules.questions, puzzle.questions.length);
   const qIndex = phase === 'pick' ? state.turns.length : state.turns.length - 1;
@@ -57,6 +61,12 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
   const base = turn ? turn.before : state.chips;
   const totalDiscs = discsFor(base, MAX_DISCS);
   const potN = potDiscs(turn ? turn.stake : stake, base, totalDiscs);
+  const hedgedNow = turn ? !!turn.hedge : hedge !== null;
+  const hedgeShare = turn?.hedge ? turn.hedge.stake / turn.stake : share;
+  const hedgeN = hedgedNow ? Math.max(1, Math.round(potN * hedgeShare)) : 0;
+  const mainN = Math.max(1, potN - hedgeN);
+  const net = turn ? turn.after - turn.before : 0;
+  const hedgePick = turn ? (turn.hedge?.pick ?? null) : hedge;
   const stackN =
     phase === 'reveal' ? discsFor(state.chips, MAX_DISCS) : phase === 'locking' || pick !== null ? totalDiscs - potN : totalDiscs;
 
@@ -71,8 +81,24 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
 
   const choose = (i: number) => {
     if (phase !== 'pick') return;
+    if (hedging && pick !== null) {
+      // In hedge mode taps set (or clear) the second answer; the main pick stays.
+      if (i === pick) return;
+      haptics.tick();
+      setHedge(hedge === i ? null : i);
+      return;
+    }
     if (pick === null) haptics.tick();
     setPick(i);
+    if (hedge === i) setHedge(null);
+  };
+
+  const toggleHedge = () => {
+    haptics.tick();
+    if (hedging) {
+      setHedging(false);
+      setHedge(null);
+    } else setHedging(true);
   };
 
   const setStakeTicked = (v: number) => {
@@ -85,7 +111,7 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
 
   const lock = () => {
     if (pick === null || phase !== 'pick') return;
-    const next = lockIn(state, puzzle, rules, pick, stake);
+    const next = lockIn(state, puzzle, rules, pick, stake, hedge !== null ? { pick: hedge, share } : undefined);
     potFrom.current = pot.current?.getBoundingClientRect() ?? null;
     haptics.impact();
     onSave(next);
@@ -126,14 +152,16 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
     if (phase !== 'reveal' || !turn) return;
     const flip = [{ transform: 'rotateY(0)' }, { transform: 'rotateY(90deg)', offset: 0.45 }, { transform: 'rotateY(0)' }];
     animate(tiles.current[turn.pick], flip, { duration: 520, easing: 'ease-in-out' });
-    if (!turn.correct) animate(tiles.current[q.correctIndex], flip, { duration: 520, delay: 220, easing: 'ease-in-out' });
+    if (turn.hedge) animate(tiles.current[turn.hedge.pick], flip, { duration: 520, delay: 120, easing: 'ease-in-out' });
+    if (q.correctIndex !== turn.pick && q.correctIndex !== turn.hedge?.pick)
+      animate(tiles.current[q.correctIndex], flip, { duration: 520, delay: 220, easing: 'ease-in-out' });
     animate(counter.current, [{ transform: 'scale(1)' }, { transform: 'scale(1.12)' }, { transform: 'scale(1)' }], {
       duration: 420,
       easing: EASE_OUT,
     });
     // On short screens the reveal sheet can cover the answer: bring it into view.
     tiles.current[q.correctIndex]?.scrollIntoView({ block: 'nearest', behavior: reducedMotion() ? 'auto' : 'smooth' });
-    haptics.notify(turn.correct ? 'SUCCESS' : 'ERROR');
+    haptics.notify(turn.after > turn.before ? 'SUCCESS' : 'ERROR');
     if (state.status === 'bust') {
       animate(screen.current, [0, -10, 9, -7, 5, -3, 0].map((x) => ({ transform: `translateX(${x}px)` })), {
         duration: 480,
@@ -145,6 +173,9 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
   const next = () => {
     if (over) return onDone();
     setPick(null);
+    setHedging(false);
+    setHedge(null);
+    setShare(rules.hedge.min);
     setStake(minStake(state.chips, rules));
     setPhase('pick');
   };
@@ -169,12 +200,16 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
 
   const tileClass = (i: number) => {
     let c = 'tile';
-    if (phase === 'pick') return c + (pick === i ? ' picked' : '');
-    if (phase === 'locking') return c + (turn?.pick === i ? ' picked locking' : ' dim');
+    if (phase === 'pick') return c + (pick === i ? ' picked' : hedge === i ? ' hedged' : hedging && pick !== null ? ' hedge-target' : '');
+    if (phase === 'locking') return c + (turn?.pick === i ? ' picked locking' : hedgePick === i ? ' hedged locking' : ' dim');
     if (i === q.correctIndex) return c + ' is-correct';
-    if (i === turn?.pick) return c + ' is-wrong';
+    if (i === turn?.pick || i === hedgePick) return c + ' is-wrong';
     return c + ' dim';
   };
+
+  const split = splitStake(stake, share);
+  const outcome = (answer: number) =>
+    pick === null ? 0 : settle(pick, stake, hedge !== null ? { pick: hedge, stake: split.hedge } : undefined, answer, q.odds);
 
   const minS = minStake(state.chips, rules);
   const forced = minS >= state.chips;
@@ -193,9 +228,8 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
             <ChipStack n={stackN} max={MAX_DISCS} class="stack-sm" />
             <span class="counter-n">{fmt(shown)}</span>
             {phase === 'reveal' && turn && (
-              <span key={qIndex} class={'delta ' + (turn.correct ? 'up' : 'down')}>
-                {turn.correct ? '+' : '−'}
-                {fmt(Math.abs(turn.after - turn.before))}
+              <span key={qIndex} class={'delta ' + (net >= 0 ? 'up' : 'down')}>
+                {signed(net)}
               </span>
             )}
           </div>
@@ -231,7 +265,7 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
                   tiles.current[i] = el;
                 }}
                 class={tileClass(i)}
-                aria-pressed={pick === i || turn?.pick === i}
+                aria-pressed={pick === i || turn?.pick === i || hedgePick === i}
                 disabled={phase !== 'pick'}
                 onClick={() => choose(i)}
               >
@@ -242,7 +276,8 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
                       <Check size={16} />
                     </span>
                   )}
-                  {phase === 'reveal' && i === turn?.pick && !turn.correct && (
+                  {hedgePick === i && phase !== 'reveal' && <span class="hedge-badge">{Math.round(hedgeShare * 100)}%</span>}
+                  {phase === 'reveal' && (i === turn?.pick || i === hedgePick) && i !== q.correctIndex && (
                     <span class="mark bad">
                       <Close size={16} />
                     </span>
@@ -252,10 +287,17 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
                 <span class="spot" aria-hidden="true">
                   {turn && turn.pick === i && (
                     <ChipStack
-                      n={potN}
-                      max={Math.max(potN, 1)}
-                      class={'stack-tile pot-tone' + (phase === 'reveal' ? (turn.correct ? ' won' : ' lost') : '')}
+                      n={mainN}
+                      max={Math.max(mainN, 1)}
+                      class={'stack-tile pot-tone' + (phase === 'reveal' ? (i === q.correctIndex ? ' won' : ' lost') : '')}
                       innerRef={tilePot}
+                    />
+                  )}
+                  {turn?.hedge && turn.hedge.pick === i && (
+                    <ChipStack
+                      n={hedgeN}
+                      max={Math.max(hedgeN, 1)}
+                      class={'stack-tile pot-tone hedge-pot' + (phase === 'reveal' ? (i === q.correctIndex ? ' won' : ' lost') : '')}
                     />
                   )}
                 </span>
@@ -280,8 +322,19 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
               </div>
               <ChipStack n={potN} max={MAX_DISCS} class="stack-pot pot-tone" innerRef={pot} />
               <div class="to-win">
-                <span class="label">To win</span>
-                <b>+{fmt(payout(stake, q.odds))}</b>
+                {hedge === null ? (
+                  <>
+                    <span class="label">To win</span>
+                    <b>{signed(settle(pick, stake, undefined, pick, q.odds))}</b>
+                  </>
+                ) : (
+                  <>
+                    <span class="label">If {LETTERS[pick]}</span>
+                    <b class={outcome(pick) >= 0 ? '' : 'neg'}>{signed(outcome(pick))}</b>
+                    <span class="label">If {LETTERS[hedge]}</span>
+                    <b class={outcome(hedge) >= 0 ? '' : 'neg'}>{signed(outcome(hedge))}</b>
+                  </>
+                )}
               </div>
             </div>
             <input
@@ -314,8 +367,41 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
                 );
               })}
             </div>
+            <div class="hedge-row">
+              {hedging && hedge !== null ? (
+                <>
+                  <span class="hedge-side">
+                    {LETTERS[pick]} <b>{fmt(split.main)}</b>
+                  </span>
+                  <input
+                    class="slider slider-hedge"
+                    type="range"
+                    min={rules.hedge.min * 100}
+                    max={rules.hedge.max * 100}
+                    step={rules.hedge.step * 100}
+                    value={Math.round(share * 100)}
+                    style={{ '--p': `${((share - rules.hedge.min) / (rules.hedge.max - rules.hedge.min)) * 100}%` }}
+                    aria-label={`Hedge: share of stake on ${LETTERS[hedge]}`}
+                    aria-valuetext={`${Math.round(share * 100)}% on ${LETTERS[hedge]}`}
+                    onInput={(e) => {
+                      haptics.tick();
+                      setShare(+(e.currentTarget as HTMLInputElement).value / 100);
+                    }}
+                  />
+                  <span class="hedge-side">
+                    <b>{fmt(split.hedge)}</b> {LETTERS[hedge]}
+                  </span>
+                </>
+              ) : (
+                <span class="hedge-hint">{hedging ? 'Tap a second answer to hedge' : 'Not sure? Split your stake across two answers.'}</span>
+              )}
+              <button class={'chip-btn hedge-btn' + (hedging ? ' on' : '')} onClick={toggleHedge} disabled={stake < 2} aria-pressed={hedging}>
+                {hedging ? 'Remove' : 'Hedge'}
+              </button>
+            </div>
             <button class="btn btn-primary btn-xl" onClick={lock}>
-              Lock in {LETTERS[pick]} · {fmt(stake)}
+              Lock in {LETTERS[pick]}
+              {hedge !== null && ` + ${LETTERS[hedge]}`} · {fmt(stake)}
             </button>
           </section>
         )}
@@ -323,18 +409,22 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
         {phase === 'locking' && <p class="hint locking-hint">Locked in…</p>}
 
         {phase === 'reveal' && turn && (
-          <section class={'sheet reveal ' + (turn.correct ? 'good' : 'bad')} aria-live="assertive">
-            {turn.correct && turn.stake === turn.before && <Burst />}
+          <section class={'sheet reveal ' + (net >= 0 ? 'good' : 'bad')} aria-live="assertive">
+            {turn.pick === q.correctIndex && !turn.hedge && turn.stake === turn.before && <Burst />}
             <div class="reveal-top">
-              <h3>{state.status === 'bust' ? 'Bust!' : turn.correct ? pickLine(turn.stake, turn.before) : 'Not this time'}</h3>
-              <span class="reveal-delta">
-                {turn.correct ? '+' : '−'}
-                {fmt(Math.abs(turn.after - turn.before))}
-              </span>
+              <h3>{revealLine(turn, q.correctIndex, state.status === 'bust')}</h3>
+              <span class="reveal-delta">{signed(net)}</span>
             </div>
-            {!turn.correct && (
+            {turn.pick !== q.correctIndex && (
               <p class="answer-was">
                 It was <b>{q.options[q.correctIndex]}</b>
+                {turn.hedge?.pick === q.correctIndex &&
+                  (net < 0 ? <> · your hedge saved you {fmt(turn.stake + net)}</> : <> · your hedge paid {signed(net)}</>)}
+              </p>
+            )}
+            {turn.hedge && turn.pick === q.correctIndex && (
+              <p class="answer-was">
+                Your hedge on {LETTERS[turn.hedge.pick]} cost <b>{fmt(turn.hedge.stake)}</b>
               </p>
             )}
             <p class="fact">{q.funFact}</p>
@@ -346,6 +436,15 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
       </footer>
     </div>
   );
+}
+
+const signed = (n: number) => (n > 0 ? '+' : n < 0 ? '−' : '±') + fmt(Math.abs(n));
+
+function revealLine(turn: { pick: number; stake: number; before: number; hedge?: { pick: number } }, correct: number, bust: boolean): string {
+  if (bust) return 'Bust!';
+  if (turn.pick === correct) return turn.hedge ? 'Correct!' : pickLine(turn.stake, turn.before);
+  if (turn.hedge?.pick === correct) return 'Saved by the hedge';
+  return 'Not this time';
 }
 
 function pickLine(stake: number, before: number): string {

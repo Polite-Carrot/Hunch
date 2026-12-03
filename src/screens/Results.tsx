@@ -150,7 +150,8 @@ export function Results({ result, puzzle, stats, prevBest, fresh, onHome, onToas
                         {q.options[q.correctIndex]}
                         <span class="muted">
                           {' '}
-                          · staked {fmt(t.stake)} · {t.correct ? '+' : '−'}
+                          · staked {fmt(t.stake)}
+                          {t.hedge && ` (hedged ${fmt(t.hedge.stake)} on ${'ABCD'[t.hedge.pick]})`} · {t.after >= t.before ? '+' : '−'}
                           {fmt(Math.abs(t.after - t.before))}
                         </span>
                       </p>

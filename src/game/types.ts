@@ -18,9 +18,19 @@ export interface Puzzle {
 }
 
 /** One locked-in answer. */
-export interface Turn {
+/** A side bet on a second answer, carved out of the turn's total stake. */
+export interface Hedge {
   pick: number;
   stake: number;
+}
+
+export interface Turn {
+  /** Main answer. */
+  pick: number;
+  /** Total chips staked this turn (main + hedge). */
+  stake: number;
+  hedge?: Hedge;
+  /** True if either the main answer or the hedge was right. */
   correct: boolean;
   before: number;
   after: number;

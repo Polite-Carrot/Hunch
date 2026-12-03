@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { clampStake, lockIn, minStake, newGame, quickStake, tileFor } from '../src/game/engine.ts';
+import { clampStake, lockIn, minStake, newGame, quickStake, splitStake, tileFor } from '../src/game/engine.ts';
 import { CLASSIC } from '../src/game/rules.ts';
 import { shareText } from '../src/game/share.ts';
 import type { Puzzle } from '../src/game/types.ts';
@@ -47,7 +47,8 @@ test('finishing all five questions', () => {
 });
 
 test('emoji tiles', () => {
-  const t = (correct: boolean, stake: number, before: number) => tileFor({ pick: 0, correct, stake, before, after: 0 }, CLASSIC);
+  const t = (correct: boolean, stake: number, before: number) =>
+    tileFor({ pick: 0, correct, stake, before, after: correct ? before + stake : before - stake }, CLASSIC);
   assert.equal(t(true, 10, 100), 'safe');
   assert.equal(t(true, 30, 100), 'win');
   assert.equal(t(true, 50, 100), 'bigwin');
@@ -61,4 +62,31 @@ test('share card format', () => {
   const plays: [boolean, number][] = [[true, 25], [true, 70], [false, 10], [true, 10], [true, 40]];
   plays.forEach(([ok, stake], i) => (s = lockIn(s, puzzle, CLASSIC, ok ? right(i) : wrong(i), stake)));
   assert.equal(shareText({ ...s, bust: false }, CLASSIC, 'hunch.game'), `Hunch #1 🎯 ${s.chips} chips\n🟢🔥🔴🟡🟢\nThink you can beat me? 👉 hunch.game`);
+});
+
+test('hedging splits the stake: right portion pays at the odds, the other is lost', () => {
+  const q = puzzle.questions[2]; // 2/1
+  let s = newGame(puzzle, CLASSIC);
+  s = lockIn(s, puzzle, CLASSIC, right(0), 10);
+  s = lockIn(s, puzzle, CLASSIC, right(1), 10); // 120
+  const main = lockIn(s, puzzle, CLASSIC, q.correctIndex, 100, { pick: wrong(2), share: 0.1 });
+  assert.deepEqual(main.turns[2].hedge, { pick: wrong(2), stake: 10 });
+  assert.equal(main.chips, 120 + 90 * 2 - 10);
+  const saved = lockIn(s, puzzle, CLASSIC, wrong(2), 100, { pick: q.correctIndex, share: 0.1 });
+  assert.equal(saved.chips, 120 + 10 * 2 - 90);
+  assert.equal(saved.turns[2].correct, true);
+  assert.equal(tileFor(saved.turns[2], CLASSIC), 'bigloss'); // net loss on a big bet
+  const neither = lockIn(s, puzzle, CLASSIC, wrong(2), 100, { pick: (right(2) + 2) % 4, share: 0.5 });
+  assert.equal(neither.chips, 20);
+});
+
+test('hedge share is clamped and each side keeps at least one chip', () => {
+  assert.deepEqual(splitStake(10, 0.1), { main: 9, hedge: 1 });
+  assert.deepEqual(splitStake(10, 0.5), { main: 5, hedge: 5 });
+  assert.deepEqual(splitStake(1, 0.5), { main: 1, hedge: 0 });
+  let s = newGame(puzzle, CLASSIC);
+  s = lockIn(s, puzzle, CLASSIC, right(0), 100, { pick: wrong(0), share: 0.9 }); // clamped to 50%
+  assert.equal(s.turns[0].hedge?.stake, 50);
+  assert.equal(s.chips, 100);
+  assert.equal(tileFor(s.turns[0], CLASSIC), 'safe'); // break-even hedge shows 🟡
 });

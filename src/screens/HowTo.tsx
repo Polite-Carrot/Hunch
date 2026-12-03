@@ -19,7 +19,7 @@ const CARDS = [
   {
     n: '02',
     title: 'Back yourself',
-    body: 'Then stake chips on being right — 10 minimum, up to all in. Harder questions pay better odds. Right: win stake × odds. Wrong: lose the stake.',
+    body: 'Then stake chips on being right — 10 minimum, up to all in. Harder questions pay better odds. Right: win stake × odds. Wrong: lose the stake. Torn between two? Hedge: split your stake across both.',
     demo: (
       <div class="demo-odds">
         <span>

@@ -106,7 +106,8 @@ Trade-off: a whole month of answers is now on each device, so anyone who opens t
 
 - Start with 100 chips. Minimum stake is 10, maximum is your whole stack. With fewer than 10 chips left you must go all in.
 - Right: win stake × odds. Wrong: lose the stake. At 0 chips you're bust and the game ends.
-- Share emoji: 🟢 right · 🔥 right with a stake ≥ 50% of your stack · 🟡 right at the minimum stake · 🔴 wrong · 💀 wrong with a stake ≥ 50%.
+- **Hedge:** tap *Hedge*, then a second answer, to split your stake between two answers (10–50% on the hedge, at least one chip on each side). The portion on the right answer pays at the odds, and the other portion is lost. That makes hedging insurance: on an evens question, a 90/10 hedge turns +100 into +80 if you're right, and −100 into −80 if your hedge was. You can hedge on at most two answers, because covering all four at 3/1 would just be a guaranteed break-even.
+- Share emoji (judged on the net result, so hedges count by what they actually won or lost): 🟢 up · 🔥 up with a stake ≥ 50% of your stack · 🟡 up at the minimum stake, or a hedge that broke even · 🔴 down · 💀 down with a stake ≥ 50%.
 - Statistics: a **win** means finishing above 100 chips. The **streak** counts consecutive days played.
 - One play per day. Progress is saved after every lock-in, so a refresh resumes the game instead of letting you replay a question.
 
