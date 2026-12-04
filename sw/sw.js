@@ -2,7 +2,7 @@
 const VERSION = '__VERSION__';
 const SHELL = `hunch-shell-${VERSION}`;
 // Bump when already-published puzzle content is replaced, so devices drop the old copy.
-const PUZZLES = 'hunch-puzzles-v3';
+const PUZZLES = 'hunch-puzzles-v4';
 const BASE = __BASE__; // e.g. '/' or '/hunch/'
 const PRECACHE = __PRECACHE__;
 

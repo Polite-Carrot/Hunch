@@ -84,7 +84,7 @@ export function Results({ result, puzzle, stats, prevBest, fresh, onHome, onToas
               {!pb && stats.best > result.chips && <p class="muted">Personal best: {fmt(stats.best)}</p>}
             </>
           )}
-          <div class="tiles-row" ref={row} aria-label="Result per question">
+          <div class="tiles-row" style={{ '--n': result.turns.length }} ref={row} aria-label="Result per question">
             {result.turns.map((t, i) => (
               <span key={i} class={'rtile ' + tileFor(t, CLASSIC)}>
                 {TILE_EMOJI[tileFor(t, CLASSIC)]}

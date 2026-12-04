@@ -112,3 +112,93 @@ export function pushPot(pot: HTMLElement, from: DOMRect, onGrab?: () => void): P
 
 /** Duration of the push, for timing the reveal beat. */
 export const PUSH_MS = 1200;
+
+/**
+ * After the reveal the dealer settles the bet with the same arm:
+ *  - 'rake': reaches over a losing pot and drags it back towards the dealer, off the bottom of the screen.
+ *  - 'pay':  gets behind a winning pot and pushes it up into the player's stack (`to`), shrinking it to fit.
+ * The source pot is hidden for good (it has been raked or paid). `onLand` fires when
+ * a payout reaches the stack, which is when the chip count should tick up.
+ */
+export function dealerSweep(
+  src: HTMLElement,
+  mode: 'rake' | 'pay',
+  opts: { to?: DOMRect; onGrab?: () => void; onLand?: () => void } = {},
+): Promise<void> {
+  const r = src.getBoundingClientRect();
+  const vw = innerWidth;
+  const vh = innerHeight;
+  const layer = document.createElement('div');
+  layer.className = 'arm-layer';
+  const ghost = src.cloneNode(true) as HTMLElement;
+  ghost.classList.add('pot-ghost');
+  Object.assign(ghost.style, { left: `${r.left}px`, top: `${r.top}px`, visibility: 'visible' });
+  const arm = document.createElement('div');
+  arm.className = 'arm';
+  arm.innerHTML = ARM_SVG;
+  // Raking, the hand reaches over the chips and hooks them back, so they're drawn in front of the fingers.
+  if (mode === 'rake') layer.append(arm, ghost);
+  else layer.append(ghost, arm);
+  document.body.appendChild(layer);
+  src.style.visibility = 'hidden';
+
+  const shoulder: Pt = { x: vw * 0.78, y: vh + 320 };
+  const armAt = (h: Pt) => `translate(${h.x - ARM_TIP_X}px, ${h.y}px) rotate(${Math.atan2(-(shoulder.x - h.x), shoulder.y - h.y)}rad)`;
+  const cx = r.left + r.width / 2;
+  // Raking: fingertips land just above the pot and pull it down; paying: they push from below.
+  const grab: Pt = mode === 'rake' ? { x: cx, y: r.top + r.height * 0.3 } : { x: cx, y: r.bottom + 3 };
+  const to = opts.to;
+  const end: Pt =
+    mode === 'rake' || !to ? { x: Math.min(vw - 20, cx + 120), y: vh + 140 } : { x: to.left + to.width / 2, y: to.bottom + 3 };
+  const startOff: Pt = { x: grab.x + 40, y: vh + 90 };
+  const exitOff: Pt = { x: end.x + 40, y: vh + 120 };
+  const scaleEnd = mode === 'pay' && to ? Math.min(1, to.width / r.width) : 0.9;
+  const potAt = (h: Pt, t: number) => `translate(${h.x - grab.x}px, ${h.y - grab.y}px) scale(${1 + (scaleEnd - 1) * t})`;
+
+  const segments: [number, number, Pt, Pt, 'reach' | 'move' | 'back'][] =
+    mode === 'rake'
+      ? [
+          [0, 0.4, startOff, grab, 'reach'],
+          [0.46, 1, grab, end, 'move'],
+        ]
+      : [
+          [0, 0.3, startOff, grab, 'reach'],
+          [0.36, 0.76, grab, end, 'move'],
+          [0.82, 1, end, exitOff, 'back'],
+        ];
+  const armFrames: Keyframe[] = [];
+  const potFrames: Keyframe[] = [];
+  const STEPS = 8;
+  for (const [a, b, p, q, kind] of segments) {
+    for (let i = 0; i <= STEPS; i++) {
+      const t = i / STEPS;
+      const h = lerp(p, q, ease(t));
+      const offset = a + (b - a) * t;
+      armFrames.push({ offset, transform: armAt(h) });
+      if (kind === 'move') potFrames.push({ offset, transform: potAt(h, ease(t)), opacity: 1 });
+      else if (kind === 'reach' && i === 0) potFrames.push({ offset, transform: 'none', opacity: 1 });
+    }
+  }
+  // A payout melts into the stack once it arrives.
+  if (mode === 'pay') potFrames.push({ offset: 0.84, transform: potAt(end, 1), opacity: 0 }, { offset: 1, transform: potAt(end, 1), opacity: 0 });
+
+  const duration = mode === 'rake' ? 950 : 1150;
+  const armAnim = arm.animate(armFrames, { duration, fill: 'both' });
+  const potAnim = ghost.animate(potFrames, { duration, fill: 'both' });
+  const timers = [
+    setTimeout(() => opts.onGrab?.(), duration * (mode === 'rake' ? 0.44 : 0.34)),
+    setTimeout(() => opts.onLand?.(), duration * 0.78),
+  ];
+  return new Promise((resolve) => {
+    const done = () => {
+      timers.forEach(clearTimeout);
+      layer.remove();
+      resolve();
+    };
+    armAnim.onfinish = done;
+    armAnim.oncancel = () => {
+      potAnim.cancel();
+      done();
+    };
+  });
+}

@@ -8,48 +8,6 @@
     {
       "questions": [
         {
-          "question": "What did Vikings often drink from at feasts?",
-          "options": [
-            "Paper cups",
-            "Glass bottles",
-            "Animal horns",
-            "Tin cans"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "History",
-          "funFact": "Cattle horns were polished and sometimes tipped with silver.",
-          "ref": "history-0415"
-        },
-        {
-          "question": "What is the water-filled ditch around a castle called?",
-          "options": [
-            "A moat",
-            "A dungeon",
-            "A tower",
-            "A drawbridge"
-          ],
-          "correctIndex": 0,
-          "odds": 1,
-          "category": "History",
-          "funFact": "A moat made it harder for attackers to reach the castle walls.",
-          "ref": "history-0101"
-        },
-        {
-          "question": "Where did Stone Age people paint pictures of animals?",
-          "options": [
-            "On paper",
-            "On cave walls",
-            "On canvas",
-            "On glass"
-          ],
-          "correctIndex": 1,
-          "odds": 1,
-          "category": "History",
-          "funFact": "Some cave paintings are tens of thousands of years old!",
-          "ref": "history-0181"
-        },
-        {
           "question": "In Egyptian belief, what was weighed against a feather to judge a dead person?",
           "options": [
             "Their gold",
@@ -92,80 +50,6 @@
           "ref": "history-1030"
         },
         {
-          "question": "In which year did India become independent from Britain?",
-          "options": [
-            "1930",
-            "1919",
-            "1947",
-            "1952"
-          ],
-          "correctIndex": 2,
-          "odds": 2,
-          "category": "History",
-          "funFact": "It was also divided, creating Pakistan.",
-          "ref": "history-0768"
-        },
-        {
-          "question": "Which Egyptian leader nationalised the Suez Canal in 1956?",
-          "options": [
-            "Anwar Sadat",
-            "Gamal Abdel Nasser",
-            "Hosni Mubarak",
-            "King Farouk"
-          ],
-          "correctIndex": 1,
-          "odds": 3,
-          "category": "History",
-          "funFact": "Britain, France and Israel sent forces in response.",
-          "ref": "history-0795"
-        }
-      ]
-    },
-    {
-      "questions": [
-        {
-          "question": "What wooden frame held a person’s feet or hands in public as a punishment?",
-          "options": [
-            "A cart",
-            "The stocks",
-            "A cage",
-            "A ladder"
-          ],
-          "correctIndex": 1,
-          "odds": 1,
-          "category": "History",
-          "funFact": "Villagers could jeer at anyone locked in them.",
-          "ref": "history-0811"
-        },
-        {
-          "question": "Which tasty things, like pepper and cinnamon, did explorers sail to Asia to find?",
-          "options": [
-            "Sweets",
-            "Tea leaves",
-            "Spices",
-            "Potatoes"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "History",
-          "funFact": "Pepper once made traders very rich.",
-          "ref": "history-0723"
-        },
-        {
-          "question": "What were many Iron Age homes in Britain called, because of their shape?",
-          "options": [
-            "Tipis",
-            "Longhouses",
-            "Roundhouses",
-            "Igloos"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "History",
-          "funFact": "They had walls of wood and clay and a pointed thatched roof.",
-          "ref": "history-0806"
-        },
-        {
           "question": "Churchill said “so much was owed by so many to so few” about which group?",
           "options": [
             "Navy sailors",
@@ -194,18 +78,18 @@
           "ref": "history-0532"
         },
         {
-          "question": "Who led a famous slave revolt against Rome in 73 BC?",
+          "question": "In which year did India become independent from Britain?",
           "options": [
-            "Spartacus",
-            "Brutus",
-            "Hannibal",
-            "Nero"
+            "1930",
+            "1919",
+            "1947",
+            "1952"
           ],
-          "correctIndex": 0,
-          "odds": 1,
+          "correctIndex": 2,
+          "odds": 2,
           "category": "History",
-          "funFact": "He had once been a gladiator.",
-          "ref": "history-0519"
+          "funFact": "It was also divided, creating Pakistan.",
+          "ref": "history-0768"
         },
         {
           "question": "In which year did the English Civil War begin?",
@@ -222,50 +106,36 @@
           "ref": "history-0763"
         },
         {
-          "question": "In which year did the Berlin Wall fall?",
+          "question": "Which Egyptian leader nationalised the Suez Canal in 1956?",
           "options": [
-            "1987",
-            "1991",
-            "1961",
-            "1989"
+            "Anwar Sadat",
+            "Gamal Abdel Nasser",
+            "Hosni Mubarak",
+            "King Farouk"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "odds": 3,
           "category": "History",
-          "funFact": "The Berlin Wall fell in November 1989. It had been built in 1961.",
-          "ref": "history-0003"
+          "funFact": "Britain, France and Israel sent forces in response.",
+          "ref": "history-0795"
         }
       ]
     },
     {
       "questions": [
         {
-          "question": "Which Greek hero was famous for completing twelve huge labours?",
+          "question": "Who led a famous slave revolt against Rome in 73 BC?",
           "options": [
-            "Perseus",
-            "Achilles",
-            "Hector",
-            "Heracles"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "History",
-          "funFact": "The Romans called him Hercules.",
-          "ref": "history-0710"
-        },
-        {
-          "question": "What was the job of a scribe in ancient Egypt?",
-          "options": [
-            "Writing and keeping records",
-            "Guarding the pharaoh",
-            "Building pyramids",
-            "Sailing boats"
+            "Spartacus",
+            "Brutus",
+            "Hannibal",
+            "Nero"
           ],
           "correctIndex": 0,
           "odds": 1,
           "category": "History",
-          "funFact": "Few people could read, so scribes were highly respected.",
-          "ref": "history-0513"
+          "funFact": "He had once been a gladiator.",
+          "ref": "history-0519"
         },
         {
           "question": "In which city was the US Declaration of Independence adopted?",
@@ -310,6 +180,20 @@
           "ref": "history-0188"
         },
         {
+          "question": "What was the code of honour followed by Japanese samurai called?",
+          "options": [
+            "Kendo",
+            "Bushido",
+            "Origami",
+            "Sumo"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "History",
+          "funFact": "It valued loyalty, courage and honour.",
+          "ref": "history-0738"
+        },
+        {
           "question": "On which island was Nelson Mandela held prisoner for 18 years?",
           "options": [
             "Robben Island",
@@ -338,65 +222,23 @@
           "ref": "history-0455"
         },
         {
-          "question": "Which Persian king led the huge invasion of Greece in 480 BC?",
+          "question": "In which year did the Berlin Wall fall?",
           "options": [
-            "Darius I",
-            "Artaxerxes",
-            "Cyrus II",
-            "Xerxes I"
+            "1987",
+            "1991",
+            "1961",
+            "1989"
           ],
           "correctIndex": 3,
           "odds": 3,
           "category": "History",
-          "funFact": "He is said to have had a bridge of boats built across the Hellespont.",
-          "ref": "history-0467"
+          "funFact": "The Berlin Wall fell in November 1989. It had been built in 1961.",
+          "ref": "history-0003"
         }
       ]
     },
     {
       "questions": [
-        {
-          "question": "Which animals pulled sledges across the ice for polar explorers?",
-          "options": [
-            "Camels",
-            "Elephants",
-            "Goats",
-            "Dogs"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "History",
-          "funFact": "Sled dogs, such as huskies, are tough enough for freezing weather.",
-          "ref": "history-0915"
-        },
-        {
-          "question": "Which sweet drink, made from honey, did Anglo-Saxons and Vikings enjoy?",
-          "options": [
-            "Cola",
-            "Lemonade",
-            "Mead",
-            "Cocoa"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "History",
-          "funFact": "It was served at great feasts.",
-          "ref": "history-0730"
-        },
-        {
-          "question": "What was the code of honour followed by Japanese samurai called?",
-          "options": [
-            "Kendo",
-            "Bushido",
-            "Origami",
-            "Sumo"
-          ],
-          "correctIndex": 1,
-          "odds": 1,
-          "category": "History",
-          "funFact": "It valued loyalty, courage and honour.",
-          "ref": "history-0738"
-        },
         {
           "question": "In medieval towns, what did an apothecary sell?",
           "options": [
@@ -424,6 +266,34 @@
           "category": "History",
           "funFact": "Pompeii lay buried under ash for nearly 1,700 years.",
           "ref": "history-0126"
+        },
+        {
+          "question": "Which ship was Admiral Nelson’s flagship at Trafalgar?",
+          "options": [
+            "HMS Hood",
+            "HMS Warrior",
+            "HMS Bounty",
+            "HMS Victory"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "History",
+          "funFact": "She is still in Portsmouth, the world’s oldest commissioned warship.",
+          "ref": "history-0420"
+        },
+        {
+          "question": "Which side’s soldiers mostly wore grey in the American Civil War?",
+          "options": [
+            "The French",
+            "The British",
+            "The Confederacy",
+            "The Union"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "History",
+          "funFact": "Union soldiers in the North wore blue uniforms.",
+          "ref": "history-1045"
         },
         {
           "question": "Which king fled England in 1688 during the Glorious Revolution?",
@@ -454,6 +324,20 @@
           "ref": "history-0019"
         },
         {
+          "question": "Which Persian king led the huge invasion of Greece in 480 BC?",
+          "options": [
+            "Darius I",
+            "Artaxerxes",
+            "Cyrus II",
+            "Xerxes I"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "History",
+          "funFact": "He is said to have had a bridge of boats built across the Hellespont.",
+          "ref": "history-0467"
+        },
+        {
           "question": "Which reformer ran New Lanark mills as a model community from 1800?",
           "options": [
             "Robert Peel",
@@ -472,60 +356,60 @@
     {
       "questions": [
         {
-          "question": "What did old sailing warships fire from their cannons?",
+          "question": "Who led the Free French forces from London during World War II?",
           "options": [
-            "Snowballs",
-            "Arrows",
-            "Fireworks",
-            "Cannonballs"
+            "Napoleon III",
+            "Philippe Pétain",
+            "Jean Moulin",
+            "Charles de Gaulle"
           ],
           "correctIndex": 3,
           "odds": 1,
           "category": "History",
-          "funFact": "Heavy iron balls could smash holes in an enemy ship’s side.",
-          "ref": "history-1026"
+          "funFact": "He broadcast to France on BBC radio, urging people to resist.",
+          "ref": "history-1041"
         },
         {
-          "question": "In the old legend, which animal made Dick Whittington rich?",
+          "question": "What was the main public square and market of a Roman town called?",
           "options": [
-            "His dog",
-            "His horse",
-            "His parrot",
-            "His cat"
+            "The aqueduct",
+            "The forum",
+            "The villa",
+            "The arena"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "odds": 1,
           "category": "History",
-          "funFact": "In the tale, it cleared a faraway palace of rats and won a fortune.",
-          "ref": "history-0608"
+          "funFact": "People met there to shop, debate and hear the news.",
+          "ref": "history-0732"
         },
         {
-          "question": "Which ship was Admiral Nelson’s flagship at Trafalgar?",
+          "question": "Which Viking, exiled from Iceland, founded the first Norse settlements on Greenland?",
           "options": [
-            "HMS Hood",
-            "HMS Warrior",
-            "HMS Bounty",
-            "HMS Victory"
+            "Ivar the Boneless",
+            "Erik the Red",
+            "Sweyn Forkbeard",
+            "Ragnar Lodbrok"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "odds": 1,
           "category": "History",
-          "funFact": "She is still in Portsmouth, the world’s oldest commissioned warship.",
-          "ref": "history-0420"
+          "funFact": "He gave the icy land a cheerful name to tempt settlers.",
+          "ref": "history-0623"
         },
         {
-          "question": "Which side’s soldiers mostly wore grey in the American Civil War?",
+          "question": "Which flower’s price soared in a craze in 1630s Holland?",
           "options": [
-            "The French",
-            "The British",
-            "The Confederacy",
-            "The Union"
+            "The lily",
+            "The tulip",
+            "The orchid",
+            "The rose"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "odds": 1,
           "category": "History",
-          "funFact": "Union soldiers in the North wore blue uniforms.",
-          "ref": "history-1045"
+          "funFact": "Prices of rare bulbs soared sky-high before the craze crashed.",
+          "ref": "history-0937"
         },
         {
           "question": "Whose expedition first sailed all the way around the world?",
@@ -588,60 +472,60 @@
     {
       "questions": [
         {
-          "question": "What did old steam trains burn to heat their water?",
+          "question": "What name was given to Roosevelt’s 1930s plans to create jobs and help the poor?",
           "options": [
-            "Sand",
-            "Salt",
-            "Chalk",
-            "Coal"
+            "The Fair Deal",
+            "The Great Society",
+            "The New Deal",
+            "The New Frontier"
           ],
-          "correctIndex": 3,
+          "correctIndex": 2,
           "odds": 1,
           "category": "History",
-          "funFact": "Burning coal boiled the water, and the steam pushed the train along.",
-          "ref": "history-0177"
+          "funFact": "Many new roads, dams and schools were built.",
+          "ref": "history-0827"
         },
         {
-          "question": "Who led the Free French forces from London during World War II?",
+          "question": "Whose large, bold signature stands out on the US Declaration of Independence?",
           "options": [
-            "Napoleon III",
-            "Philippe Pétain",
-            "Jean Moulin",
-            "Charles de Gaulle"
+            "John Hancock",
+            "Benjamin Franklin",
+            "George Washington",
+            "Thomas Jefferson"
           ],
-          "correctIndex": 3,
+          "correctIndex": 0,
           "odds": 1,
           "category": "History",
-          "funFact": "He broadcast to France on BBC radio, urging people to resist.",
-          "ref": "history-1041"
+          "funFact": "His name became a US nickname for a person’s signature.",
+          "ref": "history-0935"
         },
         {
-          "question": "What was the main public square and market of a Roman town called?",
+          "question": "Which country’s troops burned the White House in 1814?",
           "options": [
-            "The aqueduct",
-            "The forum",
-            "The villa",
-            "The arena"
+            "France",
+            "Spain",
+            "Britain",
+            "Mexico"
           ],
-          "correctIndex": 1,
+          "correctIndex": 2,
           "odds": 1,
           "category": "History",
-          "funFact": "People met there to shop, debate and hear the news.",
-          "ref": "history-0732"
+          "funFact": "It happened during the War of 1812, and the building was later rebuilt.",
+          "ref": "history-1046"
         },
         {
-          "question": "Which Viking, exiled from Iceland, founded the first Norse settlements on Greenland?",
+          "question": "From which grassy land did Genghis Khan’s horsemen ride out?",
           "options": [
-            "Ivar the Boneless",
-            "Erik the Red",
-            "Sweyn Forkbeard",
-            "Ragnar Lodbrok"
+            "Mongolia",
+            "Manchuria",
+            "Tibet",
+            "Siberia"
           ],
-          "correctIndex": 1,
+          "correctIndex": 0,
           "odds": 1,
           "category": "History",
-          "funFact": "He gave the icy land a cheerful name to tempt settlers.",
-          "ref": "history-0623"
+          "funFact": "His armies conquered more land than almost anyone ever.",
+          "ref": "history-0742"
         },
         {
           "question": "Who founded the Persian Empire around 550 BC?",
@@ -704,60 +588,46 @@
     {
       "questions": [
         {
-          "question": "What is a tall, four-sided, pointed stone pillar from ancient Egypt called?",
+          "question": "Which king was on the British throne throughout World War I?",
           "options": [
-            "A minaret",
-            "An obelisk",
-            "A pagoda",
-            "A totem pole"
+            "George VI",
+            "Edward VII",
+            "Edward VIII",
+            "George V"
           ],
-          "correctIndex": 1,
+          "correctIndex": 3,
           "odds": 1,
           "category": "History",
-          "funFact": "Several were carried from Egypt to Rome, London and New York.",
-          "ref": "history-0416"
+          "funFact": "He changed his family name to Windsor in 1917.",
+          "ref": "history-0749"
         },
         {
-          "question": "Which flower’s price soared in a craze in 1630s Holland?",
+          "question": "Which scientist is famous for an apple falling and the laws of gravity?",
           "options": [
-            "The lily",
-            "The tulip",
-            "The orchid",
-            "The rose"
-          ],
-          "correctIndex": 1,
-          "odds": 1,
-          "category": "History",
-          "funFact": "Prices of rare bulbs soared sky-high before the craze crashed.",
-          "ref": "history-0937"
-        },
-        {
-          "question": "What name was given to Roosevelt’s 1930s plans to create jobs and help the poor?",
-          "options": [
-            "The Fair Deal",
-            "The Great Society",
-            "The New Deal",
-            "The New Frontier"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "History",
-          "funFact": "Many new roads, dams and schools were built.",
-          "ref": "history-0827"
-        },
-        {
-          "question": "Whose large, bold signature stands out on the US Declaration of Independence?",
-          "options": [
-            "John Hancock",
-            "Benjamin Franklin",
-            "George Washington",
-            "Thomas Jefferson"
+            "Isaac Newton",
+            "Charles Darwin",
+            "Albert Einstein",
+            "Galileo Galilei"
           ],
           "correctIndex": 0,
           "odds": 1,
           "category": "History",
-          "funFact": "His name became a US nickname for a person’s signature.",
-          "ref": "history-0935"
+          "funFact": "Isaac Newton described gravity in 1687. The story says a falling apple got him thinking.",
+          "ref": "history-0016"
+        },
+        {
+          "question": "What did the Romans build to carry water into their towns?",
+          "options": [
+            "Amphitheatres",
+            "Viaducts",
+            "Aqueducts",
+            "Forums"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "History",
+          "funFact": "Aqueducts sloped gently so water could flow downhill for many miles.",
+          "ref": "history-0186"
         },
         {
           "question": "Which Visigoth king captured and sacked Rome in AD 410?",
@@ -786,6 +656,20 @@
           "category": "History",
           "funFact": "Its dome stayed the world’s largest for over a thousand years.",
           "ref": "history-0678"
+        },
+        {
+          "question": "Who was the first Englishman to sail around the world?",
+          "options": [
+            "Francis Drake",
+            "Walter Raleigh",
+            "James Cook",
+            "Henry Hudson"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "History",
+          "funFact": "His ship, the Golden Hind, came home in 1580 packed with treasure.",
+          "ref": "history-0293"
         },
         {
           "question": "Which Russian tsar ordered St Basil’s Cathedral to be built in Moscow?",
@@ -820,60 +704,46 @@
     {
       "questions": [
         {
-          "question": "Which toy did Victorian children whip with a string to keep it spinning?",
+          "question": "Which 1940 operation rescued British and Allied troops from beaches in France?",
           "options": [
-            "A teddy bear",
-            "A spinning top",
-            "A rag doll",
-            "A kite"
+            "Dieppe",
+            "Dunkirk",
+            "Brest",
+            "Le Havre"
           ],
           "correctIndex": 1,
           "odds": 1,
           "category": "History",
-          "funFact": "A little whip kept the whipping top twirling across the ground.",
-          "ref": "history-1022"
+          "funFact": "Hundreds of small boats joined the navy ships to help.",
+          "ref": "history-0444"
         },
         {
-          "question": "Which country’s troops burned the White House in 1814?",
+          "question": "Which ship’s crew took over from Captain Bligh in 1789?",
           "options": [
-            "France",
-            "Spain",
-            "Britain",
-            "Mexico"
+            "HMS Victory",
+            "HMS Beagle",
+            "The Endeavour",
+            "HMS Bounty"
           ],
-          "correctIndex": 2,
+          "correctIndex": 3,
           "odds": 1,
           "category": "History",
-          "funFact": "It happened during the War of 1812, and the building was later rebuilt.",
-          "ref": "history-1046"
+          "funFact": "The mutiny happened in the Pacific, near Tonga.",
+          "ref": "history-0735"
         },
         {
-          "question": "From which grassy land did Genghis Khan’s horsemen ride out?",
+          "question": "Which king of England had six wives?",
           "options": [
-            "Mongolia",
-            "Manchuria",
-            "Tibet",
-            "Siberia"
+            "Henry V",
+            "Henry VIII",
+            "Edward I",
+            "Richard III"
           ],
-          "correctIndex": 0,
+          "correctIndex": 1,
           "odds": 1,
           "category": "History",
-          "funFact": "His armies conquered more land than almost anyone ever.",
-          "ref": "history-0742"
-        },
-        {
-          "question": "Who was the first Englishman to sail around the world?",
-          "options": [
-            "Francis Drake",
-            "Walter Raleigh",
-            "James Cook",
-            "Henry Hudson"
-          ],
-          "correctIndex": 0,
-          "odds": 2,
-          "category": "History",
-          "funFact": "His ship, the Golden Hind, came home in 1580 packed with treasure.",
-          "ref": "history-0293"
+          "funFact": "Henry VIII married six times between 1509 and 1543.",
+          "ref": "history-0119"
         },
         {
           "question": "What brick building did wealthy Georgians use to store ice through summer?",
@@ -902,6 +772,20 @@
           "category": "History",
           "funFact": "Within a few years, thousands could read and write.",
           "ref": "history-0769"
+        },
+        {
+          "question": "On which Scottish islands is the Stone Age village of Skara Brae?",
+          "options": [
+            "Skye",
+            "The Hebrides",
+            "Shetland",
+            "Orkney"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "History",
+          "funFact": "A great storm uncovered it in 1850.",
+          "ref": "history-0551"
         },
         {
           "question": "In which year was Charlemagne crowned emperor in Rome?",
@@ -936,46 +820,46 @@
     {
       "questions": [
         {
-          "question": "Which king was on the British throne throughout World War I?",
+          "question": "What were the bouncing bombs of the 1943 Dambusters raid used to attack?",
           "options": [
-            "George VI",
-            "Edward VII",
-            "Edward VIII",
-            "George V"
+            "Railways",
+            "Dams",
+            "Warships",
+            "Bridges"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "odds": 1,
           "category": "History",
-          "funFact": "He changed his family name to Windsor in 1917.",
-          "ref": "history-0749"
+          "funFact": "The bombs were spun backwards so they skipped across the water.",
+          "ref": "history-0931"
         },
         {
-          "question": "Which scientist is famous for an apple falling and the laws of gravity?",
+          "question": "What did the ancient Greeks call their independent city-states?",
           "options": [
-            "Isaac Newton",
-            "Charles Darwin",
-            "Albert Einstein",
-            "Galileo Galilei"
+            "Legions",
+            "Poleis",
+            "Ziggurats",
+            "Provinces"
           ],
-          "correctIndex": 0,
+          "correctIndex": 1,
           "odds": 1,
           "category": "History",
-          "funFact": "Isaac Newton described gravity in 1687. The story says a falling apple got him thinking.",
-          "ref": "history-0016"
+          "funFact": "Each had its own laws and army.",
+          "ref": "history-0747"
         },
         {
-          "question": "On which Scottish islands is the Stone Age village of Skara Brae?",
+          "question": "Which revolutionary took power in Cuba in 1959?",
           "options": [
-            "Skye",
-            "The Hebrides",
-            "Shetland",
-            "Orkney"
+            "Hugo Chávez",
+            "Simón Bolívar",
+            "Fidel Castro",
+            "Che Guevara"
           ],
-          "correctIndex": 3,
-          "odds": 2,
+          "correctIndex": 2,
+          "odds": 1,
           "category": "History",
-          "funFact": "A great storm uncovered it in 1850.",
-          "ref": "history-0551"
+          "funFact": "He led Cuba for nearly fifty years.",
+          "ref": "history-1042"
         },
         {
           "question": "What did the Romans call the land that is now Scotland?",
@@ -1006,6 +890,20 @@
           "ref": "history-0219"
         },
         {
+          "question": "What is the 5,300-year-old man found in Alpine ice in 1991 known as?",
+          "options": [
+            "Lindow Man",
+            "Cheddar Man",
+            "Ötzi",
+            "Lucy"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "History",
+          "funFact": "Hikers found him in the mountains between Austria and Italy.",
+          "ref": "history-1077"
+        },
+        {
           "question": "Which warrior founded the Maratha kingdom in western India in the 1600s?",
           "options": [
             "Aurangzeb",
@@ -1032,66 +930,38 @@
           "category": "History",
           "funFact": "He was known as Llywelyn the Last.",
           "ref": "history-0894"
-        },
-        {
-          "question": "Which Chinese emperor was buried with the Terracotta Army?",
-          "options": [
-            "Kangxi",
-            "Wu Zetian",
-            "Kublai Khan",
-            "Qin Shi Huang"
-          ],
-          "correctIndex": 3,
-          "odds": 3,
-          "category": "History",
-          "funFact": "Each of the thousands of clay soldiers has a different face.",
-          "ref": "history-0225"
         }
       ]
     },
     {
       "questions": [
         {
-          "question": "What did the Romans build to carry water into their towns?",
+          "question": "Which queen of Sparta’s journey to Troy with Paris started the Trojan War, in legend?",
           "options": [
-            "Amphitheatres",
-            "Viaducts",
-            "Aqueducts",
-            "Forums"
+            "Helen",
+            "Cassandra",
+            "Hera",
+            "Penelope"
           ],
-          "correctIndex": 2,
+          "correctIndex": 0,
           "odds": 1,
           "category": "History",
-          "funFact": "Aqueducts sloped gently so water could flow downhill for many miles.",
-          "ref": "history-0186"
+          "funFact": "Her beauty was said to have launched a thousand ships.",
+          "ref": "history-0922"
         },
         {
-          "question": "Which 1940 operation rescued British and Allied troops from beaches in France?",
+          "question": "In which modern country did the Aztecs live?",
           "options": [
-            "Dieppe",
-            "Dunkirk",
-            "Brest",
-            "Le Havre"
+            "Mexico",
+            "Egypt",
+            "Peru",
+            "Brazil"
           ],
-          "correctIndex": 1,
+          "correctIndex": 0,
           "odds": 1,
           "category": "History",
-          "funFact": "Hundreds of small boats joined the navy ships to help.",
-          "ref": "history-0444"
-        },
-        {
-          "question": "What is the 5,300-year-old man found in Alpine ice in 1991 known as?",
-          "options": [
-            "Lindow Man",
-            "Cheddar Man",
-            "Ötzi",
-            "Lucy"
-          ],
-          "correctIndex": 2,
-          "odds": 2,
-          "category": "History",
-          "funFact": "Hikers found him in the mountains between Austria and Italy.",
-          "ref": "history-1077"
+          "funFact": "The Aztec capital stood where Mexico City is today.",
+          "ref": "history-0129"
         },
         {
           "question": "Which Athenian leader of the 400s BC oversaw the building of the Parthenon?",
@@ -1122,6 +992,34 @@
           "ref": "history-0668"
         },
         {
+          "question": "Which explorer gave his first name to America?",
+          "options": [
+            "Marco Polo",
+            "John Cabot",
+            "Amerigo Vespucci",
+            "Christopher Columbus"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "History",
+          "funFact": "A 1507 map was the first to use the name “America”.",
+          "ref": "history-0295"
+        },
+        {
+          "question": "Which Chinese emperor was buried with the Terracotta Army?",
+          "options": [
+            "Kangxi",
+            "Wu Zetian",
+            "Kublai Khan",
+            "Qin Shi Huang"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "History",
+          "funFact": "Each of the thousands of clay soldiers has a different face.",
+          "ref": "history-0225"
+        },
+        {
           "question": "Which Roman orator wrote the speeches called the “Philippics” against Mark Antony?",
           "options": [
             "Tacitus",
@@ -1148,6 +1046,80 @@
           "category": "History",
           "funFact": "Around 60,000 people gathered to hear speeches on reform.",
           "ref": "history-0391"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which king followed Queen Victoria on the British throne in 1901?",
+          "options": [
+            "Edward VIII",
+            "William IV",
+            "Edward VII",
+            "George V"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "History",
+          "funFact": "He was 59 when he became king.",
+          "ref": "history-0933"
+        },
+        {
+          "question": "Which ship carried the Pilgrims to America in 1620?",
+          "options": [
+            "The Titanic",
+            "HMS Victory",
+            "The Mayflower",
+            "The Endeavour"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "History",
+          "funFact": "The Mayflower sailed from Plymouth, England, to what is now Massachusetts.",
+          "ref": "history-0121"
+        },
+        {
+          "question": "Who was the first Tudor king of England?",
+          "options": [
+            "Henry VII",
+            "Henry VIII",
+            "Richard III",
+            "Edward VI"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "History",
+          "funFact": "Henry VII won the crown at the Battle of Bosworth in 1485.",
+          "ref": "history-0141"
+        },
+        {
+          "question": "Who in 1919 became the first woman to take a seat as an MP in Parliament?",
+          "options": [
+            "Margaret Bondfield",
+            "Emmeline Pankhurst",
+            "Nancy Astor",
+            "Millicent Fawcett"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "History",
+          "funFact": "She was born in Virginia, in the USA.",
+          "ref": "history-0451"
+        },
+        {
+          "question": "Which Australian outlaw wore homemade iron armour at Glenrowan in 1880?",
+          "options": [
+            "Ned Kelly",
+            "Ben Hall",
+            "Captain Moonlite",
+            "Dan Morgan"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "History",
+          "funFact": "The armour was hammered out of plough parts.",
+          "ref": "history-0864"
         },
         {
           "question": "Who was the last Mughal emperor, exiled after the 1857 uprising?",
@@ -1162,6 +1134,34 @@
           "category": "History",
           "funFact": "He was also a respected poet.",
           "ref": "history-0778"
+        },
+        {
+          "question": "Which English king built Westminster Abbey in the 1000s?",
+          "options": [
+            "William the Conqueror",
+            "Alfred the Great",
+            "Henry VIII",
+            "Edward the Confessor"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "History",
+          "funFact": "He died just days after his new church was consecrated.",
+          "ref": "history-0303"
+        },
+        {
+          "question": "Who founded the Mughal Empire in India?",
+          "options": [
+            "Shah Jahan",
+            "Babur",
+            "Aurangzeb",
+            "Akbar"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "History",
+          "funFact": "Babur won the Battle of Panipat in 1526 to found the empire.",
+          "ref": "history-0231"
         }
       ]
     }

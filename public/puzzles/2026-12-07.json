@@ -3,88 +3,88 @@
   "number": 5,
   "questions": [
     {
-      "question": "What do we call a bridge that carries a canal or water pipe across a valley?",
+      "question": "Which is England’s second-largest city by population?",
       "options": [
-        "A drawbridge",
-        "A viaduct",
-        "An aqueduct",
-        "A causeway"
+        "Liverpool",
+        "Leeds",
+        "Manchester",
+        "Birmingham"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Geography",
-      "funFact": "The Romans built many, some still standing.",
-      "ref": "geography-0824"
+      "funFact": "It lies in the West Midlands.",
+      "ref": "geography-0829"
     },
     {
-      "question": "In which sport do you score a “try”?",
+      "question": "What is a three-wheeled taxi, common in Thailand and India, called?",
       "options": [
-        "Tennis",
-        "Rugby",
-        "Cricket",
-        "Football"
-      ],
-      "correctIndex": 1,
-      "odds": 1,
-      "category": "General knowledge",
-      "funFact": "A try, worth five points in rugby union, is scored by grounding the ball over the line.",
-      "ref": "general-0113"
-    },
-    {
-      "question": "How many teeth are in a full adult set, including wisdom teeth?",
-      "options": [
-        "28",
-        "36",
-        "32",
-        "20"
+        "A sleigh",
+        "A gondola",
+        "A tuk-tuk",
+        "A segway"
       ],
       "correctIndex": 2,
       "odds": 1,
-      "category": "Science",
-      "funFact": "Children have just 20 baby teeth.",
-      "ref": "science-0169"
+      "category": "General knowledge",
+      "funFact": "Its name imitates the sound of its little engine.",
+      "ref": "general-0924"
     },
     {
-      "question": "What is the Harvest Moon?",
+      "question": "What is the program you use to look at web pages called?",
       "options": [
-        "Full moon nearest autumn",
-        "The first new moon of spring",
-        "A moon seen only at dawn",
-        "A moon coloured like wheat"
+        "A browser",
+        "A printer",
+        "A battery",
+        "A router"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "It fetches pages from all over the world.",
+      "ref": "science-0809"
+    },
+    {
+      "question": "What is a pair of stars that orbit each other called?",
+      "options": [
+        "A binary star",
+        "A twin nebula",
+        "A double comet",
+        "A star cluster"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "Space",
-      "funFact": "Farmers once worked late by its bright light.",
-      "ref": "space-0454"
+      "funFact": "Binary stars are common – lots of the stars we see are actually pairs.",
+      "ref": "space-0205"
     },
     {
-      "question": "What do we call tropical trees that grow in salty coastal water on tangled roots?",
+      "question": "Which tree has winged seeds that spin like helicopters?",
       "options": [
-        "Willows",
-        "Mangroves",
-        "Palms",
-        "Baobabs"
-      ],
-      "correctIndex": 1,
-      "odds": 2,
-      "category": "Nature",
-      "funFact": "Their roots shelter young fish.",
-      "ref": "nature-0625"
-    },
-    {
-      "question": "Who wrote “The Little Prince”?",
-      "options": [
-        "Alexandre Dumas",
-        "Victor Hugo",
-        "Antoine de Saint-Exupéry",
-        "Jules Verne"
+        "The holly",
+        "The oak",
+        "The sycamore",
+        "The beech"
       ],
       "correctIndex": 2,
       "odds": 2,
+      "category": "Nature",
+      "funFact": "The spinning helps the seeds drift away from the parent tree.",
+      "ref": "nature-0248"
+    },
+    {
+      "question": "What is the name of the Weasley family’s home in “Harry Potter”?",
+      "options": [
+        "The Den",
+        "The Nest",
+        "The Warren",
+        "The Burrow"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
       "category": "Words",
-      "funFact": "He was also a pilot.",
-      "ref": "words-0832"
+      "funFact": "It is tall, crooked and magical.",
+      "ref": "words-0830"
     },
     {
       "question": "What is the next prime number after 52?",
@@ -101,18 +101,18 @@
       "ref": "g:prime:50015"
     },
     {
-      "question": "Which English king built Westminster Abbey in the 1000s?",
+      "question": "Which British explorer named Africa’s largest lake after the queen in 1858?",
       "options": [
-        "William the Conqueror",
-        "Alfred the Great",
-        "Henry VIII",
-        "Edward the Confessor"
+        "Richard Burton",
+        "Henry Stanley",
+        "Mungo Park",
+        "John Hanning Speke"
       ],
       "correctIndex": 3,
       "odds": 3,
       "category": "History",
-      "funFact": "He died just days after his new church was consecrated.",
-      "ref": "history-0303"
+      "funFact": "He believed, rightly, that it was a source of the Nile.",
+      "ref": "history-1086"
     }
   ]
 }

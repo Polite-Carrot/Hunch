@@ -1,6 +1,6 @@
 import type { Pack, PackMeta, LevelProgress } from '../data/levels.ts';
 import { isUnlocked, packStars, starsFor, type Stars } from '../game/levels.ts';
-import { Header, ThemeToggle } from '../components/Header.tsx';
+import { Header, SoundToggle, ThemeToggle } from '../components/Header.tsx';
 import { ArrowLeft, ArrowRight, Lock, Star } from '../components/Icons.tsx';
 
 export function StarRow({ n, size = 16, class: c = '' }: { n: Stars; size?: number; class?: string }) {
@@ -30,7 +30,7 @@ interface ListProps {
 export function PackList({ packs, progress, onPack, onBack }: ListProps) {
   return (
     <div class="screen levels">
-      <Header left={<Back onBack={onBack} label="Back to home" />} right={<ThemeToggle />} />
+      <Header left={<Back onBack={onBack} label="Back to home" />} right={<><SoundToggle /><ThemeToggle /></>} />
       <main class="levels-main">
         <section class="levels-head">
           <p class="eyebrow">Levels</p>
@@ -78,16 +78,18 @@ interface PackProps {
   meta: PackMeta;
   pack: Pack | null | undefined;
   best: (number | null)[];
+  /** Level with a saved run in this pack, if any. */
+  inProgress: number | null;
   onLevel(i: number): void;
   onBack(): void;
 }
 
 /** One pack's levels as a grid. */
-export function PackLevels({ meta, pack, best, onLevel, onBack }: PackProps) {
-  const next = Array.from({ length: meta.levels }, (_, i) => i).find((i) => isUnlocked(best, i) && best[i] == null);
+export function PackLevels({ meta, pack, best, inProgress, onLevel, onBack }: PackProps) {
+  const next = inProgress ?? Array.from({ length: meta.levels }, (_, i) => i).find((i) => isUnlocked(best, i) && best[i] == null);
   return (
     <div class="screen levels" style={{ '--pack': meta.colour }}>
-      <Header left={<Back onBack={onBack} label="Back to packs" />} right={<ThemeToggle />} />
+      <Header left={<Back onBack={onBack} label="Back to packs" />} right={<><SoundToggle /><ThemeToggle /></>} />
       <main class="levels-main">
         <section class="levels-head">
           <p class="eyebrow">
@@ -113,7 +115,13 @@ export function PackLevels({ meta, pack, best, onLevel, onBack }: PackProps) {
                     onClick={() => onLevel(i)}
                   >
                     <span class="level-n">{i + 1}</span>
-                    {open ? <StarRow n={starsFor(best[i])} size={13} /> : <Lock size={15} />}
+                    {i === inProgress ? (
+                      <span class="level-tag">Paused</span>
+                    ) : open ? (
+                      <StarRow n={starsFor(best[i])} size={13} />
+                    ) : (
+                      <Lock size={15} />
+                    )}
                   </button>
                 </li>
               );
@@ -122,7 +130,7 @@ export function PackLevels({ meta, pack, best, onLevel, onBack }: PackProps) {
         )}
         {next !== undefined && pack && (
           <button class="btn btn-primary btn-xl" onClick={() => onLevel(next)}>
-            Play level {next + 1} <ArrowRight />
+            {next === inProgress ? 'Continue' : 'Play'} level {next + 1} <ArrowRight />
           </button>
         )}
       </main>

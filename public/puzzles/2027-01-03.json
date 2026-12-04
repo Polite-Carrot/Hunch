@@ -3,116 +3,116 @@
   "number": 32,
   "questions": [
     {
-      "question": "Which country’s people are nicknamed “Kiwis”?",
+      "question": "The Falkland Islands lie in which ocean?",
       "options": [
-        "Ireland",
-        "Australia",
-        "Canada",
-        "New Zealand"
+        "The Indian",
+        "The Arctic",
+        "The Pacific",
+        "The Atlantic"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "Geography",
-      "funFact": "The nickname comes from the country’s flightless bird.",
-      "ref": "geography-0421"
+      "funFact": "They are a British Overseas Territory off Argentina.",
+      "ref": "geography-0833"
     },
     {
-      "question": "What is the program you use to look at web pages called?",
+      "question": "What are the white streaks left behind high-flying jets called?",
       "options": [
-        "A browser",
-        "A printer",
-        "A battery",
-        "A router"
+        "Rainbows",
+        "Shadows",
+        "Vapour trails",
+        "Echoes"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "It fetches pages from all over the world.",
-      "ref": "science-0809"
+      "funFact": "Engine exhaust turns to ice crystals in the cold air.",
+      "ref": "science-0815"
     },
     {
-      "question": "In which modern country did the Aztecs live?",
+      "question": "Which country did William Wallace fight to defend against England?",
       "options": [
-        "Mexico",
-        "Egypt",
-        "Peru",
-        "Brazil"
+        "France",
+        "Scotland",
+        "Ireland",
+        "Wales"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 1,
       "category": "History",
-      "funFact": "The Aztec capital stood where Mexico City is today.",
-      "ref": "history-0129"
+      "funFact": "He won the Battle of Stirling Bridge in 1297.",
+      "ref": "history-0345"
     },
     {
-      "question": "Which star cluster is also called the Seven Sisters?",
+      "question": "Which red supergiant star marks Orion’s shoulder?",
       "options": [
-        "The Southern Cross",
-        "The Pleiades",
-        "The Plough",
-        "The Hyades"
+        "Rigel",
+        "Betelgeuse",
+        "Vega",
+        "Sirius"
       ],
       "correctIndex": 1,
       "odds": 2,
       "category": "Space",
-      "funFact": "In Greek myth the Pleiades were seven sisters, daughters of Atlas.",
-      "ref": "space-0282"
+      "funFact": "Betelgeuse is so big it would swallow the orbit of Mars.",
+      "ref": "space-0281"
     },
     {
-      "question": "What are the black, chewy liquorice sweets from a Yorkshire town called?",
+      "question": "How many murder weapons are in a classic game of Cluedo?",
       "options": [
-        "Jelly babies",
-        "Dolly mixtures",
-        "Wine gums",
-        "Pontefract cakes"
+        "5",
+        "9",
+        "6",
+        "7"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "They were first made in the town of Pontefract.",
-      "ref": "general-0352"
+      "funFact": "The set includes a dagger and a rope.",
+      "ref": "general-0560"
     },
     {
-      "question": "What is 7 + 4 × 6?",
+      "question": "What is 2 + 5 × 9?",
       "options": [
-        "21",
-        "33",
-        "31",
-        "41"
+        "47",
+        "57",
+        "52",
+        "37"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 2,
       "category": "Maths",
-      "funFact": "Multiply first: 4 × 6 = 24, then add 7 to get 31.",
-      "ref": "g:order:50019"
+      "funFact": "Multiply first: 5 × 9 = 45, then add 2 to get 47.",
+      "ref": "g:order:50015"
     },
     {
-      "question": "Grasshoppers and crickets belong to which insect order?",
+      "question": "Which small, colourful sea creature strikes with a spring-loaded club?",
       "options": [
-        "Diptera",
-        "Hymenoptera",
-        "Orthoptera",
-        "Hemiptera"
-      ],
-      "correctIndex": 2,
-      "odds": 3,
-      "category": "Nature",
-      "funFact": "The name means “straight wings”.",
-      "ref": "nature-0742"
-    },
-    {
-      "question": "Who coined the word “cyberspace” in a 1982 short story?",
-      "options": [
-        "William Gibson",
-        "Philip K. Dick",
-        "Arthur C. Clarke",
-        "Isaac Asimov"
+        "The mantis shrimp",
+        "The seahorse",
+        "The barnacle",
+        "The sea slug"
       ],
       "correctIndex": 0,
       "odds": 3,
+      "category": "Nature",
+      "funFact": "The strike is among the fastest movements in the animal world.",
+      "ref": "nature-0943"
+    },
+    {
+      "question": "What is it called when conjunctions are left out, as in “I came, I saw, I conquered”?",
+      "options": [
+        "Anaphora",
+        "Alliteration",
+        "Litotes",
+        "Asyndeton"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
       "category": "Words",
-      "funFact": "The story was “Burning Chrome”; his novel “Neuromancer” spread the word.",
-      "ref": "words-1040"
+      "funFact": "The missing “and”s give the line a quick, punchy beat.",
+      "ref": "words-0943"
     }
   ]
 }

@@ -3,116 +3,116 @@
   "number": 60,
   "questions": [
     {
-      "question": "What are the swirly patterns on your fingertips called?",
+      "question": "Why does a cut apple slowly turn brown?",
       "options": [
-        "Freckles",
-        "Wrinkles",
-        "Fingerprints",
-        "Dimples"
+        "It loses its seeds",
+        "It soaks up light",
+        "It reacts with oxygen",
+        "It gets too cold"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "No two people have the same ones, not even identical twins.",
-      "ref": "science-0373"
+      "funFact": "Chemicals in the apple react with oxygen in the air.",
+      "ref": "science-1021"
     },
     {
-      "question": "Which 1965 novel by Frank Herbert is set on the desert planet Arrakis?",
+      "question": "What is the name of the Doctor’s robot dog in Doctor Who?",
       "options": [
-        "Neuromancer",
-        "Foundation",
-        "Dune",
-        "Solaris"
-      ],
-      "correctIndex": 2,
-      "odds": 1,
-      "category": "Space",
-      "funFact": "Giant sandworms roam its dunes.",
-      "ref": "space-0742"
-    },
-    {
-      "question": "Which spice is ground from the dried berries of a climbing vine?",
-      "options": [
-        "Black pepper",
-        "Paprika",
-        "Nutmeg",
-        "Ginger"
+        "K9",
+        "Rover",
+        "Bolt",
+        "Gromit"
       ],
       "correctIndex": 0,
       "odds": 1,
-      "category": "General knowledge",
-      "funFact": "It sits next to the salt on many dining tables.",
-      "ref": "general-0534"
+      "category": "Space",
+      "funFact": "K9 first appeared in Doctor Who in 1977.",
+      "ref": "space-1025"
     },
     {
-      "question": "How many sides does a heptagon have?",
+      "question": "How many minutes are there in a day?",
       "options": [
-        "8",
-        "6",
-        "9",
-        "7"
+        "2,400",
+        "1,240",
+        "1,440",
+        "1,400"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "24 hours × 60 minutes = 1,440 minutes.",
+      "ref": "general-0002"
+    },
+    {
+      "question": "What is 8 + 5 × 5?",
+      "options": [
+        "32",
+        "31",
+        "33",
+        "23"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 5 × 5 = 25, then add 8 to get 33.",
+      "ref": "g:order:50023"
+    },
+    {
+      "question": "Which whale produces ambergris, once used in perfume?",
+      "options": [
+        "Blue whale",
+        "Humpback",
+        "Beluga",
+        "Sperm whale"
       ],
       "correctIndex": 3,
       "odds": 2,
-      "category": "Maths",
-      "funFact": "A heptagon has 7 sides.",
-      "ref": "shape-heptagon"
+      "category": "Nature",
+      "funFact": "It forms in the whale’s gut and can wash up on beaches.",
+      "ref": "nature-0518"
     },
     {
-      "question": "Which amphibian do volunteers help across roads on spring nights?",
+      "question": "Which English explorer gave his name to a huge Canadian bay he sailed into in 1610?",
       "options": [
-        "The grass snake",
-        "The common toad",
-        "The hedgehog",
-        "The slow-worm"
+        "Martin Frobisher",
+        "Henry Hudson",
+        "James Cook",
+        "John Cabot"
       ],
       "correctIndex": 1,
       "odds": 2,
-      "category": "Nature",
-      "funFact": "Toads walk back to the pond where they were born.",
-      "ref": "nature-0635"
-    },
-    {
-      "question": "Which Moroccan traveller spent about 30 years journeying through Africa and Asia in the 1300s?",
-      "options": [
-        "Mansa Musa",
-        "Zheng He",
-        "Ibn Battuta",
-        "Marco Polo"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
       "category": "History",
-      "funFact": "He dictated his travel stories after returning home.",
-      "ref": "history-0557"
+      "funFact": "His crew mutinied, and he was never seen again.",
+      "ref": "history-0955"
     },
     {
-      "question": "Which strait separates the islands of Corsica and Sardinia?",
+      "question": "Which US state is nicknamed the “Peach State”?",
       "options": [
-        "The Strait of Dover",
-        "The Strait of Otranto",
-        "The Strait of Bonifacio",
-        "The Strait of Messina"
+        "Georgia",
+        "South Carolina",
+        "Alabama",
+        "Florida"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 3,
       "category": "Geography",
-      "funFact": "Its waters are famous for treacherous winds.",
-      "ref": "geography-0695"
+      "funFact": "Peach blossom time is a springtime highlight there.",
+      "ref": "geography-0615"
     },
     {
-      "question": "A trochee is a poetic foot with which pattern?",
+      "question": "What does “e.g.” stand for?",
       "options": [
-        "Two weak, one strong",
-        "One strong, two weak",
-        "Stressed then unstressed",
-        "Unstressed then stressed"
+        "Id est",
+        "Ergo gratia",
+        "Exempli gratia",
+        "Et cetera"
       ],
       "correctIndex": 2,
       "odds": 3,
       "category": "Words",
-      "funFact": "“Tyger, tyger, burning bright” is built on it.",
-      "ref": "words-0655"
+      "funFact": "“e.g.” is Latin “exempli gratia” — “for the sake of example”.",
+      "ref": "words-0117"
     }
   ]
 }

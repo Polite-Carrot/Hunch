@@ -3,102 +3,102 @@
   "number": 6,
   "questions": [
     {
-      "question": "Which country is famous for croissants and baguettes?",
+      "question": "Which is the smallest of the world’s oceans?",
       "options": [
-        "Canada",
-        "Norway",
-        "Chile",
-        "France"
-      ],
-      "correctIndex": 3,
-      "odds": 1,
-      "category": "Geography",
-      "funFact": "French bakeries, called boulangeries, sell fresh bread every morning.",
-      "ref": "geography-0729"
-    },
-    {
-      "question": "Sound cannot travel through which of these?",
-      "options": [
-        "Air",
-        "Steel",
-        "A vacuum",
-        "Water"
+        "The Indian",
+        "The Atlantic",
+        "The Arctic",
+        "The Southern"
       ],
       "correctIndex": 2,
       "odds": 1,
-      "category": "Science",
-      "funFact": "Sound needs particles to pass it on, and empty space has none.",
-      "ref": "science-0805"
+      "category": "Geography",
+      "funFact": "The Arctic Ocean is so cold that much of it is covered in ice all year.",
+      "ref": "geography-0132"
     },
     {
-      "question": "What were the bouncing bombs of the 1943 Dambusters raid used to attack?",
+      "question": "Which soil drains water away fastest?",
       "options": [
-        "Railways",
-        "Dams",
-        "Warships",
-        "Bridges"
+        "Peat",
+        "Sandy soil",
+        "Mud",
+        "Clay soil"
       ],
       "correctIndex": 1,
       "odds": 1,
-      "category": "History",
-      "funFact": "The bombs were spun backwards so they skipped across the water.",
-      "ref": "history-0931"
+      "category": "Science",
+      "funFact": "Its big grains leave large gaps for water to trickle through.",
+      "ref": "science-0909"
     },
     {
-      "question": "What does it mean to get “cold feet”?",
+      "question": "What were the German bombing raids on Britain in 1940 and 1941 called?",
       "options": [
-        "To have last-minute nerves",
-        "To be unfriendly",
-        "To feel lazy",
-        "To catch a chill"
+        "The Rising",
+        "The Armada",
+        "The Blitz",
+        "The Raj"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "History",
+      "funFact": "“Blitz” comes from the German “Blitzkrieg”, meaning “lightning war”.",
+      "ref": "history-0190"
+    },
+    {
+      "question": "What is the past participle of “eat”, as in “I have ___ my lunch”?",
+      "options": [
+        "Eaten",
+        "Eated",
+        "Ate",
+        "Eating"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "Words",
-      "funFact": "People often get cold feet just before a big step, like a wedding.",
-      "ref": "words-0249"
+      "funFact": "It follows “have” or “has” in the perfect tenses.",
+      "ref": "words-0732"
     },
     {
-      "question": "What colour are sunsets on Mars?",
+      "question": "Which planet has a moon called Titan?",
       "options": [
-        "Red",
-        "Green",
-        "Purple",
-        "Blue"
+        "Jupiter",
+        "Neptune",
+        "Saturn",
+        "Uranus"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Space",
-      "funFact": "Fine dust in its air scatters blue light towards us near the Sun.",
-      "ref": "space-0850"
+      "funFact": "Titan, Saturn’s biggest moon, has thick orange air and lakes of liquid methane.",
+      "ref": "space-0134"
     },
     {
-      "question": "In basketball, how many points is a shot from beyond the arc worth?",
+      "question": "Which Japanese dish is made of seafood and vegetables deep-fried in light batter?",
       "options": [
-        "5",
-        "2",
-        "4",
-        "3"
+        "Miso",
+        "Teriyaki",
+        "Sashimi",
+        "Tempura"
       ],
       "correctIndex": 3,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "The arc is called the three-point line.",
-      "ref": "general-0283"
+      "funFact": "It is often dipped in a light sauce.",
+      "ref": "general-0853"
     },
     {
-      "question": "Which South American bird’s chicks have claws on their wings?",
+      "question": "Which animals are the hippopotamus’s closest living relatives?",
       "options": [
-        "Hoatzin",
-        "Toucan",
-        "Rhea",
-        "Macaw"
+        "Elephants",
+        "Whales",
+        "Rhinos",
+        "Pigs"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 3,
       "category": "Nature",
-      "funFact": "The claws help the chicks clamber through branches.",
-      "ref": "nature-0749"
+      "funFact": "Hippos and whales shared an ancestor over 50 million years ago.",
+      "ref": "nature-0263"
     },
     {
       "question": "What does 0.999… (nines going on forever) equal?",

@@ -46,3 +46,16 @@ export async function recordLevel(pack: string, level: number, chips: number): P
   await kv.set(KEY, all);
   return all;
 }
+
+/** A level in progress, so leaving mid-level (or closing the app) picks up where you were. */
+export interface LevelRun {
+  pack: string;
+  level: number;
+  /** First question of the level, so a run is dropped if the level is re-dealt. */
+  check: string;
+  state: import('../game/types.ts').GameState;
+}
+const RUN = 'levels.run';
+export const loadLevelRun = () => kv.get<LevelRun>(RUN);
+export const saveLevelRun = (run: LevelRun) => kv.set(RUN, run);
+export const clearLevelRun = () => kv.remove(RUN);

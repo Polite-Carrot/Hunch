@@ -3,116 +3,116 @@
   "number": 18,
   "questions": [
     {
-      "question": "How many months are there in a year?",
+      "question": "Which spice is ground from the dried berries of a climbing vine?",
       "options": [
-        "13",
-        "10",
-        "11",
-        "12"
+        "Black pepper",
+        "Paprika",
+        "Nutmeg",
+        "Ginger"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "January to December makes 12 months.",
-      "ref": "measure-months-are-there-in-a-year"
+      "funFact": "It sits next to the salt on many dining tables.",
+      "ref": "general-0534"
     },
     {
-      "question": "What does the prefix “mis-” mean in “misspell”?",
+      "question": "What do Americans call a British “torch”?",
       "options": [
-        "Slowly",
-        "Before",
-        "Twice",
-        "Wrongly"
+        "A spotlight",
+        "A candle",
+        "A lantern",
+        "A flashlight"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "Words",
-      "funFact": "Also found in “misread” and “mislead”.",
-      "ref": "words-0794"
+      "funFact": "Used to find your way in the dark.",
+      "ref": "words-0398"
     },
     {
-      "question": "What does a ladybird’s bright red colour warn hungry birds?",
+      "question": "Koalas are not bears. What kind of mammals are they?",
       "options": [
-        "That it tastes bad",
-        "That it can sting",
-        "That it is ill",
-        "That it is very fast"
+        "Marsupials",
+        "Monotremes",
+        "Primates",
+        "Rodents"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Bright colours often mean ‘Don’t eat me’.",
-      "ref": "nature-0801"
+      "funFact": "Baby koalas finish growing in their mother’s pouch.",
+      "ref": "nature-0491"
     },
     {
-      "question": "Walking at 4 mph, how long does a 6-mile walk take?",
+      "question": "What is the lowest common multiple of 6 and 8?",
       "options": [
-        "1 h 30 min",
-        "1 h 15 min",
-        "1 h 50 min",
-        "2 hours"
+        "24",
+        "48",
+        "12",
+        "2"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "Maths",
-      "funFact": "Time = 6 ÷ 4 = 1.5 hours = 1 h 30 min.",
-      "ref": "maths-0158"
+      "funFact": "6: 6,12,18,24… 8: 8,16,24… First shared is 24.",
+      "ref": "maths-0167"
     },
     {
-      "question": "What is a line on a weather map joining places of equal air pressure called?",
+      "question": "Which side of the body does the left half of your brain mainly control?",
       "options": [
-        "An isobar",
-        "A meridian",
-        "An isotope",
-        "A tide line"
+        "The right side",
+        "The left side",
+        "Only the face",
+        "Only the legs"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "Science",
-      "funFact": "Lines close together mean strong winds.",
-      "ref": "science-0840"
+      "funFact": "The signals cross over on their way down.",
+      "ref": "science-0930"
     },
     {
-      "question": "Which Italian astronomer was put on trial in 1633 for his views on the heavens?",
+      "question": "Which US plan from 1948 gave billions of dollars to help rebuild Western Europe?",
       "options": [
-        "Tycho Brahe",
-        "Isaac Newton",
-        "Galileo Galilei",
-        "Johannes Kepler"
+        "The Monroe Doctrine",
+        "The Truman Doctrine",
+        "The Fair Deal",
+        "The Marshall Plan"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 2,
       "category": "History",
-      "funFact": "His book argued that the Earth moves round the Sun.",
-      "ref": "history-0558"
+      "funFact": "It was named after the US Secretary of State.",
+      "ref": "history-0870"
     },
     {
-      "question": "Bucharest is the capital of which country?",
+      "question": "Which strait separates Sri Lanka from India?",
       "options": [
-        "Romania",
-        "Lithuania",
-        "Switzerland",
-        "Spain"
+        "The Sunda Strait",
+        "The Bab-el-Mandeb",
+        "The Palk Strait",
+        "The Strait of Malacca"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 3,
       "category": "Geography",
-      "funFact": "Bucharest is the capital of Romania.",
-      "ref": "capr-romania"
+      "funFact": "It is shallow, with a chain of islets called Adam’s Bridge.",
+      "ref": "geography-0694"
     },
     {
-      "question": "Which two Soviet dogs orbited Earth in 1960 and came home safely?",
+      "question": "Which Apollo 16 astronaut left a family photo on the Moon?",
       "options": [
-        "Belka and Strelka",
-        "Laika and Mishka",
-        "Volk and Medved",
-        "Zvezda and Luna"
+        "Charles Duke",
+        "Harrison Schmitt",
+        "John Young",
+        "Eugene Cernan"
       ],
       "correctIndex": 0,
       "odds": 3,
       "category": "Space",
-      "funFact": "They were the first animals to orbit Earth and return alive.",
-      "ref": "space-0369"
+      "funFact": "He sealed the photo in plastic and signed the back.",
+      "ref": "space-0870"
     }
   ]
 }

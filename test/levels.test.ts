@@ -14,3 +14,13 @@ test('each level opens once the one before has a star', () => {
   assert.equal(isUnlocked([150, null], 2), false);
   assert.equal(packStars([150, 450, 0, null]), 4);
 });
+
+import { challengeUrl, parseChallenge } from '../src/game/challenge.ts';
+
+test('challenge links round-trip and reject junk', () => {
+  const c = { pack: 'maths', level: 3, score: 920 };
+  const url = challengeUrl('https://x.test/Hunch/', c);
+  assert.equal(url, 'https://x.test/Hunch/?c=maths.4.920');
+  assert.deepEqual(parseChallenge(new URL(url).search), c);
+  for (const bad of ['', '?c=', '?c=maths.0.10', '?c=Maths.1.10', '?c=maths.1', '?c=<x>.1.1']) assert.equal(parseChallenge(bad), null);
+});

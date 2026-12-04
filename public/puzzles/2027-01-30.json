@@ -3,116 +3,116 @@
   "number": 59,
   "questions": [
     {
-      "question": "The Great Sphinx of Giza has a lion’s body and whose head?",
+      "question": "Near which corral in Tombstone, Arizona, was a famous 1881 gunfight?",
       "options": [
-        "A person’s",
-        "A bird’s",
-        "A cat’s",
-        "A dog’s"
+        "The O.K. Corral",
+        "The Lone Star Corral",
+        "The Red Corral",
+        "The Big Corral"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "History",
-      "funFact": "The Sphinx has a lion’s body and a human head, probably a pharaoh’s.",
-      "ref": "history-0178"
+      "funFact": "The shoot-out lasted only about half a minute.",
+      "ref": "history-0734"
     },
     {
-      "question": "Which shaggy, long-haired ox lives high in the Himalayas?",
+      "question": "Which squirrel is a native species in Britain?",
       "options": [
-        "The yak",
-        "The bison",
-        "The zebu",
-        "The llama"
+        "The fox squirrel",
+        "The grey squirrel",
+        "The flying squirrel",
+        "The red squirrel"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Its thick coat and big lungs suit thin, cold mountain air.",
-      "ref": "nature-0888"
+      "funFact": "Grey squirrels were brought over from North America.",
+      "ref": "nature-0792"
     },
     {
-      "question": "Who wrote the “Diary of a Wimpy Kid” books?",
+      "question": "Which panther is Mowgli’s protector in “The Jungle Book”?",
       "options": [
-        "David Walliams",
-        "Jacqueline Wilson",
-        "Jeff Kinney",
-        "Rick Riordan"
+        "Akela",
+        "Kaa",
+        "Shere Khan",
+        "Bagheera"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Words",
-      "funFact": "Greg Heffley is his hero.",
-      "ref": "words-0388"
+      "funFact": "He is sleek, black and wise.",
+      "ref": "words-0585"
     },
     {
-      "question": "A £80 coat has 25% off, then a further £10 off. What is the final price?",
+      "question": "What is 4 + 5 × 6?",
       "options": [
-        "£45",
-        "£50",
-        "£55",
-        "£70"
+        "36",
+        "41",
+        "34",
+        "44"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Maths",
-      "funFact": "25% of £80 = £20, so £60; then £10 off = £50.",
-      "ref": "maths-0157"
+      "funFact": "Multiply first: 5 × 6 = 30, then add 4 to get 34.",
+      "ref": "g:order:50022"
     },
     {
-      "question": "Who became China’s first astronaut in space, in 2003?",
+      "question": "Which probe was the first to fly past Jupiter, in 1973?",
       "options": [
-        "Jing Haipeng",
-        "Yang Liwei",
-        "Liu Yang",
-        "Zhai Zhigang"
-      ],
-      "correctIndex": 1,
-      "odds": 2,
-      "category": "Space",
-      "funFact": "Chinese astronauts are called taikonauts.",
-      "ref": "space-0549"
-    },
-    {
-      "question": "In physics, what do you get by multiplying mass by velocity?",
-      "options": [
-        "Pressure",
-        "Density",
-        "Power",
-        "Momentum"
+        "Pioneer 11",
+        "Galileo",
+        "Voyager 1",
+        "Pioneer 10"
       ],
       "correctIndex": 3,
       "odds": 2,
-      "category": "Science",
-      "funFact": "A heavy lorry moving fast has huge momentum.",
-      "ref": "science-1041"
+      "category": "Space",
+      "funFact": "It carried a plaque for any aliens who might find it.",
+      "ref": "space-0546"
     },
     {
-      "question": "Which US state is nicknamed the “Land of 10,000 Lakes”?",
+      "question": "What is the splitting of a heavy atom’s nucleus called?",
       "options": [
-        "Minnesota",
-        "Michigan",
-        "Wisconsin",
-        "Maine"
+        "Nuclear fusion",
+        "Nuclear fission",
+        "Combustion",
+        "Evaporation"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It releases a huge amount of energy.",
+      "ref": "science-0339"
+    },
+    {
+      "question": "Which Caribbean country’s flag features a purple parrot?",
+      "options": [
+        "Trinidad and Tobago",
+        "Barbados",
+        "Jamaica",
+        "Dominica"
+      ],
+      "correctIndex": 3,
       "odds": 3,
       "category": "Geography",
-      "funFact": "It really has more than 11,000 of them.",
-      "ref": "geography-0610"
+      "funFact": "The parrot is the rare sisserou, Dominica’s national bird.",
+      "ref": "geography-0323"
     },
     {
-      "question": "What does a horologist make and repair?",
+      "question": "What did Percy Shaw of Halifax invent in 1934 to light up roads at night?",
       "options": [
-        "Clocks and watches",
-        "Violins",
-        "Telescopes",
-        "Maps"
+        "Zebra crossings",
+        "Traffic lights",
+        "Reflective jackets",
+        "Cat’s eyes"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 3,
       "category": "General knowledge",
-      "funFact": "Its name comes from the Greek for “hour”.",
-      "ref": "general-0477"
+      "funFact": "They gleam when car headlights hit them.",
+      "ref": "general-0992"
     }
   ]
 }

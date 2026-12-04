@@ -2,10 +2,11 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import type { GameState, Puzzle } from '../game/types.ts';
 import type { Rules } from '../game/rules.ts';
 import { clampStake, lockIn, minStake, quickStake, settle, splitStake, tileFor } from '../game/engine.ts';
-import { Header } from '../components/Header.tsx';
+import { Header, SoundToggle } from '../components/Header.tsx';
+import * as sound from '../services/sound.ts';
 import { ArrowRight, Check, Close } from '../components/Icons.tsx';
 import { ChipStack, discsFor, potDiscs } from '../components/ChipStack.tsx';
-import { pushPot, PUSH_MS } from '../components/dealerArm.ts';
+import { dealerSweep, pushPot, PUSH_MS } from '../components/dealerArm.ts';
 import { useCountUp } from '../components/useCountUp.ts';
 import { Burst } from '../components/Burst.tsx';
 import { animate, EASE_OUT, reducedMotion } from '../services/motion.ts';
@@ -15,6 +16,8 @@ type Phase = 'pick' | 'locking' | 'reveal';
 
 const ODDS_LABEL: Record<number, string> = { 1: 'Evens', 2: '2/1', 3: '3/1' };
 const LETTERS = ['A', 'B', 'C', 'D'];
+/** A losing pot waits for the dealer's rake rather than sliding off on its own. */
+const LOST = ' lost raking';
 const fmt = (n: number) => n.toLocaleString('en-GB');
 
 interface Props {
@@ -36,6 +39,8 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
   const [hedging, setHedging] = useState(false);
   const [hedge, setHedge] = useState<number | null>(null);
   const [share, setShare] = useState(rules.hedge.min);
+  // After a reveal the header keeps the old count until the dealer has paid out (or raked).
+  const [paid, setPaid] = useState(false);
 
   const total = Math.min(rules.questions, puzzle.questions.length);
   const qIndex = phase === 'pick' ? state.turns.length : state.turns.length - 1;
@@ -44,7 +49,8 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
   const over = state.status !== 'playing';
 
   // The header counter holds the old value until the reveal lands.
-  const displayChips = phase === 'locking' && turn ? turn.before : state.chips;
+  const settling = phase === 'locking' || (phase === 'reveal' && !paid);
+  const displayChips = settling && turn ? turn.before : state.chips;
   const shown = useCountUp(displayChips);
 
   const screen = useRef<HTMLDivElement>(null);
@@ -53,6 +59,7 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
   const counter = useRef<HTMLDivElement>(null);
   const pot = useRef<HTMLSpanElement>(null);
   const tilePot = useRef<HTMLSpanElement>(null);
+  const hedgePot = useRef<HTMLSpanElement>(null);
   const potFrom = useRef<DOMRect | null>(null);
 
   // Chips as discs: a fixed number of discs for this question is split between
@@ -68,7 +75,7 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
   const net = turn ? turn.after - turn.before : 0;
   const hedgePick = turn ? (turn.hedge?.pick ?? null) : hedge;
   const stackN =
-    phase === 'reveal' ? discsFor(state.chips, MAX_DISCS) : phase === 'locking' || pick !== null ? totalDiscs - potN : totalDiscs;
+    phase === 'reveal' && paid ? discsFor(state.chips, MAX_DISCS) : settling || pick !== null ? totalDiscs - potN : totalDiscs;
 
   // Slide each new question in.
   useLayoutEffect(() => {
@@ -85,10 +92,12 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
       // In hedge mode taps set (or clear) the second answer; the main pick stays.
       if (i === pick) return;
       haptics.tick();
+      sound.tap();
       setHedge(hedge === i ? null : i);
       return;
     }
     if (pick === null) haptics.tick();
+    sound.tap();
     setPick(i);
     if (hedge === i) setHedge(null);
   };
@@ -105,7 +114,10 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
     const next = clampStake(v, state.chips, rules);
     // A haptic tick for every 5% of the stack moved, like detents on a dial.
     // One haptic click per chip that moves between the stack and the pot.
-    if (potDiscs(next, state.chips, totalDiscs) !== potDiscs(stake, state.chips, totalDiscs)) haptics.tick();
+    if (potDiscs(next, state.chips, totalDiscs) !== potDiscs(stake, state.chips, totalDiscs)) {
+      haptics.tick();
+      sound.chip();
+    }
     setStake(next);
   };
 
@@ -126,9 +138,13 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
     const from = potFrom.current;
     if (!el || !from || reducedMotion() || !el.animate) return;
     let live = true;
-    pushPot(el, from, () => haptics.tick()).then(() => {
+    pushPot(el, from, () => {
+      haptics.tick();
+      sound.slide();
+    }).then(() => {
       if (!live) return;
       haptics.impact();
+      sound.clatter(3);
       animate(tiles.current[pick ?? 0], [{ transform: 'scale(1)' }, { transform: 'scale(.96)' }, { transform: 'scale(1)' }], {
         duration: 260,
         easing: EASE_OUT,
@@ -155,10 +171,6 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
     if (turn.hedge) animate(tiles.current[turn.hedge.pick], flip, { duration: 520, delay: 120, easing: 'ease-in-out' });
     if (q.correctIndex !== turn.pick && q.correctIndex !== turn.hedge?.pick)
       animate(tiles.current[q.correctIndex], flip, { duration: 520, delay: 220, easing: 'ease-in-out' });
-    animate(counter.current, [{ transform: 'scale(1)' }, { transform: 'scale(1.12)' }, { transform: 'scale(1)' }], {
-      duration: 420,
-      easing: EASE_OUT,
-    });
     // On short screens the reveal sheet can cover the answer: bring it into view.
     tiles.current[q.correctIndex]?.scrollIntoView({ block: 'nearest', behavior: reducedMotion() ? 'auto' : 'smooth' });
     haptics.notify(turn.after > turn.before ? 'SUCCESS' : 'ERROR');
@@ -170,8 +182,63 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
     }
   }, [phase]);
 
+  // Settle up: the dealer rakes losing chips back, then pushes any winnings into your stack.
+  useEffect(() => {
+    if (phase !== 'reveal' || !turn) return;
+    const correct = q.correctIndex;
+    const pots = [
+      { el: tilePot.current, won: turn.pick === correct },
+      { el: turn.hedge ? hedgePot.current : null, won: turn.hedge?.pick === correct },
+    ].filter((p): p is { el: HTMLSpanElement; won: boolean } => !!p.el);
+    const winner = pots.find((p) => p.won);
+    const losers = pots.filter((p) => !p.won);
+    const big = turn.stake >= turn.before / 2;
+    const popCounter = () =>
+      animate(counter.current, [{ transform: 'scale(1)' }, { transform: 'scale(1.14)' }, { transform: 'scale(1)' }], {
+        duration: 420,
+        easing: EASE_OUT,
+      });
+    const land = () => {
+      setPaid(true);
+      popCounter();
+      if (winner) sound.win(big);
+    };
+    if (!winner) (state.status === 'bust' ? sound.bust : sound.lose)();
+
+    if (reducedMotion() || !document.body.animate) {
+      losers.forEach((p) => (p.el.style.visibility = 'hidden'));
+      land();
+      return;
+    }
+    let live = true;
+    const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+    (async () => {
+      await wait(700); // let the tiles flip first
+      for (const [i, p] of losers.entries()) {
+        if (!live) return;
+        if (!winner && i === 0) {
+          setPaid(true); // nothing coming back: the count drops as the dealer takes the chips
+          popCounter();
+        }
+        await dealerSweep(p.el, 'rake', { onGrab: () => sound.slide(0.45) });
+      }
+      if (!live || !winner) return;
+      const stack = counter.current?.querySelector('.stack')?.getBoundingClientRect();
+      await dealerSweep(winner.el, 'pay', {
+        to: stack,
+        onGrab: () => sound.slide(),
+        onLand: () => live && land(),
+      });
+    })();
+    return () => {
+      live = false;
+      document.querySelectorAll('.arm-layer').forEach((l) => l.remove());
+    };
+  }, [phase]);
+
   const next = () => {
     if (over) return onDone();
+    setPaid(false);
     setPick(null);
     setHedging(false);
     setHedge(null);
@@ -219,9 +286,12 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
     <div class="screen game" ref={screen}>
       <Header
         left={
-          <button class="icon-btn" aria-label="Back to home" onClick={onQuit}>
-            <Close />
-          </button>
+          <>
+            <button class="icon-btn" aria-label="Back to home" onClick={onQuit}>
+              <Close />
+            </button>
+            <SoundToggle />
+          </>
         }
         right={
           <div class="counter" ref={counter} aria-live="polite" aria-label={`${displayChips} chips`}>
@@ -289,7 +359,7 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
                     <ChipStack
                       n={mainN}
                       max={Math.max(mainN, 1)}
-                      class={'stack-tile pot-tone' + (phase === 'reveal' ? (i === q.correctIndex ? ' won' : ' lost') : '')}
+                      class={'stack-tile pot-tone' + (phase === 'reveal' ? (i === q.correctIndex ? ' won' : LOST) : '')}
                       innerRef={tilePot}
                     />
                   )}
@@ -297,7 +367,8 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
                     <ChipStack
                       n={hedgeN}
                       max={Math.max(hedgeN, 1)}
-                      class={'stack-tile pot-tone hedge-pot' + (phase === 'reveal' ? (i === q.correctIndex ? ' won' : ' lost') : '')}
+                      class={'stack-tile pot-tone hedge-pot' + (phase === 'reveal' ? (i === q.correctIndex ? ' won' : LOST) : '')}
+                      innerRef={hedgePot}
                     />
                   )}
                 </span>

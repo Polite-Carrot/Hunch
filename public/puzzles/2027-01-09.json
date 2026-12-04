@@ -3,102 +3,102 @@
   "number": 38,
   "questions": [
     {
-      "question": "How many wheels does a unicycle have?",
+      "question": "Which round, pink Nintendo hero can inhale enemies?",
       "options": [
-        "1",
-        "4",
-        "2",
-        "3"
+        "Pikachu",
+        "Sonic",
+        "Yoshi",
+        "Kirby"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "Riders have to balance very carefully.",
-      "ref": "general-0808"
+      "funFact": "He first appeared in a 1992 game.",
+      "ref": "general-0837"
     },
     {
-      "question": "Who wrote the “Harry Potter” books?",
+      "question": "Which punctuation mark joins the parts of a word like “well-known”?",
       "options": [
-        "Jacqueline Wilson",
-        "J.K. Rowling",
-        "C.S. Lewis",
-        "Enid Blyton"
+        "A colon",
+        "An apostrophe",
+        "A comma",
+        "A hyphen"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "It is shorter than a dash.",
+      "ref": "words-0478"
+    },
+    {
+      "question": "What causes the Northern Lights?",
+      "options": [
+        "Distant stars twinkling",
+        "Particles from the Sun",
+        "Fires on Earth’s surface",
+        "Light bouncing off the Moon"
       ],
       "correctIndex": 1,
       "odds": 1,
-      "category": "Words",
-      "funFact": "The first book came out in 1997 – and the boy wizard became a worldwide hit.",
-      "ref": "words-0145"
-    },
-    {
-      "question": "Which 2002 Disney film sets Treasure Island in outer space?",
-      "options": [
-        "Treasure Planet",
-        "Wall Street",
-        "Atlantis",
-        "Lightyear"
-      ],
-      "correctIndex": 0,
-      "odds": 1,
       "category": "Space",
-      "funFact": "Its spaceships are built to look like old wooden sailing ships.",
-      "ref": "space-1039"
+      "funFact": "Sun particles hit gases high in our air and make them glow.",
+      "ref": "space-0331"
     },
     {
-      "question": "What is the light-sensitive layer at the back of the eye?",
+      "question": "Who developed the first successful polio vaccine in the 1950s?",
       "options": [
-        "The retina",
-        "The lens",
-        "The iris",
-        "The cornea"
+        "Edward Jenner",
+        "Florence Nightingale",
+        "Robert Koch",
+        "Jonas Salk"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 2,
       "category": "Science",
-      "funFact": "The retina turns light into signals that your brain reads as pictures.",
-      "ref": "science-0255"
+      "funFact": "It protected millions of children.",
+      "ref": "science-0437"
     },
     {
-      "question": "Which Scottish engineer greatly improved the steam engine in the 1700s?",
+      "question": "Which duke led the English army to victory at Blenheim in 1704?",
       "options": [
-        "Thomas Telford",
-        "John Logie Baird",
-        "James Watt",
-        "George Stephenson"
+        "Duke of Marlborough",
+        "Duke of Monmouth",
+        "Duke of Wellington",
+        "Duke of Cumberland"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 2,
       "category": "History",
-      "funFact": "The unit of power, the watt, is named after him.",
-      "ref": "history-0280"
+      "funFact": "Queen Anne rewarded him with Blenheim Palace.",
+      "ref": "history-0762"
     },
     {
-      "question": "Which river carved out the Grand Canyon?",
+      "question": "Brasília is the capital of which country?",
       "options": [
-        "The Mississippi",
-        "The Rio Grande",
-        "The Colorado",
-        "The Columbia"
+        "Paraguay",
+        "Cuba",
+        "Brazil",
+        "Uruguay"
       ],
       "correctIndex": 2,
       "odds": 2,
       "category": "Geography",
-      "funFact": "The Colorado River took millions of years to cut the canyon over a mile deep.",
-      "ref": "geography-0155"
+      "funFact": "Brasília is the capital of Brazil.",
+      "ref": "capr-brazil"
     },
     {
-      "question": "Which small, colourful sea creature strikes with a spring-loaded club?",
+      "question": "Which is the tallest flying bird in the world?",
       "options": [
-        "The mantis shrimp",
-        "The seahorse",
-        "The barnacle",
-        "The sea slug"
+        "The sarus crane",
+        "The grey heron",
+        "The bustard",
+        "The stork"
       ],
       "correctIndex": 0,
       "odds": 3,
       "category": "Nature",
-      "funFact": "The strike is among the fastest movements in the animal world.",
-      "ref": "nature-0943"
+      "funFact": "It can stand about as tall as an adult man.",
+      "ref": "nature-1059"
     },
     {
       "question": "How many faces does a regular icosahedron have?",

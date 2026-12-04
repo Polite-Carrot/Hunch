@@ -3,116 +3,116 @@
   "number": 14,
   "questions": [
     {
-      "question": "Which spacecraft can you spot crossing the night sky like a fast, bright star?",
+      "question": "What is the name for the start of the universe from a tiny, hot point?",
       "options": [
-        "The ISS",
-        "A Mars rover",
-        "Voyager 1",
-        "The Moon lander"
-      ],
-      "correctIndex": 0,
-      "odds": 1,
-      "category": "Space",
-      "funFact": "Look soon after sunset or before sunrise.",
-      "ref": "space-0500"
-    },
-    {
-      "question": "Which family of instruments does the flute belong to?",
-      "options": [
-        "Brass",
-        "Percussion",
-        "Strings",
-        "Woodwind"
+        "The Big Spin",
+        "The Big Crunch",
+        "The Big Freeze",
+        "The Big Bang"
       ],
       "correctIndex": 3,
       "odds": 1,
-      "category": "General knowledge",
-      "funFact": "It is called woodwind even though most flutes are now metal.",
-      "ref": "general-0528"
+      "category": "Space",
+      "funFact": "The Big Bang theory says the universe began incredibly hot and dense, then expanded.",
+      "ref": "space-0189"
     },
     {
-      "question": "What is the plural of “knife”?",
+      "question": "Which lively Latin dance shares its name with a spicy sauce?",
       "options": [
-        "knifs",
-        "knifes",
-        "knivs",
-        "knives"
+        "Salsa",
+        "Foxtrot",
+        "Polka",
+        "Waltz"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "It comes from Cuba and Puerto Rico.",
+      "ref": "general-0628"
+    },
+    {
+      "question": "What is the name of Tintin’s little white dog?",
+      "options": [
+        "Rex",
+        "Fang",
+        "Spot",
+        "Snowy"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "Words",
-      "funFact": "One knife, two knives.",
-      "ref": "plural-knife"
+      "funFact": "He is called Milou in the original French.",
+      "ref": "words-0318"
     },
     {
-      "question": "What is the capital of Peru?",
+      "question": "Which country’s flag shows a red dragon?",
       "options": [
-        "Trujillo",
-        "Cusco",
-        "Arequipa",
-        "Lima"
+        "England",
+        "Scotland",
+        "Wales",
+        "Ireland"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Geography",
-      "funFact": "Lima is the capital of Peru. Cusco is another city there.",
-      "ref": "cap-peru"
+      "funFact": "The red dragon, Y Ddraig Goch, has been a Welsh symbol for centuries.",
+      "ref": "geography-0159"
     },
     {
-      "question": "What do the four inside angles of any quadrilateral add up to?",
+      "question": "What is 3.7449 rounded to 2 decimal places?",
       "options": [
-        "400°",
-        "360°",
-        "180°",
-        "540°"
+        "3.74",
+        "3.7",
+        "3.745",
+        "3.75"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "The third decimal is 4, so round down: 3.74.",
+      "ref": "maths-0163"
+    },
+    {
+      "question": "Which English king was executed in 1649?",
+      "options": [
+        "Richard III",
+        "Charles I",
+        "Charles II",
+        "James II"
       ],
       "correctIndex": 1,
       "odds": 2,
-      "category": "Maths",
-      "funFact": "A quadrilateral splits into two triangles: 2 × 180° = 360°.",
-      "ref": "maths-0041"
-    },
-    {
-      "question": "Whose U-2 spy plane was shot down over the Soviet Union in 1960?",
-      "options": [
-        "John Glenn",
-        "Alan Shepard",
-        "Gary Powers",
-        "Chuck Yeager"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
       "category": "History",
-      "funFact": "He was later swapped for a Soviet spy on a Berlin bridge.",
-      "ref": "history-1057"
+      "funFact": "After his death, England had no monarch for 11 years.",
+      "ref": "history-0204"
     },
     {
-      "question": "How many oxygen atoms are in one molecule of ozone?",
+      "question": "Who named “cells” after looking at cork under a microscope?",
       "options": [
-        "2",
-        "4",
-        "3",
-        "1"
+        "Antonie van Leeuwenhoek",
+        "Isaac Newton",
+        "Robert Boyle",
+        "Robert Hooke"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 3,
       "category": "Science",
-      "funFact": "Ozone high in the sky shields us from the Sun’s ultraviolet rays.",
-      "ref": "science-0280"
+      "funFact": "Hooke thought the tiny boxes in cork looked like monks’ cells, in 1665.",
+      "ref": "science-0199"
     },
     {
-      "question": "Which British reptile gives birth to live young instead of laying eggs?",
+      "question": "Which flavouring comes from the seed pods of an orchid?",
       "options": [
-        "The common lizard",
-        "The smooth newt",
-        "The sand lizard",
-        "The grass snake"
+        "Cinnamon",
+        "Nutmeg",
+        "Pepper",
+        "Vanilla"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 3,
       "category": "Nature",
-      "funFact": "Being viviparous lets it live as far north as the Arctic.",
-      "ref": "nature-1036"
+      "funFact": "Vanilla orchid flowers must be pollinated by hand on farms.",
+      "ref": "nature-0351"
     }
   ]
 }

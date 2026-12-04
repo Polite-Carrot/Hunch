@@ -3,88 +3,88 @@
   "number": 46,
   "questions": [
     {
-      "question": "Which continent is Greece in?",
+      "question": "Which Canadian city is home to the tall CN Tower?",
       "options": [
-        "Europe",
-        "Asia",
-        "Oceania",
-        "Africa"
+        "Vancouver",
+        "Calgary",
+        "Toronto",
+        "Montreal"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Geography",
-      "funFact": "The first Olympic Games were held there long ago.",
-      "ref": "geography-0517"
+      "funFact": "The CN Tower was the world’s tallest free-standing tower for over 30 years.",
+      "ref": "geography-0303"
     },
     {
-      "question": "What is added to food to stop it going off?",
+      "question": "What do two north poles of magnets do when pushed together?",
       "options": [
-        "A preservative",
-        "A fuel",
-        "A conductor",
-        "A catalyst"
+        "Push each other away",
+        "Lose their magnetism",
+        "Get hot",
+        "Stick together"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "Science",
-      "funFact": "Salt and vinegar are old examples.",
-      "ref": "science-0824"
+      "funFact": "Like poles repel, while opposite poles attract.",
+      "ref": "science-0238"
     },
     {
-      "question": "What is the name for the start of the universe from a tiny, hot point?",
+      "question": "Which planet is third from the Sun?",
       "options": [
-        "The Big Spin",
-        "The Big Crunch",
-        "The Big Freeze",
-        "The Big Bang"
+        "Jupiter",
+        "Mercury",
+        "Venus",
+        "Earth"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "Space",
-      "funFact": "The Big Bang theory says the universe began incredibly hot and dense, then expanded.",
-      "ref": "space-0189"
+      "funFact": "In order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+      "ref": "planet-3"
     },
     {
-      "question": "Many lizards can drop and regrow what?",
+      "question": "Which Antarctic seal hunts penguins?",
       "options": [
-        "Their eyes",
-        "Their tongue",
-        "Their tail",
-        "Their legs"
+        "The leopard seal",
+        "The harp seal",
+        "The elephant seal",
+        "The crabeater seal"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 2,
       "category": "Nature",
-      "funFact": "The dropped tail wriggles to distract the predator.",
-      "ref": "nature-0245"
+      "funFact": "Its spotted coat gives it its name.",
+      "ref": "nature-0933"
     },
     {
-      "question": "Which Norman king was killed by an arrow while hunting in the New Forest in 1100?",
+      "question": "Who showed in 1628 that blood circulates around the body?",
       "options": [
-        "William II",
-        "Henry I",
-        "Stephen",
-        "William I"
+        "William Harvey",
+        "Andreas Vesalius",
+        "Galen",
+        "Hippocrates"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "History",
-      "funFact": "He was nicknamed Rufus, probably for his red face.",
-      "ref": "history-0663"
+      "funFact": "His book on the heart’s pumping upset many old ideas.",
+      "ref": "history-0374"
     },
     {
-      "question": "Who wrote “The Wind in the Willows”?",
+      "question": "Which Dickens character trains child pickpockets?",
       "options": [
-        "Lewis Carroll",
-        "A.A. Milne",
-        "J.M. Barrie",
-        "Kenneth Grahame"
+        "Mr Bumble",
+        "Magwitch",
+        "Fagin",
+        "Bill Sikes"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Words",
-      "funFact": "Kenneth Grahame first told stories of Mole, Ratty and Toad to his young son.",
-      "ref": "words-0241"
+      "funFact": "He lives in a den in London and keeps a gang of boys.",
+      "ref": "words-0618"
     },
     {
       "question": "What is the order of rotational symmetry of a regular hexagon?",
@@ -101,18 +101,18 @@
       "ref": "maths-0125"
     },
     {
-      "question": "Who painted “American Gothic”, with a farmer holding a pitchfork beside a woman?",
+      "question": "How many players does a baseball team have on the field when fielding?",
       "options": [
-        "Andrew Wyeth",
-        "Norman Rockwell",
-        "Edward Hopper",
-        "Grant Wood"
+        "10",
+        "11",
+        "9",
+        "8"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 3,
       "category": "General knowledge",
-      "funFact": "The house behind them is in Iowa.",
-      "ref": "general-0677"
+      "funFact": "Nine fielders cover the diamond, including the pitcher and catcher.",
+      "ref": "general-0229"
     }
   ]
 }

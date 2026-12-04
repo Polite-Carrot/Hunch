@@ -3,88 +3,88 @@
   "number": 52,
   "questions": [
     {
-      "question": "Which vehicle with a siren takes poorly people to hospital?",
+      "question": "How many days are there in a fortnight?",
       "options": [
-        "A taxi",
-        "An ambulance",
-        "A tractor",
-        "A bin lorry"
-      ],
-      "correctIndex": 1,
-      "odds": 1,
-      "category": "General knowledge",
-      "funFact": "The word “AMBULANCE” is often written backwards so drivers can read it in mirrors.",
-      "ref": "general-0237"
-    },
-    {
-      "question": "In which ocean does the island country of Iceland lie?",
-      "options": [
-        "The Pacific",
-        "The Indian",
-        "The Atlantic",
-        "The Southern"
+        "15",
+        "10",
+        "14",
+        "12"
       ],
       "correctIndex": 2,
       "odds": 1,
-      "category": "Geography",
-      "funFact": "It sits on a ridge that runs down the middle of that ocean.",
-      "ref": "geography-0546"
+      "category": "General knowledge",
+      "funFact": "A fortnight is two weeks — “fourteen nights”.",
+      "ref": "measure-days-are-there-in-a-fortnight"
     },
     {
-      "question": "What does the prefix “bi-” mean, as in “bicycle”?",
+      "question": "What do we call a point of land that sticks out into the sea?",
       "options": [
-        "Two",
-        "Three",
-        "Half",
-        "One"
+        "A headland",
+        "An oasis",
+        "A lagoon",
+        "A plateau"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Lighthouses are often built on headlands to warn passing ships.",
+      "ref": "geography-0750"
+    },
+    {
+      "question": "In “The Wind in the Willows”, who lives at Toad Hall?",
+      "options": [
+        "Mr Toad",
+        "Mole",
+        "Ratty",
+        "Badger"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "Words",
-      "funFact": "It also begins the word “biped”.",
-      "ref": "words-0715"
+      "funFact": "He is rich, boastful and mad about motor cars.",
+      "ref": "words-0892"
     },
     {
-      "question": "Which giant extinct shark’s name means “big tooth”?",
+      "question": "Eggshells are mostly made of which substance?",
       "options": [
-        "Dunkleosteus",
-        "Basilosaurus",
-        "Helicoprion",
-        "Megalodon"
+        "Chitin",
+        "Calcium carbonate",
+        "Silica",
+        "Keratin"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 2,
       "category": "Nature",
-      "funFact": "Its fossil teeth are larger than a human hand.",
-      "ref": "nature-0419"
+      "funFact": "The same mineral makes up chalk and limestone.",
+      "ref": "nature-0824"
     },
     {
-      "question": "Which planet is an “ice giant” along with Neptune?",
+      "question": "Who became China’s first astronaut in space, in 2003?",
       "options": [
-        "Saturn",
-        "Uranus",
-        "Mars",
-        "Jupiter"
+        "Jing Haipeng",
+        "Yang Liwei",
+        "Liu Yang",
+        "Zhai Zhigang"
       ],
       "correctIndex": 1,
       "odds": 2,
       "category": "Space",
-      "funFact": "Ice giants contain lots of water, ammonia and methane ices.",
-      "ref": "space-0283"
+      "funFact": "Chinese astronauts are called taikonauts.",
+      "ref": "space-0549"
     },
     {
-      "question": "What is the dome-shaped muscle beneath the lungs that helps you breathe?",
+      "question": "What is the upward force of water on a floating object called?",
       "options": [
-        "The bladder",
-        "The pancreas",
-        "The spleen",
-        "The diaphragm"
+        "Tension",
+        "Drag",
+        "Torque",
+        "Upthrust"
       ],
       "correctIndex": 3,
       "odds": 2,
       "category": "Science",
-      "funFact": "It flattens when you breathe in and draws air into the lungs.",
-      "ref": "science-0430"
+      "funFact": "It equals the weight of the water the object pushes aside.",
+      "ref": "science-0509"
     },
     {
       "question": "How many faces does a regular dodecahedron have?",
@@ -101,18 +101,18 @@
       "ref": "maths-0111"
     },
     {
-      "question": "Which ancient people invented cuneiform writing?",
+      "question": "Where did the ancient Greeks visit a famous oracle of Apollo?",
       "options": [
-        "The Minoans",
-        "The Hittites",
-        "The Sumerians",
-        "The Phoenicians"
+        "Delphi",
+        "Knossos",
+        "Sparta",
+        "Corinth"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 3,
       "category": "History",
-      "funFact": "Cuneiform was pressed into wet clay with a reed, making wedge shapes.",
-      "ref": "history-0232"
+      "funFact": "Visitors asked the priestess, called the Pythia, about the future.",
+      "ref": "history-0307"
     }
   ]
 }

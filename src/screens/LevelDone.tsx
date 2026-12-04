@@ -4,7 +4,11 @@ import type { PackMeta } from '../data/levels.ts';
 import { LEVEL_RULES, STAR_CHIPS, starsFor } from '../game/levels.ts';
 import { TILE_EMOJI, tileFor } from '../game/engine.ts';
 import { Header } from '../components/Header.tsx';
-import { ArrowRight, Close } from '../components/Icons.tsx';
+import { ArrowRight, Close, Share } from '../components/Icons.tsx';
+import { levelShareText, type Challenge } from '../game/challenge.ts';
+import { shareResult } from '../services/share.ts';
+import { SITE_URL } from '../config.ts';
+import * as sound from '../services/sound.ts';
 import { Burst } from '../components/Burst.tsx';
 import { useCountUp } from '../components/useCountUp.ts';
 import { animate } from '../services/motion.ts';
@@ -16,6 +20,9 @@ interface Props {
   state: GameState;
   /** Best chips before this attempt (null = first go). */
   prevBest: number | null;
+  /** Set when this level was opened from a friend's challenge link. */
+  challenge: Challenge | null;
+  onToast(msg: string): void;
   onNext(): void;
   onReplay(): void;
   onBack(): void;
@@ -23,7 +30,7 @@ interface Props {
 
 const fmt = (n: number) => n.toLocaleString('en-GB');
 
-export function LevelDone({ meta, level, state, prevBest, onNext, onReplay, onBack }: Props) {
+export function LevelDone({ meta, level, state, prevBest, challenge, onToast, onNext, onReplay, onBack }: Props) {
   const bust = state.status === 'bust';
   const stars = starsFor(state.chips);
   const before = starsFor(prevBest);
@@ -32,7 +39,18 @@ export function LevelDone({ meta, level, state, prevBest, onNext, onReplay, onBa
   const hasNext = level + 1 < meta.levels && (stars > 0 || before > 0);
   const toNext = stars === 3 ? null : stars === 2 ? STAR_CHIPS[1] : stars === 1 ? STAR_CHIPS[0] : null;
 
+  const score = bust ? 0 : state.chips;
+  const beat = challenge ? score > challenge.score : null;
+
+  const share = async () => {
+    const text = levelShareText({ title: meta.title, icon: meta.icon, pack: meta.id, level, state }, SITE_URL);
+    const out = await shareResult(text);
+    if (out === 'copied') onToast('Challenge link copied');
+    else if (out === 'failed') onToast('Couldn’t share — try again');
+  };
+
   useEffect(() => {
+    [0, 1, 2].slice(0, stars).forEach((i) => setTimeout(() => sound.star(i), 250 + i * 220 + 300));
     [...(starsEl.current?.children ?? [])].forEach((el, i) =>
       animate(el, [{ transform: 'scale(0) rotate(-40deg)' }, { transform: 'scale(1.25) rotate(8deg)', offset: 0.7 }, { transform: 'none' }], {
         duration: 420,
@@ -79,7 +97,18 @@ export function LevelDone({ meta, level, state, prevBest, onNext, onReplay, onBa
               </div>
             </>
           )}
-          <div class="tiles-row" aria-label="Result per question">
+          {challenge && (
+            <p class={'challenge-result ' + (beat ? 'won' : 'lost')}>
+              {beat
+                ? `You beat the challenge of ${fmt(challenge.score)}!`
+                : score === challenge.score
+                  ? `Dead heat at ${fmt(score)}.`
+                  : bust
+                    ? `Challenge: ${fmt(challenge.score)}. Try again to beat it.`
+                    : `Challenge: ${fmt(challenge.score)}. You were ${fmt(challenge.score - score)} short.`}
+            </p>
+          )}
+          <div class="tiles-row" style={{ '--n': state.turns.length }} aria-label="Result per question">
             {state.turns.map((t, i) => (
               <span key={i} class={'rtile ' + tileFor(t, LEVEL_RULES)}>
                 {TILE_EMOJI[tileFor(t, LEVEL_RULES)]}
@@ -99,9 +128,14 @@ export function LevelDone({ meta, level, state, prevBest, onNext, onReplay, onBa
               Level {level + 2} <ArrowRight />
             </button>
           )}
-          <button class={'btn ' + (hasNext ? 'btn-soft' : 'btn-primary btn-xl')} onClick={onReplay}>
-            {bust || stars < 3 ? 'Try again' : 'Play again'}
-          </button>
+          <div class="done-actions">
+            <button class={'btn ' + (hasNext ? 'btn-soft' : 'btn-primary')} onClick={onReplay}>
+              {bust || stars < 3 ? 'Try again' : 'Play again'}
+            </button>
+            <button class="btn btn-soft" onClick={share}>
+              <Share size={18} /> Challenge
+            </button>
+          </div>
           <button class="link" onClick={onBack}>
             All {meta.title} levels
           </button>

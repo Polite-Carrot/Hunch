@@ -3,116 +3,116 @@
   "number": 54,
   "questions": [
     {
-      "question": "What did the first astronauts on the Moon plant in the ground?",
+      "question": "Besides fuel, what gas do many rockets carry as a liquid to burn it in space?",
       "options": [
-        "A fence",
-        "A tree",
-        "A sunflower",
-        "A flag"
+        "Neon",
+        "Helium",
+        "Oxygen",
+        "Nitrogen"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Space",
-      "funFact": "The Apollo astronauts planted the flag of the United States.",
-      "ref": "space-0234"
+      "funFact": "Space has no air, so it brings its own supply.",
+      "ref": "space-0518"
     },
     {
-      "question": "Which plant, kissed under at Christmas, grows on trees as a parasite?",
+      "question": "Which long-necked dinosaur’s name means “thunder lizard”?",
       "options": [
-        "Mistletoe",
-        "Holly",
-        "Ivy",
-        "Moss"
-      ],
-      "correctIndex": 0,
-      "odds": 1,
-      "category": "Nature",
-      "funFact": "Its white berries are poisonous to us.",
-      "ref": "nature-0402"
-    },
-    {
-      "question": "Glass is hard but shatters easily. Which word describes this?",
-      "options": [
-        "Brittle",
-        "Waterproof",
-        "Flexible",
-        "Elastic"
-      ],
-      "correctIndex": 0,
-      "odds": 1,
-      "category": "Science",
-      "funFact": "Brittle things snap rather than bend.",
-      "ref": "science-0803"
-    },
-    {
-      "question": "Which musical term tells a player to play loudly?",
-      "options": [
-        "Adagio",
-        "Largo",
-        "Piano",
-        "Forte"
+        "Stegosaurus",
+        "Diplodocus",
+        "Triceratops",
+        "Brontosaurus"
       ],
       "correctIndex": 3,
-      "odds": 2,
-      "category": "General knowledge",
-      "funFact": "“Forte” is Italian for “strong”; “piano” means soft.",
-      "ref": "general-0201"
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Its name was dropped for years, then revived.",
+      "ref": "nature-0697"
     },
     {
-      "question": "What is 8 + 5 × 5?",
+      "question": "What do we call tiny living things that can only be seen with a microscope?",
       "options": [
-        "32",
-        "31",
+        "Magnets",
+        "Mammals",
+        "Minerals",
+        "Microbes"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Some make us ill, but many are helpful.",
+      "ref": "science-0403"
+    },
+    {
+      "question": "Which Art Deco New York skyscraper is topped by a stainless-steel spire?",
+      "options": [
+        "The Flatiron Building",
+        "The Chrysler Building",
+        "The Woolworth Building",
+        "The Guggenheim"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "It was briefly the world’s tallest building in 1930.",
+      "ref": "general-0655"
+    },
+    {
+      "question": "What is 7 + 4 × 6?",
+      "options": [
+        "21",
         "33",
-        "23"
+        "31",
+        "41"
       ],
       "correctIndex": 2,
       "odds": 2,
       "category": "Maths",
-      "funFact": "Multiply first: 5 × 5 = 25, then add 8 to get 33.",
-      "ref": "g:order:50023"
+      "funFact": "Multiply first: 4 × 6 = 24, then add 7 to get 31.",
+      "ref": "g:order:50019"
     },
     {
-      "question": "Abu Dhabi is the capital of which country?",
+      "question": "Which Atlantic island group, famous for its wine, belongs to Portugal?",
       "options": [
-        "Nepal",
-        "The United Arab Emirates",
-        "South Korea",
-        "The Philippines"
+        "The Azores",
+        "Madeira",
+        "The Canaries",
+        "The Faroes"
       ],
       "correctIndex": 1,
       "odds": 2,
       "category": "Geography",
-      "funFact": "Abu Dhabi is the capital of the United Arab Emirates.",
-      "ref": "capr-united-arab-emirates"
+      "funFact": "Its flower festival fills the streets each spring.",
+      "ref": "geography-0590"
     },
     {
-      "question": "Which Norwegian explorer let his ship Fram freeze into the Arctic ice in 1893?",
+      "question": "In which North Carolina city did a famous 1960 lunch-counter sit-in begin?",
       "options": [
-        "Fridtjof Nansen",
-        "Carsten Borchgrevink",
-        "Otto Sverdrup",
-        "Thor Heyerdahl"
+        "Raleigh",
+        "Greensboro",
+        "Durham",
+        "Charlotte"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 3,
       "category": "History",
-      "funFact": "He hoped the drifting ice would carry him towards the North Pole.",
-      "ref": "history-0700"
+      "funFact": "Four students sat at a whites-only counter and asked to be served.",
+      "ref": "history-1091"
     },
     {
-      "question": "“Mortgage” comes from Old French words meaning “dead” and what?",
+      "question": "A trochee is a poetic foot with which pattern?",
       "options": [
-        "Wage",
-        "Home",
-        "Pledge",
-        "Debt"
+        "Two weak, one strong",
+        "One strong, two weak",
+        "Stressed then unstressed",
+        "Unstressed then stressed"
       ],
       "correctIndex": 2,
       "odds": 3,
       "category": "Words",
-      "funFact": "The pledge is “dead” once the loan is repaid.",
-      "ref": "words-0958"
+      "funFact": "“Tyger, tyger, burning bright” is built on it.",
+      "ref": "words-0655"
     }
   ]
 }

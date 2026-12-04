@@ -8,48 +8,6 @@
     {
       "questions": [
         {
-          "question": "What is the name of the school for young wizards in “Harry Potter”?",
-          "options": [
-            "Hogwarts",
-            "Ravenclaw",
-            "Rookwood",
-            "Narnia Hall"
-          ],
-          "correctIndex": 0,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "Pupils travel there on a train from Platform 9¾.",
-          "ref": "words-0470"
-        },
-        {
-          "question": "What is the opposite of “up”?",
-          "options": [
-            "Round",
-            "Out",
-            "Down",
-            "Over"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "A very short word with a very short opposite.",
-          "ref": "words-0773"
-        },
-        {
-          "question": "What is the plural of “leaf”?",
-          "options": [
-            "Leafes",
-            "Leav",
-            "Leafs",
-            "Leaves"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "The “f” changes to “ves”.",
-          "ref": "words-0883"
-        },
-        {
           "question": "What is a group of singers who perform together called?",
           "options": [
             "A crew",
@@ -92,80 +50,6 @@
           "ref": "words-0592"
         },
         {
-          "question": "In “The BFG”, what is the giant’s fizzy drink called?",
-          "options": [
-            "Gobblefunk",
-            "Snozzcumber",
-            "Whizzpopper",
-            "Frobscottle"
-          ],
-          "correctIndex": 3,
-          "odds": 2,
-          "category": "Words",
-          "funFact": "Its bubbles go downwards instead of up.",
-          "ref": "words-0622"
-        },
-        {
-          "question": "Who wrote “The Highwayman”, which begins “The wind was a torrent of darkness”?",
-          "options": [
-            "Alfred Noyes",
-            "Henry Newbolt",
-            "John Masefield",
-            "Rudyard Kipling"
-          ],
-          "correctIndex": 0,
-          "odds": 3,
-          "category": "Words",
-          "funFact": "Bess, the landlord’s daughter, plays a tragic part.",
-          "ref": "words-0840"
-        }
-      ]
-    },
-    {
-      "questions": [
-        {
-          "question": "What is the plural of “baby”?",
-          "options": [
-            "Babyes",
-            "Babies",
-            "Babbies",
-            "Babys"
-          ],
-          "correctIndex": 1,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "When a word ends in consonant plus y, change the y to “ies”.",
-          "ref": "words-0550"
-        },
-        {
-          "question": "What does “USA” stand for?",
-          "options": [
-            "United States of Asia",
-            "Union of South America",
-            "United States of America",
-            "Units of Sports Arenas"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "It has fifty states.",
-          "ref": "words-0375"
-        },
-        {
-          "question": "In the Dr Seuss book, what does Sam-I-Am want his friend to try?",
-          "options": [
-            "Green eggs and ham",
-            "Pink jelly",
-            "Red beans",
-            "Blue cheese"
-          ],
-          "correctIndex": 0,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "After saying no again and again, he tries them — and likes them!",
-          "ref": "words-0977"
-        },
-        {
           "question": "What does the “PIN” in “PIN number” stand for?",
           "options": [
             "Protected item name",
@@ -194,18 +78,18 @@
           "ref": "words-0156"
         },
         {
-          "question": "What is the line of words printed under a picture called?",
+          "question": "In “The BFG”, what is the giant’s fizzy drink called?",
           "options": [
-            "A heading",
-            "A margin",
-            "A caption",
-            "A footnote"
+            "Gobblefunk",
+            "Snozzcumber",
+            "Whizzpopper",
+            "Frobscottle"
           ],
-          "correctIndex": 2,
-          "odds": 1,
+          "correctIndex": 3,
+          "odds": 2,
           "category": "Words",
-          "funFact": "It tells you what the picture shows.",
-          "ref": "words-0401"
+          "funFact": "Its bubbles go downwards instead of up.",
+          "ref": "words-0622"
         },
         {
           "question": "Which language gave English the word “sauna”?",
@@ -222,50 +106,36 @@
           "ref": "words-0630"
         },
         {
-          "question": "What is a “mondegreen”?",
+          "question": "Who wrote “The Highwayman”, which begins “The wind was a torrent of darkness”?",
           "options": [
-            "A Welsh poem",
-            "A type of rhyme",
-            "A made-up place",
-            "A misheard lyric or phrase"
+            "Alfred Noyes",
+            "Henry Newbolt",
+            "John Masefield",
+            "Rudyard Kipling"
           ],
-          "correctIndex": 3,
+          "correctIndex": 0,
           "odds": 3,
           "category": "Words",
-          "funFact": "“Excuse me while I kiss this guy” is a famous example.",
-          "ref": "words-0649"
+          "funFact": "Bess, the landlord’s daughter, plays a tragic part.",
+          "ref": "words-0840"
         }
       ]
     },
     {
       "questions": [
         {
-          "question": "Which of these words is a verb (an action)?",
+          "question": "What is the line of words printed under a picture called?",
           "options": [
-            "Blue",
-            "Chair",
-            "Soft",
-            "Jump"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "A verb is a doing word — like “jump”.",
-          "ref": "words-0101"
-        },
-        {
-          "question": "Which word means the same as “gigantic”?",
-          "options": [
-            "Quiet",
-            "Tiny",
-            "Huge",
-            "Narrow"
+            "A heading",
+            "A margin",
+            "A caption",
+            "A footnote"
           ],
           "correctIndex": 2,
           "odds": 1,
           "category": "Words",
-          "funFact": "Gigantic things are enormous.",
-          "ref": "words-0289"
+          "funFact": "It tells you what the picture shows.",
+          "ref": "words-0401"
         },
         {
           "question": "If “the ball is in your court”, what does that mean?",
@@ -310,6 +180,20 @@
           "ref": "words-0576"
         },
         {
+          "question": "What shape is Harry Potter’s famous scar?",
+          "options": [
+            "A circle",
+            "A star",
+            "A lightning bolt",
+            "A crescent"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Words",
+          "funFact": "It sits on his forehead.",
+          "ref": "words-0808"
+        },
+        {
           "question": "What does the prefix “anti-” mean, as in “antiseptic”?",
           "options": [
             "Twice",
@@ -338,65 +222,23 @@
           "ref": "words-0422"
         },
         {
-          "question": "In poetry, what is a “caesura”?",
+          "question": "What is a “mondegreen”?",
           "options": [
-            "A pause within a line",
-            "A repeated refrain",
-            "A rhyme at line ends",
-            "A five-line stanza"
+            "A Welsh poem",
+            "A type of rhyme",
+            "A made-up place",
+            "A misheard lyric or phrase"
           ],
-          "correctIndex": 0,
+          "correctIndex": 3,
           "odds": 3,
           "category": "Words",
-          "funFact": "Poets mark it with a comma, dash or full stop.",
-          "ref": "words-0668"
+          "funFact": "“Excuse me while I kiss this guy” is a famous example.",
+          "ref": "words-0649"
         }
       ]
     },
     {
       "questions": [
-        {
-          "question": "What is the name of Peter Pan’s fairy friend?",
-          "options": [
-            "Wendy",
-            "Nana",
-            "Tiger Lily",
-            "Tinker Bell"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "Tinker Bell’s fairy dust helps the children fly to Neverland.",
-          "ref": "words-0139"
-        },
-        {
-          "question": "In “Sing a Song of Sixpence”, how many blackbirds were baked in a pie?",
-          "options": [
-            "Forty",
-            "Six",
-            "Twelve",
-            "Twenty-four"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "The rhyme says “four and twenty”.",
-          "ref": "words-0781"
-        },
-        {
-          "question": "What shape is Harry Potter’s famous scar?",
-          "options": [
-            "A circle",
-            "A star",
-            "A lightning bolt",
-            "A crescent"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "It sits on his forehead.",
-          "ref": "words-0808"
-        },
         {
           "question": "In “Alice’s Adventures in Wonderland”, what is left when the Cheshire Cat vanishes?",
           "options": [
@@ -424,6 +266,34 @@
           "category": "Words",
           "funFact": "Tip: dessert has a double s, like a double helping of pudding!",
           "ref": "words-1010"
+        },
+        {
+          "question": "What does the “C” in “RSPCA” stand for?",
+          "options": [
+            "Charity",
+            "Cruelty",
+            "Care",
+            "Cats"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Words",
+          "funFact": "The charity protects animals in England and Wales.",
+          "ref": "words-0911"
+        },
+        {
+          "question": "Which Pevensie child is the first to step through the wardrobe into Narnia?",
+          "options": [
+            "Edmund",
+            "Lucy",
+            "Peter",
+            "Susan"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Words",
+          "funFact": "She was the youngest of the four.",
+          "ref": "words-0893"
         },
         {
           "question": "In “Romeo and Juliet”, which friend of Romeo’s is killed by Tybalt?",
@@ -454,6 +324,20 @@
           "ref": "words-0814"
         },
         {
+          "question": "In poetry, what is a “caesura”?",
+          "options": [
+            "A pause within a line",
+            "A repeated refrain",
+            "A rhyme at line ends",
+            "A five-line stanza"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Words",
+          "funFact": "Poets mark it with a comma, dash or full stop.",
+          "ref": "words-0668"
+        },
+        {
           "question": "Which novel opens “The past is a foreign country: they do things differently there”?",
           "options": [
             "Brideshead Revisited",
@@ -472,60 +356,60 @@
     {
       "questions": [
         {
-          "question": "What do we call a person who writes a book?",
+          "question": "Which part at the front of a book lists the chapters?",
           "options": [
-            "A reader",
-            "A librarian",
-            "A publisher",
-            "An author"
+            "The glossary",
+            "The blurb",
+            "The contents",
+            "The index"
           ],
-          "correctIndex": 3,
+          "correctIndex": 2,
           "odds": 1,
           "category": "Words",
-          "funFact": "Authors write; publishers print and sell.",
-          "ref": "words-0286"
+          "funFact": "It shows where each chapter starts.",
+          "ref": "words-0309"
         },
         {
-          "question": "In Julia Donaldson’s “Room on the Broom”, who rides the broomstick?",
+          "question": "What does “GP” stand for in medicine?",
           "options": [
-            "A witch",
-            "A giant",
-            "A wizard",
-            "A fairy"
+            "General practitioner",
+            "Group pharmacist",
+            "Government patient",
+            "Great physician"
           ],
           "correctIndex": 0,
           "odds": 1,
           "category": "Words",
-          "funFact": "The kind witch keeps finding room for one more animal friend.",
-          "ref": "words-0966"
+          "funFact": "It is the family doctor you see first.",
+          "ref": "words-0590"
         },
         {
-          "question": "What does the “C” in “RSPCA” stand for?",
+          "question": "What is the past tense of “go”, as in “Yesterday I ___ home”?",
           "options": [
-            "Charity",
-            "Cruelty",
-            "Care",
-            "Cats"
+            "Goes",
+            "Went",
+            "Goed",
+            "Gone"
           ],
           "correctIndex": 1,
           "odds": 1,
           "category": "Words",
-          "funFact": "The charity protects animals in England and Wales.",
-          "ref": "words-0911"
+          "funFact": "“Went” comes from a totally different old verb, “wend”.",
+          "ref": "words-0994"
         },
         {
-          "question": "Which Pevensie child is the first to step through the wardrobe into Narnia?",
+          "question": "What does adding “un” to the start of “happy” do?",
           "options": [
-            "Edmund",
-            "Lucy",
-            "Peter",
-            "Susan"
+            "Makes it plural",
+            "Makes it past tense",
+            "Makes it the opposite",
+            "Makes it bigger"
           ],
-          "correctIndex": 1,
+          "correctIndex": 2,
           "odds": 1,
           "category": "Words",
-          "funFact": "She was the youngest of the four.",
-          "ref": "words-0893"
+          "funFact": "The prefix “un-” means “not” – so unhappy means not happy.",
+          "ref": "words-0155"
         },
         {
           "question": "Who wrote “The Catcher in the Rye”?",
@@ -588,60 +472,60 @@
     {
       "questions": [
         {
-          "question": "What is the opposite of “wet”?",
+          "question": "What does it mean if it’s “raining cats and dogs”?",
           "options": [
-            "Damp",
-            "Dry",
-            "Cold",
-            "Soggy"
+            "The storm has ended",
+            "It’s raining very hard",
+            "Animals are running loose",
+            "It’s lightly drizzling"
           ],
           "correctIndex": 1,
           "odds": 1,
           "category": "Words",
-          "funFact": "A towel helps you get from wet to this.",
-          "ref": "words-0681"
+          "funFact": "No pets fall from the sky – it just means a real downpour!",
+          "ref": "words-0151"
         },
         {
-          "question": "Which part at the front of a book lists the chapters?",
+          "question": "What does the prefix “super-” mean, as in “superhero”?",
           "options": [
-            "The glossary",
-            "The blurb",
-            "The contents",
-            "The index"
+            "Beside",
+            "Behind",
+            "Under",
+            "Above or beyond"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Words",
+          "funFact": "A superhero is more than an ordinary hero.",
+          "ref": "words-0909"
+        },
+        {
+          "question": "What does “CEO” stand for in a company?",
+          "options": [
+            "Chief expert operator",
+            "Company energy officer",
+            "Chief executive officer",
+            "Central events organiser"
           ],
           "correctIndex": 2,
           "odds": 1,
           "category": "Words",
-          "funFact": "It shows where each chapter starts.",
-          "ref": "words-0309"
+          "funFact": "The person at the very top of the business.",
+          "ref": "words-0496"
         },
         {
-          "question": "What does “GP” stand for in medicine?",
+          "question": "Which Beatrix Potter hedgehog is a washerwoman?",
           "options": [
-            "General practitioner",
-            "Group pharmacist",
-            "Government patient",
-            "Great physician"
-          ],
-          "correctIndex": 0,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "It is the family doctor you see first.",
-          "ref": "words-0590"
-        },
-        {
-          "question": "What is the past tense of “go”, as in “Yesterday I ___ home”?",
-          "options": [
-            "Goes",
-            "Went",
-            "Goed",
-            "Gone"
+            "Mrs Hedgely",
+            "Mrs Tiggy-Winkle",
+            "Mrs Prickles",
+            "Mrs Tittlemouse"
           ],
           "correctIndex": 1,
           "odds": 1,
           "category": "Words",
-          "funFact": "“Went” comes from a totally different old verb, “wend”.",
-          "ref": "words-0994"
+          "funFact": "She irons and washes clothes for the animals of the Lake District.",
+          "ref": "words-0482"
         },
         {
           "question": "What does the Greek root “chrono” mean, as in “chronology”?",
@@ -704,60 +588,46 @@
     {
       "questions": [
         {
-          "question": "Which letter is silent in the word “write”?",
+          "question": "In “hope”, what does the silent “e” on the end do?",
           "options": [
-            "R",
-            "W",
-            "T",
-            "E"
+            "Makes the word plural",
+            "Makes the “o” say its name",
+            "Turns it into the past",
+            "Adds an extra syllable"
           ],
           "correctIndex": 1,
           "odds": 1,
           "category": "Words",
-          "funFact": "It sounds just like “right”.",
-          "ref": "words-0769"
+          "funFact": "That “magic e” turns “hop” into “hope” and “cap” into “cape”.",
+          "ref": "words-1001"
         },
         {
-          "question": "What does adding “un” to the start of “happy” do?",
+          "question": "Which people’s language gave English the word “kayak”?",
           "options": [
-            "Makes it plural",
-            "Makes it past tense",
-            "Makes it the opposite",
-            "Makes it bigger"
+            "Maori",
+            "Navajo",
+            "Inuit",
+            "Sami"
           ],
           "correctIndex": 2,
           "odds": 1,
           "category": "Words",
-          "funFact": "The prefix “un-” means “not” – so unhappy means not happy.",
-          "ref": "words-0155"
+          "funFact": "Kayaks were first made by Arctic peoples.",
+          "ref": "words-0305"
         },
         {
-          "question": "What does it mean if it’s “raining cats and dogs”?",
+          "question": "What is the name of Harry Potter’s snowy owl?",
           "options": [
-            "The storm has ended",
-            "It’s raining very hard",
-            "Animals are running loose",
-            "It’s lightly drizzling"
+            "Hedwig",
+            "Errol",
+            "Scabbers",
+            "Fawkes"
           ],
-          "correctIndex": 1,
+          "correctIndex": 0,
           "odds": 1,
           "category": "Words",
-          "funFact": "No pets fall from the sky – it just means a real downpour!",
-          "ref": "words-0151"
-        },
-        {
-          "question": "What does the prefix “super-” mean, as in “superhero”?",
-          "options": [
-            "Beside",
-            "Behind",
-            "Under",
-            "Above or beyond"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "A superhero is more than an ordinary hero.",
-          "ref": "words-0909"
+          "funFact": "Hagrid gave Hedwig to Harry for his 11th birthday.",
+          "ref": "words-0225"
         },
         {
           "question": "What does “RSVP” on an invitation ask you to do?",
@@ -786,6 +656,20 @@
           "category": "Words",
           "funFact": "The first book about the magical nanny came out in 1934.",
           "ref": "words-1025"
+        },
+        {
+          "question": "What is a poem that tells a story, often meant to be sung, called?",
+          "options": [
+            "An ode",
+            "A ballad",
+            "A haiku",
+            "A sonnet"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Words",
+          "funFact": "Folk songs often take this form.",
+          "ref": "words-0335"
         },
         {
           "question": "What is the little hook under the “c” in “façade” called?",
@@ -820,60 +704,46 @@
     {
       "questions": [
         {
-          "question": "What colour is the road Dorothy follows in “The Wizard of Oz”?",
+          "question": "In “The Princess and the Pea”, what is hidden under the pile of mattresses?",
           "options": [
-            "Yellow",
-            "Blue",
-            "Green",
-            "Red"
+            "A coin",
+            "A pea",
+            "A button",
+            "A feather"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Words",
+          "funFact": "Only a real princess could feel it through them all.",
+          "ref": "words-0712"
+        },
+        {
+          "question": "Complete the proverb: “Too many cooks spoil the ___”.",
+          "options": [
+            "Broth",
+            "Meal",
+            "Cake",
+            "Pie"
           ],
           "correctIndex": 0,
           "odds": 1,
           "category": "Words",
-          "funFact": "It leads her to the Emerald City.",
-          "ref": "words-0288"
+          "funFact": "Too many people on a job can ruin it.",
+          "ref": "words-0312"
         },
         {
-          "question": "What does “CEO” stand for in a company?",
+          "question": "What do Americans call a British “jumper”?",
           "options": [
-            "Chief expert operator",
-            "Company energy officer",
-            "Chief executive officer",
-            "Central events organiser"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "The person at the very top of the business.",
-          "ref": "words-0496"
-        },
-        {
-          "question": "Which Beatrix Potter hedgehog is a washerwoman?",
-          "options": [
-            "Mrs Hedgely",
-            "Mrs Tiggy-Winkle",
-            "Mrs Prickles",
-            "Mrs Tittlemouse"
+            "A tunic",
+            "A sweater",
+            "A vest",
+            "A cardigan"
           ],
           "correctIndex": 1,
           "odds": 1,
           "category": "Words",
-          "funFact": "She irons and washes clothes for the animals of the Lake District.",
-          "ref": "words-0482"
-        },
-        {
-          "question": "What is a poem that tells a story, often meant to be sung, called?",
-          "options": [
-            "An ode",
-            "A ballad",
-            "A haiku",
-            "A sonnet"
-          ],
-          "correctIndex": 1,
-          "odds": 2,
-          "category": "Words",
-          "funFact": "Folk songs often take this form.",
-          "ref": "words-0335"
+          "funFact": "The British word suggests it is something to leap in.",
+          "ref": "words-0581"
         },
         {
           "question": "What is it called when words start with the same sound, as in “Peter Piper picked”?",
@@ -902,6 +772,20 @@
           "category": "Words",
           "funFact": "He set his novels in a region he called Wessex.",
           "ref": "words-0410"
+        },
+        {
+          "question": "Which character plots against Othello and spreads lies?",
+          "options": [
+            "Roderigo",
+            "Brabantio",
+            "Iago",
+            "Cassio"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Words",
+          "funFact": "He is one of Shakespeare’s most cunning villains.",
+          "ref": "words-0500"
         },
         {
           "question": "Which script is used to write Hindi?",
@@ -936,46 +820,46 @@
     {
       "questions": [
         {
-          "question": "In “hope”, what does the silent “e” on the end do?",
+          "question": "Who wrote “The Lion, the Witch and the Wardrobe”?",
           "options": [
-            "Makes the word plural",
-            "Makes the “o” say its name",
-            "Turns it into the past",
-            "Adds an extra syllable"
+            "J.R.R. Tolkien",
+            "Philip Pullman",
+            "Roald Dahl",
+            "C.S. Lewis"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Words",
+          "funFact": "Four children step through a wardrobe into the snowy land of Narnia.",
+          "ref": "words-0159"
+        },
+        {
+          "question": "What is the plural of “knife”?",
+          "options": [
+            "knifs",
+            "knifes",
+            "knivs",
+            "knives"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Words",
+          "funFact": "One knife, two knives.",
+          "ref": "plural-knife"
+        },
+        {
+          "question": "What is the plural of “sheep”?",
+          "options": [
+            "sheeps",
+            "sheep",
+            "shoop",
+            "sheepes"
           ],
           "correctIndex": 1,
           "odds": 1,
           "category": "Words",
-          "funFact": "That “magic e” turns “hop” into “hope” and “cap” into “cape”.",
-          "ref": "words-1001"
-        },
-        {
-          "question": "Which people’s language gave English the word “kayak”?",
-          "options": [
-            "Maori",
-            "Navajo",
-            "Inuit",
-            "Sami"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "Kayaks were first made by Arctic peoples.",
-          "ref": "words-0305"
-        },
-        {
-          "question": "Which character plots against Othello and spreads lies?",
-          "options": [
-            "Roderigo",
-            "Brabantio",
-            "Iago",
-            "Cassio"
-          ],
-          "correctIndex": 2,
-          "odds": 2,
-          "category": "Words",
-          "funFact": "He is one of Shakespeare’s most cunning villains.",
-          "ref": "words-0500"
+          "funFact": "One sheep, two sheep.",
+          "ref": "plural-sheep"
         },
         {
           "question": "“The ball was kicked by Tom” is written in which voice?",
@@ -1006,6 +890,20 @@
           "ref": "words-0818"
         },
         {
+          "question": "In “The Three Musketeers”, who is the young Gascon who joins them?",
+          "options": [
+            "Porthos",
+            "d’Artagnan",
+            "Athos",
+            "Aramis"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Words",
+          "funFact": "Athos, Porthos and Aramis are the three musketeers he befriends.",
+          "ref": "words-1015"
+        },
+        {
           "question": "Which is the right spelling of the word that means “to have room for”?",
           "options": [
             "accommodate",
@@ -1032,66 +930,38 @@
           "category": "Words",
           "funFact": "A verb with “-ing” working as a noun.",
           "ref": "words-0347"
-        },
-        {
-          "question": "Who wrote “How do I love thee? Let me count the ways”?",
-          "options": [
-            "Emily Dickinson",
-            "Christina Rossetti",
-            "Robert Browning",
-            "Elizabeth Barrett Browning"
-          ],
-          "correctIndex": 3,
-          "odds": 3,
-          "category": "Words",
-          "funFact": "It is Sonnet 43 of her “Sonnets from the Portuguese” (1850).",
-          "ref": "words-1046"
         }
       ]
     },
     {
       "questions": [
         {
-          "question": "What is the name of Harry Potter’s snowy owl?",
+          "question": "Complete the saying: “Two wrongs don’t make a ___”.",
           "options": [
-            "Hedwig",
-            "Errol",
-            "Scabbers",
-            "Fawkes"
-          ],
-          "correctIndex": 0,
-          "odds": 1,
-          "category": "Words",
-          "funFact": "Hagrid gave Hedwig to Harry for his 11th birthday.",
-          "ref": "words-0225"
-        },
-        {
-          "question": "In “The Princess and the Pea”, what is hidden under the pile of mattresses?",
-          "options": [
-            "A coin",
-            "A pea",
-            "A button",
-            "A feather"
+            "Win",
+            "Right",
+            "Rule",
+            "Lie"
           ],
           "correctIndex": 1,
           "odds": 1,
           "category": "Words",
-          "funFact": "Only a real princess could feel it through them all.",
-          "ref": "words-0712"
+          "funFact": "Being unkind back does not fix things.",
+          "ref": "words-0800"
         },
         {
-          "question": "In “The Three Musketeers”, who is the young Gascon who joins them?",
+          "question": "What does the prefix “mis-” mean in “misspell”?",
           "options": [
-            "Porthos",
-            "d’Artagnan",
-            "Athos",
-            "Aramis"
+            "Slowly",
+            "Before",
+            "Twice",
+            "Wrongly"
           ],
-          "correctIndex": 1,
-          "odds": 2,
+          "correctIndex": 3,
+          "odds": 1,
           "category": "Words",
-          "funFact": "Athos, Porthos and Aramis are the three musketeers he befriends.",
-          "ref": "words-1015"
+          "funFact": "Also found in “misread” and “mislead”.",
+          "ref": "words-0794"
         },
         {
           "question": "Who wrote the poem “The Tyger”?",
@@ -1122,6 +992,34 @@
           "ref": "words-1021"
         },
         {
+          "question": "Who wrote “The Little Prince”?",
+          "options": [
+            "Alexandre Dumas",
+            "Victor Hugo",
+            "Antoine de Saint-Exupéry",
+            "Jules Verne"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Words",
+          "funFact": "He was also a pilot.",
+          "ref": "words-0832"
+        },
+        {
+          "question": "Who wrote “How do I love thee? Let me count the ways”?",
+          "options": [
+            "Emily Dickinson",
+            "Christina Rossetti",
+            "Robert Browning",
+            "Elizabeth Barrett Browning"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Words",
+          "funFact": "It is Sonnet 43 of her “Sonnets from the Portuguese” (1850).",
+          "ref": "words-1046"
+        },
+        {
           "question": "What does the Greek root “ortho” mean, as in “orthodontist”?",
           "options": [
             "Child",
@@ -1148,6 +1046,80 @@
           "category": "Words",
           "funFact": "It is one of the most famous opening lines in literature.",
           "ref": "words-0642"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which famous detective lived at 221B Baker Street?",
+          "options": [
+            "Sherlock Holmes",
+            "Hercule Poirot",
+            "Miss Marple",
+            "Inspector Morse"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Words",
+          "funFact": "Sherlock Holmes shared the London flat with his friend Dr Watson.",
+          "ref": "words-0162"
+        },
+        {
+          "question": "If someone asks “Has the cat got your tongue?”, what do they mean?",
+          "options": [
+            "Have you lost your pet?",
+            "Is your throat sore?",
+            "Why are you so quiet?",
+            "Are you hungry?"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Words",
+          "funFact": "It is said to someone who suddenly stops talking.",
+          "ref": "words-0797"
+        },
+        {
+          "question": "What does it mean to get “cold feet”?",
+          "options": [
+            "To have last-minute nerves",
+            "To be unfriendly",
+            "To feel lazy",
+            "To catch a chill"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Words",
+          "funFact": "People often get cold feet just before a big step, like a wedding.",
+          "ref": "words-0249"
+        },
+        {
+          "question": "How many lines does a traditional haiku have?",
+          "options": [
+            "14",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Words",
+          "funFact": "A haiku has three lines of five, seven and five syllables.",
+          "ref": "words-0167"
+        },
+        {
+          "question": "In “The Tempest”, what is Prospero’s daughter called?",
+          "options": [
+            "Viola",
+            "Hermia",
+            "Portia",
+            "Miranda"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Words",
+          "funFact": "She has grown up on the island and has seen few people.",
+          "ref": "words-0922"
         },
         {
           "question": "What does the suffix “-itis” mean in medical words?",
@@ -1162,6 +1134,34 @@
           "category": "Words",
           "funFact": "Tonsillitis is a sore throat.",
           "ref": "words-0435"
+        },
+        {
+          "question": "Which Cyclops, son of Poseidon, is tricked by a man calling himself “Nobody”?",
+          "options": [
+            "Argus",
+            "Polyphemus",
+            "Talos",
+            "Typhon"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Words",
+          "funFact": "He shouted that “Nobody” was hurting him, so no one came to help.",
+          "ref": "words-1058"
+        },
+        {
+          "question": "What is it called when a line of poetry runs on into the next without a pause?",
+          "options": [
+            "Enjambment",
+            "Refrain",
+            "Stanza",
+            "Caesura"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Words",
+          "funFact": "The French word means “straddling”.",
+          "ref": "words-0527"
         }
       ]
     }

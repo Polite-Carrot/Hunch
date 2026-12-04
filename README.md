@@ -143,6 +143,15 @@ BASE_PATH=/Hunch/ npm run build && BASE_PATH=/Hunch/ npm run preview
 
 Pages serves files with a 10-minute cache. That's fine here, because the service worker controls caching for returning players.
 
+## Sound and the dealer
+
+- **Sound:** `src/services/sound.ts` synthesises everything with Web Audio, so there are no audio files:
+  - a tap when you pick, and a chip clink for each chip that moves on the stake slider;
+  - a slide and clatter as the arm pushes the pot;
+  - a "ka-ching" when winnings land, a low note for a wrong answer, a falling phrase for bust, and rising pings for stars.
+- **Mute:** the speaker button on Home, Levels and in-game. The choice is saved as `hunch:sound`. On iOS the ring/silent switch is respected, and the audio device is released after 2.5 s of quiet.
+- **Settling bets:** after the reveal, the dealer's arm rakes losing chips back off the table, then pushes any winnings up into your stack (`dealerSweep` in `src/components/dealerArm.ts`). The chip count in the header waits until the chips arrive. Tapping Next mid-animation cancels it cleanly. With reduced motion there's no arm, and the result appears at once.
+
 ## Levels
 
 Alongside the daily puzzle there are **level packs**: Geography, Science, Space, Nature, History, Words, General Knowledge and Maths, with 10 levels each. Maths uses only hard and extra-hard questions, so every Maths level pays 2/1 or 3/1.
@@ -150,6 +159,8 @@ Alongside the daily puzzle there are **level packs**: Geography, Science, Space,
 - **Rules:** a level plays exactly like the daily (100 chips, 8 questions, same stakes and hedging), and levels get harder through a pack.
 - **Stars:** finish without going bust for ★, reach 200 chips for ★★, 400 for ★★★. The best score per level is kept (`levels.v1` in storage).
 - **Unlocking:** any star unlocks the next level. Every pack's level 1 is open from the start.
+- **Saved runs:** a level in progress is saved after every answer (`levels.run`), so leaving or closing the app shows "Continue level N". A run is dropped if that level has since been re-dealt.
+- **Challenge links:** the level-complete screen has a Challenge button. It shares a spoiler-free result with a link like `?c=maths.4.920`. Opening it drops a friend straight into that level, even if it's locked for them, and their result screen says whether they beat the score. The code is in `src/game/challenge.ts` (tested).
 - **Code:** `src/game/levels.ts` holds the star rules (tested), `src/data/levels.ts` handles loading and progress, and the screens are `src/screens/Levels.tsx` and `src/screens/LevelDone.tsx`.
 - **Content:** packs are JSON in `public/puzzles/levels/` (`index.json` plus one file per pack, about 7 KB gzipped each). They're fetched when opened and cached by the service worker. Because they sit next to the daily puzzles, the app picks up new levels from the hosted URL without a store update.
 
@@ -164,14 +175,14 @@ npm run content
 - **What it does:** tops up every pack to its `levels` count, and adds daily puzzles for any missing day up to the end of next month. Pass `-- --until 2027-06-30` to go further.
 - **Stable:** existing levels and day files are never changed, so players' stars and past answer pages stay valid.
 - **No repeats:** no fact is used twice across all levels and days, including the hand-written early days.
-- **Odds:** bank difficulties map to odds as easy/normal → Evens, hard → 2/1, extra hard → 3/1.
-- **Mix:** levels blend from mostly easy (level 1) to mostly hard (level 10). A daily puzzle is easy, normal ×2, hard ×3, extra hard ×2 across 8 categories, with maths always in one of the hard or extra-hard slots.
+- **Odds:** bank difficulties map to odds as normal → Evens, hard → 2/1, extra hard → 3/1.
+- **Difficulty:** tuned for adults. The bank's easy tier is never used. Levels blend from mostly normal (level 1) to mostly hard and extra hard (level 10), and no level gets two sums of the same kind. A daily puzzle is normal ×3, hard ×3, extra hard ×2 across 8 categories, with maths always in one of the hard or extra-hard slots.
 - **Maths:** easy and normal maths is binned. What's used is the bank's hand-written hard and extra-hard maths, plus the harder generators (`MATHS_GENERATORS`: BODMAS traps, two-digit multiplication, cubes, powers of 2, primes, brackets, Roman-numeral years). Generated sums are worked out, so they can't be wrong. About one maths question in three is generated, which means maths never runs out.
 - **Settings:** to add a pack or grow one, edit `PACKS` in `scripts/build-content.mjs` and run the command again.
 
 The monthly refresh is now `npm run content`, then commit.
 
-The original hand-written puzzles for 5–16 December were replaced before anyone played them. They're kept in `content/handwritten/` (96 questions, including Sport and UK culture, which the bank doesn't cover) for a future pack. 3 and 4 December keep their hand-written questions because they'd already been played. The service worker's puzzle cache name (now `hunch-puzzles-v3`) is bumped whenever unplayed puzzles are re-dealt, so devices drop the old copy.
+The original hand-written puzzles for 5–16 December were replaced before anyone played them. They're kept in `content/handwritten/` (96 questions, including Sport and UK culture, which the bank doesn't cover) for a future pack. 3 and 4 December keep their hand-written questions because they'd already been played. The service worker's puzzle cache name (now `hunch-puzzles-v4`) is bumped whenever unplayed puzzles are re-dealt, so devices drop the old copy.
 
 ## SEO & sharing
 

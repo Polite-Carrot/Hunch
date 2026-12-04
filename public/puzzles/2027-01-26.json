@@ -3,116 +3,116 @@
   "number": 55,
   "questions": [
     {
-      "question": "Which Disney character is a duck who wears a sailor shirt?",
+      "question": "Which Japanese dish is a bowl of noodles in a hot broth?",
       "options": [
-        "Daffy Duck",
-        "Goofy",
-        "Pluto",
-        "Donald Duck"
+        "Tempura",
+        "Ramen",
+        "Teriyaki",
+        "Wasabi"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "He is famous for his grumbly, squawky voice.",
-      "ref": "general-0817"
+      "funFact": "It is often topped with egg and sliced pork.",
+      "ref": "general-0618"
     },
     {
-      "question": "Which tiny, tough pony breed comes from islands north of Scotland?",
+      "question": "What garden pests do ladybirds love to eat?",
       "options": [
-        "The Arab",
-        "The Shire",
-        "The Shetland pony",
-        "The Welsh pony"
+        "Worms",
+        "Aphids",
+        "Snails",
+        "Slugs"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Shetlands grow thick coats against the windy island weather.",
-      "ref": "nature-1001"
+      "funFact": "Gardeners welcome ladybirds because they gobble greenfly.",
+      "ref": "nature-0476"
     },
     {
-      "question": "What do we call the flat land beside a river that floods when it overflows?",
+      "question": "What is the capital of Portugal?",
       "options": [
-        "A plateau",
-        "A delta",
-        "A floodplain",
-        "A desert"
+        "Lisbon",
+        "Braga",
+        "Faro",
+        "Porto"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Geography",
-      "funFact": "Floodplains have rich soil, which makes them good for farming.",
-      "ref": "geography-0948"
+      "funFact": "Lisbon is the capital of Portugal. Porto is another city there.",
+      "ref": "cap-portugal"
     },
     {
-      "question": "Who was the first person to walk on the Moon?",
+      "question": "Which Muslim leader recaptured Jerusalem from the Crusaders in 1187?",
       "options": [
-        "Neil Armstrong",
-        "Buzz Aldrin",
-        "Yuri Gagarin",
-        "Michael Collins"
+        "Tamerlane",
+        "Saladin",
+        "Suleiman",
+        "Baibars"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 2,
       "category": "History",
-      "funFact": "Neil Armstrong stepped onto the Moon in 1969. Buzz Aldrin followed him minutes later.",
-      "ref": "history-0002"
+      "funFact": "Richard the Lionheart later respected him as a rival.",
+      "ref": "history-0765"
     },
     {
-      "question": "What is the area of a triangle with a base of 10 cm and a height of 6 cm?",
+      "question": "By what nickname is the medieval mathematician Leonardo of Pisa known?",
       "options": [
-        "60 cm²",
-        "16 cm²",
-        "32 cm²",
-        "30 cm²"
+        "Pascal",
+        "Euler",
+        "Fibonacci",
+        "Euclid"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Maths",
-      "funFact": "Area = ½ × base × height = ½ × 10 × 6 = 30 cm².",
-      "ref": "maths-0100"
+      "funFact": "Leonardo of Pisa, known as Fibonacci, gave his name to the sequence 1, 1, 2, 3, 5, 8…",
+      "ref": "maths-0110"
     },
     {
-      "question": "What are the biggest tides, at new and full moon, called?",
+      "question": "What is a group of billions of stars held together by gravity called?",
       "options": [
-        "Spring tides",
-        "Tidal waves",
-        "Summer tides",
-        "Neap tides"
+        "A nebula",
+        "A solar system",
+        "A galaxy",
+        "A constellation"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Space",
-      "funFact": "The Sun and Moon line up and pull together.",
-      "ref": "space-0355"
+      "funFact": "Our galaxy, the Milky Way, has hundreds of billions of stars.",
+      "ref": "space-0141"
     },
     {
-      "question": "Who published “Tales of Mother Goose” in 1697?",
+      "question": "What is the name of Doctor Dolittle’s parrot?",
       "options": [
-        "Jacob Grimm",
-        "Hans Christian Andersen",
-        "Jean de La Fontaine",
-        "Charles Perrault"
+        "Jip",
+        "Gub-Gub",
+        "Dab-Dab",
+        "Polynesia"
       ],
       "correctIndex": 3,
       "odds": 3,
       "category": "Words",
-      "funFact": "The French collection includes “Bluebeard” and “Little Red Riding Hood”.",
-      "ref": "words-1053"
+      "funFact": "She teaches him animal languages.",
+      "ref": "words-0845"
     },
     {
-      "question": "Which element has the symbol W?",
+      "question": "The appendix is attached to which part of the gut?",
       "options": [
-        "Sulfur",
-        "Lithium",
-        "Silicon",
-        "Tungsten"
+        "The stomach",
+        "The oesophagus",
+        "The gall bladder",
+        "The large intestine"
       ],
       "correctIndex": 3,
       "odds": 3,
       "category": "Science",
-      "funFact": "W is the symbol for tungsten. It comes from “wolfram”, its old Latin name.",
-      "ref": "elr-tungsten"
+      "funFact": "It is a small pouch where the small and large intestines meet.",
+      "ref": "science-1062"
     }
   ]
 }

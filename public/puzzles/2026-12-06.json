@@ -3,116 +3,116 @@
   "number": 4,
   "questions": [
     {
-      "question": "What do you hold over your head to stay dry in the rain?",
+      "question": "Which chocolate bar has the slogan “Have a break”?",
       "options": [
-        "A scarf",
-        "An umbrella",
-        "A bucket",
-        "A sunhat"
+        "Bounty",
+        "Twix",
+        "KitKat",
+        "Mars"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "Some fold up small to fit in a bag.",
-      "ref": "general-0408"
+      "funFact": "Its four-finger shape snaps apart.",
+      "ref": "general-0332"
     },
     {
-      "question": "Which king of England had six wives?",
+      "question": "What was the Viking alphabet of angular letters called?",
       "options": [
-        "Henry V",
-        "Henry VIII",
-        "Edward I",
-        "Richard III"
+        "Hieroglyphs",
+        "Braille",
+        "Cuneiform",
+        "Runes"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "odds": 1,
       "category": "History",
-      "funFact": "Henry VIII married six times between 1509 and 1543.",
-      "ref": "history-0119"
+      "funFact": "Its straight strokes were easy to carve into stone and wood.",
+      "ref": "history-0521"
     },
     {
-      "question": "What does yeast feed on to make bread dough rise?",
+      "question": "Which teeth are the pointed ones used for tearing food?",
       "options": [
-        "Salt",
-        "Pepper",
-        "Oil",
-        "Sugar"
+        "Wisdom teeth",
+        "Molars",
+        "Incisors",
+        "Canines"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "Science",
-      "funFact": "It gives off gas bubbles that puff up the dough.",
-      "ref": "science-0309"
+      "funFact": "They’re named after the Latin word for dog.",
+      "ref": "science-0323"
     },
     {
-      "question": "Which mathematician is famous for a theorem about right-angled triangles?",
+      "question": "What do the four inside angles of any quadrilateral add up to?",
       "options": [
-        "Euclid",
-        "Archimedes",
-        "Newton",
-        "Pythagoras"
+        "400°",
+        "360°",
+        "180°",
+        "540°"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 2,
       "category": "Maths",
-      "funFact": "Pythagoras’ theorem: a² + b² = c².",
-      "ref": "maths-0039"
+      "funFact": "A quadrilateral splits into two triangles: 2 × 180° = 360°.",
+      "ref": "maths-0041"
     },
     {
-      "question": "Which Apollo mission was the first to carry a lunar rover?",
+      "question": "In the game Kerbal Space Program, what are the little green astronauts called?",
       "options": [
-        "Apollo 12",
-        "Apollo 17",
-        "Apollo 15",
-        "Apollo 13"
+        "Jebs",
+        "Kerbals",
+        "Kerbins",
+        "Bobs"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 2,
       "category": "Space",
-      "funFact": "The rover folded up like origami to fit on the lander.",
-      "ref": "space-0662"
+      "funFact": "They build rockets, often with spectacular crashes.",
+      "ref": "space-0840"
     },
     {
-      "question": "Santiago de Compostela, the end of the Camino pilgrim routes, is in which Spanish region?",
+      "question": "Which island in the Irish Sea has its own parliament, the Tynwald?",
       "options": [
-        "Galicia",
-        "Andalusia",
-        "Navarre",
-        "Catalonia"
-      ],
-      "correctIndex": 0,
-      "odds": 2,
-      "category": "Geography",
-      "funFact": "Pilgrims have walked there for over a thousand years.",
-      "ref": "geography-0779"
-    },
-    {
-      "question": "Which tiny insect pollinates figs from inside the fruit?",
-      "options": [
-        "The honeybee",
-        "The fruit fly",
-        "The fig wasp",
-        "The hoverfly"
+        "Anglesey",
+        "Rathlin Island",
+        "The Isle of Man",
+        "Lambay Island"
       ],
       "correctIndex": 2,
-      "odds": 3,
-      "category": "Nature",
-      "funFact": "Each type of fig usually has its own wasp species.",
-      "ref": "nature-0544"
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Its TT motorcycle races are held on public roads.",
+      "ref": "geography-0585"
     },
     {
-      "question": "What is it called when a line of poetry runs on into the next without a pause?",
+      "question": "Dimetrodon, with its tall sail, was more closely related to which group?",
       "options": [
-        "Enjambment",
-        "Refrain",
-        "Stanza",
-        "Caesura"
+        "Crocodiles",
+        "Dinosaurs",
+        "Lizards",
+        "Mammals"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "It was not a dinosaur and lived before them.",
+      "ref": "nature-0838"
+    },
+    {
+      "question": "Which pen name did Carlo Lorenzini use for “The Adventures of Pinocchio”?",
+      "options": [
+        "Carlo Collodi",
+        "Carlo Verdi",
+        "Carlo Rossi",
+        "Carlo Calvino"
       ],
       "correctIndex": 0,
       "odds": 3,
       "category": "Words",
-      "funFact": "The French word means “straddling”.",
-      "ref": "words-0527"
+      "funFact": "He took it from his mother’s home town.",
+      "ref": "words-0843"
     }
   ]
 }

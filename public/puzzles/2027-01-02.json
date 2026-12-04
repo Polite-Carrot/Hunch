@@ -3,88 +3,88 @@
   "number": 31,
   "questions": [
     {
-      "question": "What fills a hot air balloon to make it rise?",
+      "question": "Which inventor is famous for making a practical light bulb?",
       "options": [
-        "Cold air",
-        "Sand",
-        "Hot air",
-        "Water"
-      ],
-      "correctIndex": 2,
-      "odds": 1,
-      "category": "Science",
-      "funFact": "A burner roars to keep the balloon aloft.",
-      "ref": "science-0470"
-    },
-    {
-      "question": "In which African country is the Maasai Mara reserve?",
-      "options": [
-        "Kenya",
-        "Zambia",
-        "Ghana",
-        "Nigeria"
+        "Thomas Edison",
+        "Isaac Newton",
+        "Alexander Graham Bell",
+        "Charles Darwin"
       ],
       "correctIndex": 0,
       "odds": 1,
-      "category": "Geography",
-      "funFact": "Lions and wildebeest roam its open grassland.",
-      "ref": "geography-0455"
+      "category": "Science",
+      "funFact": "Edison’s long-lasting bulb of 1879 helped light up homes.",
+      "ref": "science-0164"
     },
     {
-      "question": "A daffodil grows from which underground part?",
+      "question": "In which country is the city of Lagos?",
       "options": [
-        "A pod",
-        "A tuber",
-        "A root ball",
-        "A bulb"
+        "Ghana",
+        "Nigeria",
+        "Egypt",
+        "Kenya"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "It is one of Africa’s biggest and busiest cities.",
+      "ref": "geography-0847"
+    },
+    {
+      "question": "Which tiny floating plant can cover a pond like a green carpet?",
+      "options": [
+        "Moss",
+        "Ivy",
+        "Seaweed",
+        "Duckweed"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Gardeners tuck them in the ground in autumn for spring flowers.",
-      "ref": "nature-0807"
+      "funFact": "Each duckweed plant is just a tiny leaf-like disc.",
+      "ref": "nature-1009"
     },
     {
-      "question": "Which UK supermarket uses the slogan “Every little helps”?",
+      "question": "Which Brazilian art form blends martial arts, dance and music?",
       "options": [
-        "Sainsbury’s",
-        "Asda",
-        "Tesco",
-        "Morrisons"
+        "Tai chi",
+        "Samba",
+        "Capoeira",
+        "Judo"
       ],
       "correctIndex": 2,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "Its name mixes a tea seller’s initials with a surname.",
-      "ref": "general-0455"
+      "funFact": "Players move in a circle called a roda.",
+      "ref": "general-0852"
     },
     {
-      "question": "Which planet has Olympus Mons, the biggest volcano in the solar system?",
+      "question": "What is it called when the Moon passes in front of a star and hides it?",
       "options": [
-        "Venus",
-        "Mars",
-        "Earth",
-        "Jupiter"
+        "A conjunction",
+        "An eclipse",
+        "An occultation",
+        "A transit"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Space",
-      "funFact": "Olympus Mons on Mars is about two and a half times taller than Mount Everest.",
-      "ref": "space-0137"
+      "funFact": "The star winks out in an instant, because the Moon has no air.",
+      "ref": "space-1050"
     },
     {
-      "question": "Which US plan from 1948 gave billions of dollars to help rebuild Western Europe?",
+      "question": "Which Scottish engineer greatly improved the steam engine in the 1700s?",
       "options": [
-        "The Monroe Doctrine",
-        "The Truman Doctrine",
-        "The Fair Deal",
-        "The Marshall Plan"
+        "Thomas Telford",
+        "John Logie Baird",
+        "James Watt",
+        "George Stephenson"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "History",
-      "funFact": "It was named after the US Secretary of State.",
-      "ref": "history-0870"
+      "funFact": "The unit of power, the watt, is named after him.",
+      "ref": "history-0280"
     },
     {
       "question": "Counting squares of every size, how many squares are on a chessboard?",
@@ -101,18 +101,18 @@
       "ref": "maths-0113"
     },
     {
-      "question": "The leotard is named after a Frenchman who was what?",
+      "question": "What is the opposite of “verbose”?",
       "options": [
-        "A gymnastics coach",
-        "A fashion designer",
-        "A ballet dancer",
-        "A trapeze artist"
+        "Chatty",
+        "Concise",
+        "Wordy",
+        "Rambling"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 3,
       "category": "Words",
-      "funFact": "Jules Léotard inspired the song “The Daring Young Man on the Flying Trapeze”.",
-      "ref": "words-1041"
+      "funFact": "The opposite of “verbose” is “concise”. The others mean something close to “verbose” or nothing like it.",
+      "ref": "opp-verbose"
     }
   ]
 }

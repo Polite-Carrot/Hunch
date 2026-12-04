@@ -8,48 +8,6 @@
     {
       "questions": [
         {
-          "question": "Which of these is soft and squashy?",
-          "options": [
-            "A brick",
-            "A stone",
-            "A spoon",
-            "A sponge"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "A sponge is full of tiny holes that soak up water.",
-          "ref": "science-0219"
-        },
-        {
-          "question": "Which of these will melt quickly in hot sunshine?",
-          "options": [
-            "A metal spoon",
-            "A stone",
-            "An ice lolly",
-            "A brick"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "Ice turns back into runny liquid when it warms up.",
-          "ref": "science-0979"
-        },
-        {
-          "question": "What do we call a small scrape on your knee?",
-          "options": [
-            "A freckle",
-            "A cramp",
-            "A graze",
-            "A sprain"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "Most grazes heal on their own in a few days.",
-          "ref": "science-0875"
-        },
-        {
           "question": "What kind of scan uses sound waves to show a baby growing before birth?",
           "options": [
             "A heat scan",
@@ -92,80 +50,6 @@
           "ref": "science-0503"
         },
         {
-          "question": "What makes your ears “pop” as an aeroplane climbs?",
-          "options": [
-            "Changing air pressure",
-            "The speed of the plane",
-            "The cold",
-            "The engine noise"
-          ],
-          "correctIndex": 0,
-          "odds": 2,
-          "category": "Science",
-          "funFact": "Air in your middle ear squeezes out to even things up.",
-          "ref": "science-0939"
-        },
-        {
-          "question": "Which element makes up the most of Earth’s crust by mass?",
-          "options": [
-            "Iron",
-            "Carbon",
-            "Oxygen",
-            "Silicon"
-          ],
-          "correctIndex": 2,
-          "odds": 3,
-          "category": "Science",
-          "funFact": "It is mostly locked up in rocks and minerals.",
-          "ref": "science-0859"
-        }
-      ]
-    },
-    {
-      "questions": [
-        {
-          "question": "What grows on old bread that has gone bad?",
-          "options": [
-            "Rust",
-            "Frost",
-            "Mould",
-            "Dew"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "It is a type of fungus.",
-          "ref": "science-0472"
-        },
-        {
-          "question": "What forms over a cut to protect it while it heals?",
-          "options": [
-            "A blister",
-            "A scab",
-            "A bruise",
-            "A freckle"
-          ],
-          "correctIndex": 1,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "A scab is dried blood that guards the skin underneath.",
-          "ref": "science-0683"
-        },
-        {
-          "question": "Why is wet sand better than dry sand for building a sandcastle?",
-          "options": [
-            "It is much lighter",
-            "It is much colder",
-            "Water helps grains stick",
-            "It has bigger grains"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "The grains cling together instead of trickling apart.",
-          "ref": "science-0879"
-        },
-        {
           "question": "Which word means how much matter is in something, measured in kilograms?",
           "options": [
             "Mass",
@@ -194,18 +78,18 @@
           "ref": "science-0009"
         },
         {
-          "question": "Which colour is on the outside edge of a rainbow?",
+          "question": "What makes your ears “pop” as an aeroplane climbs?",
           "options": [
-            "Green",
-            "Violet",
-            "Yellow",
-            "Red"
+            "Changing air pressure",
+            "The speed of the plane",
+            "The cold",
+            "The engine noise"
           ],
-          "correctIndex": 3,
-          "odds": 1,
+          "correctIndex": 0,
+          "odds": 2,
           "category": "Science",
-          "funFact": "In a normal rainbow, red is on the outside and violet is on the inside.",
-          "ref": "science-0168"
+          "funFact": "Air in your middle ear squeezes out to even things up.",
+          "ref": "science-0939"
         },
         {
           "question": "What is the chemical symbol for calcium?",
@@ -222,50 +106,36 @@
           "ref": "el-calcium"
         },
         {
-          "question": "What is the narrow tube linking the middle ear to the back of the throat?",
+          "question": "Which element makes up the most of Earth’s crust by mass?",
           "options": [
-            "The windpipe",
-            "The cochlea",
-            "The Eustachian tube",
-            "The ear canal"
+            "Iron",
+            "Carbon",
+            "Oxygen",
+            "Silicon"
           ],
           "correctIndex": 2,
           "odds": 3,
           "category": "Science",
-          "funFact": "It pops when you yawn on a plane.",
-          "ref": "science-0349"
+          "funFact": "It is mostly locked up in rocks and minerals.",
+          "ref": "science-0859"
         }
       ]
     },
     {
       "questions": [
         {
-          "question": "Which of these needs electricity to work?",
+          "question": "Which colour is on the outside edge of a rainbow?",
           "options": [
-            "A television",
-            "A bicycle",
-            "A spoon",
-            "A book"
+            "Green",
+            "Violet",
+            "Yellow",
+            "Red"
           ],
-          "correctIndex": 0,
+          "correctIndex": 3,
           "odds": 1,
           "category": "Science",
-          "funFact": "A TV must be plugged in or it won’t switch on.",
-          "ref": "science-0153"
-        },
-        {
-          "question": "What does a hairdryer blow out to dry your hair?",
-          "options": [
-            "Smoke",
-            "Sand",
-            "Warm air",
-            "Cold water"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "A heater and a fan inside work together.",
-          "ref": "science-0706"
+          "funFact": "In a normal rainbow, red is on the outside and violet is on the inside.",
+          "ref": "science-0168"
         },
         {
           "question": "What are the three traditional primary colours of paint?",
@@ -310,6 +180,20 @@
           "ref": "science-0718"
         },
         {
+          "question": "Which is the standard scientific unit of length?",
+          "options": [
+            "The metre",
+            "The gram",
+            "The litre",
+            "The second"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "A long stride is about one.",
+          "ref": "science-0810"
+        },
+        {
           "question": "What are small pieces of rock and sand carried by rivers and then dropped called?",
           "options": [
             "Magma",
@@ -338,65 +222,23 @@
           "ref": "science-0262"
         },
         {
-          "question": "Which French doctor invented the stethoscope?",
+          "question": "What is the narrow tube linking the middle ear to the back of the throat?",
           "options": [
-            "Antoine Lavoisier",
-            "Louis Pasteur",
-            "René Laennec",
-            "Marie Curie"
+            "The windpipe",
+            "The cochlea",
+            "The Eustachian tube",
+            "The ear canal"
           ],
           "correctIndex": 2,
           "odds": 3,
           "category": "Science",
-          "funFact": "His first one was a rolled-up tube of paper.",
-          "ref": "science-0851"
+          "funFact": "It pops when you yawn on a plane.",
+          "ref": "science-0349"
         }
       ]
     },
     {
       "questions": [
-        {
-          "question": "Which of these bounces best when you drop it?",
-          "options": [
-            "A stone",
-            "A book",
-            "An egg",
-            "A rubber ball"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "Rubber squashes and springs back, pushing the ball up again.",
-          "ref": "science-0980"
-        },
-        {
-          "question": "What do you use to move the arrow on a computer screen?",
-          "options": [
-            "A speaker",
-            "A printer",
-            "A mouse",
-            "A kettle"
-          ],
-          "correctIndex": 2,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "It was named for its tail-like cable.",
-          "ref": "science-0474"
-        },
-        {
-          "question": "Which is the standard scientific unit of length?",
-          "options": [
-            "The metre",
-            "The gram",
-            "The litre",
-            "The second"
-          ],
-          "correctIndex": 0,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "A long stride is about one.",
-          "ref": "science-0810"
-        },
         {
           "question": "Optical fibres carry internet data using what?",
           "options": [
@@ -424,6 +266,34 @@
           "category": "Science",
           "funFact": "Each water molecule is two hydrogen atoms and one oxygen atom: H₂O.",
           "ref": "science-0026"
+        },
+        {
+          "question": "What do we call a liquid, such as water, that dissolves other substances?",
+          "options": [
+            "A solute",
+            "A mineral",
+            "A solvent",
+            "A fuel"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Tea is a mix of hot water and what it has dissolved.",
+          "ref": "science-0493"
+        },
+        {
+          "question": "Which element has the symbol He?",
+          "options": [
+            "Aluminium",
+            "Platinum",
+            "Hydrogen",
+            "Helium"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "He is the symbol for helium.",
+          "ref": "elr-helium"
         },
         {
           "question": "Coal is mostly made from the squashed remains of what?",
@@ -454,6 +324,20 @@
           "ref": "science-0938"
         },
         {
+          "question": "Which French doctor invented the stethoscope?",
+          "options": [
+            "Antoine Lavoisier",
+            "Louis Pasteur",
+            "René Laennec",
+            "Marie Curie"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Science",
+          "funFact": "His first one was a rolled-up tube of paper.",
+          "ref": "science-0851"
+        },
+        {
           "question": "Which blood type is known as the universal donor?",
           "options": [
             "A negative",
@@ -472,60 +356,60 @@
     {
       "questions": [
         {
-          "question": "What do you need to see a rainbow?",
+          "question": "Which of your lungs is slightly smaller?",
           "options": [
-            "Snow and wind",
-            "Clouds and moonlight",
-            "Sunlight and raindrops",
-            "Fog and darkness"
+            "The right one",
+            "The left one",
+            "Neither, they match",
+            "It changes daily"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "It shares space with your heart.",
+          "ref": "science-0811"
+        },
+        {
+          "question": "Wind, solar and wave power are examples of what kind of energy?",
+          "options": [
+            "Fossil energy",
+            "Nuclear energy",
+            "Renewable energy",
+            "Chemical energy"
           ],
           "correctIndex": 2,
           "odds": 1,
           "category": "Science",
-          "funFact": "Raindrops split sunlight into its colours, making a rainbow.",
-          "ref": "science-0108"
+          "funFact": "They will not run out, however much we use.",
+          "ref": "science-0399"
         },
         {
-          "question": "What do waves grind rocks down into on a beach?",
+          "question": "What does an odometer in a car record?",
           "options": [
-            "Clay",
-            "Salt",
-            "Chalk",
-            "Sand"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "Each grain was once part of something bigger.",
-          "ref": "science-0480"
-        },
-        {
-          "question": "What do we call a liquid, such as water, that dissolves other substances?",
-          "options": [
-            "A solute",
-            "A mineral",
-            "A solvent",
-            "A fuel"
+            "Engine heat",
+            "Fuel left",
+            "Distance travelled",
+            "Speed"
           ],
           "correctIndex": 2,
           "odds": 1,
           "category": "Science",
-          "funFact": "Tea is a mix of hot water and what it has dissolved.",
-          "ref": "science-0493"
+          "funFact": "Its name comes from the Greek for “road measure”.",
+          "ref": "science-0504"
         },
         {
-          "question": "Which element has the symbol He?",
+          "question": "How many simple machines are there in the traditional list?",
           "options": [
-            "Aluminium",
-            "Platinum",
-            "Hydrogen",
-            "Helium"
+            "12",
+            "3",
+            "6",
+            "9"
           ],
-          "correctIndex": 3,
+          "correctIndex": 2,
           "odds": 1,
           "category": "Science",
-          "funFact": "He is the symbol for helium.",
-          "ref": "elr-helium"
+          "funFact": "Renaissance scientists drew up the classic list.",
+          "ref": "science-1022"
         },
         {
           "question": "What is the SI unit of pressure?",
@@ -588,60 +472,60 @@
     {
       "questions": [
         {
-          "question": "What do we call food scraps and garden waste rotted down to feed plants?",
+          "question": "Which unit is used to measure electrical power?",
           "options": [
-            "Cement",
-            "Concrete",
-            "Custard",
-            "Compost"
+            "The litre",
+            "The gram",
+            "The metre",
+            "The watt"
           ],
           "correctIndex": 3,
           "odds": 1,
           "category": "Science",
-          "funFact": "Worms and tiny microbes do most of the work in the heap.",
-          "ref": "science-0388"
+          "funFact": "A 60-watt bulb uses 60 joules of energy every second.",
+          "ref": "science-0157"
         },
         {
-          "question": "Which of your lungs is slightly smaller?",
+          "question": "What is a scientist who studies the weather called?",
           "options": [
-            "The right one",
-            "The left one",
-            "Neither, they match",
-            "It changes daily"
+            "A zoologist",
+            "An archaeologist",
+            "A geologist",
+            "A meteorologist"
           ],
-          "correctIndex": 1,
+          "correctIndex": 3,
           "odds": 1,
           "category": "Science",
-          "funFact": "It shares space with your heart.",
-          "ref": "science-0811"
+          "funFact": "It comes from the Greek “meteoron”, meaning something high in the air.",
+          "ref": "science-0244"
         },
         {
-          "question": "Wind, solar and wave power are examples of what kind of energy?",
+          "question": "What is a lightning rod for?",
           "options": [
-            "Fossil energy",
-            "Nuclear energy",
-            "Renewable energy",
-            "Chemical energy"
+            "Sends lightning to earth",
+            "Making thunder louder",
+            "Measuring wind",
+            "Catching rainwater"
           ],
-          "correctIndex": 2,
+          "correctIndex": 0,
           "odds": 1,
           "category": "Science",
-          "funFact": "They will not run out, however much we use.",
-          "ref": "science-0399"
+          "funFact": "A metal path keeps the huge spark away from the building.",
+          "ref": "science-0408"
         },
         {
-          "question": "What does an odometer in a car record?",
+          "question": "What do we call a disease that spreads across the whole world?",
           "options": [
-            "Engine heat",
-            "Fuel left",
-            "Distance travelled",
-            "Speed"
+            "A tsunami",
+            "An allergy",
+            "A drought",
+            "A pandemic"
           ],
-          "correctIndex": 2,
+          "correctIndex": 3,
           "odds": 1,
           "category": "Science",
-          "funFact": "Its name comes from the Greek for “road measure”.",
-          "ref": "science-0504"
+          "funFact": "The word means “all the people”.",
+          "ref": "science-0619"
         },
         {
           "question": "Which chemical is commonly used to bleach hair blonde?",
@@ -704,60 +588,46 @@
     {
       "questions": [
         {
-          "question": "What makes sea water taste salty?",
+          "question": "What kind of medicine stops you feeling pain during an operation?",
           "options": [
-            "Sand",
-            "Sugar",
-            "Salt",
-            "Pepper"
+            "An anaesthetic",
+            "A plaster",
+            "An antibiotic",
+            "A vaccine"
           ],
-          "correctIndex": 2,
+          "correctIndex": 0,
           "odds": 1,
           "category": "Science",
-          "funFact": "Rivers wash tiny amounts of salt into the sea over millions of years.",
-          "ref": "science-0302"
+          "funFact": "Patients stay comfortable or asleep.",
+          "ref": "science-0822"
         },
         {
-          "question": "How many simple machines are there in the traditional list?",
+          "question": "Which vitamin are oranges famous for?",
           "options": [
-            "12",
-            "3",
-            "6",
-            "9"
+            "Vitamin D",
+            "Vitamin C",
+            "Vitamin K",
+            "Vitamin A"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "odds": 1,
           "category": "Science",
-          "funFact": "Renaissance scientists drew up the classic list.",
-          "ref": "science-1022"
+          "funFact": "Vitamin C helps your body heal cuts and grazes.",
+          "ref": "science-0237"
         },
         {
-          "question": "Which unit is used to measure electrical power?",
+          "question": "What is the chemical symbol for carbon?",
           "options": [
-            "The litre",
-            "The gram",
-            "The metre",
-            "The watt"
+            "Ca",
+            "C",
+            "Cb",
+            "Co"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "odds": 1,
           "category": "Science",
-          "funFact": "A 60-watt bulb uses 60 joules of energy every second.",
-          "ref": "science-0157"
-        },
-        {
-          "question": "What is a scientist who studies the weather called?",
-          "options": [
-            "A zoologist",
-            "An archaeologist",
-            "A geologist",
-            "A meteorologist"
-          ],
-          "correctIndex": 3,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "It comes from the Greek “meteoron”, meaning something high in the air.",
-          "ref": "science-0244"
+          "funFact": "The symbol for carbon is C.",
+          "ref": "el-carbon"
         },
         {
           "question": "Which acid gives vinegar its sharp taste?",
@@ -786,6 +656,20 @@
           "category": "Science",
           "funFact": "It closes over the windpipe each time you swallow.",
           "ref": "science-0746"
+        },
+        {
+          "question": "Which sugar is found naturally in milk?",
+          "options": [
+            "Maltose",
+            "Lactose",
+            "Fructose",
+            "Sucrose"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "People who can’t digest it well are called lactose intolerant.",
+          "ref": "science-1032"
         },
         {
           "question": "Roughly how fast does light travel?",
@@ -820,60 +704,46 @@
     {
       "questions": [
         {
-          "question": "What do sunglasses protect your eyes from?",
+          "question": "What do Wi-Fi signals travel as?",
           "options": [
-            "Loud noise",
-            "Strong smells",
-            "Cold air",
-            "Bright sunlight"
+            "Water waves",
+            "Magnetic strings",
+            "Sound waves",
+            "Radio waves"
           ],
           "correctIndex": 3,
           "odds": 1,
           "category": "Science",
-          "funFact": "Good sunglasses also block harmful ultraviolet rays.",
-          "ref": "science-0691"
+          "funFact": "Your router is basically a small radio transmitter.",
+          "ref": "science-0595"
         },
         {
-          "question": "What is a lightning rod for?",
+          "question": "Why does a metal spoon feel colder than a wooden one?",
           "options": [
-            "Sends lightning to earth",
-            "Making thunder louder",
-            "Measuring wind",
-            "Catching rainwater"
+            "It is heavier",
+            "It is magnetic",
+            "It pulls heat away faster",
+            "It is wetter"
           ],
-          "correctIndex": 0,
+          "correctIndex": 2,
           "odds": 1,
           "category": "Science",
-          "funFact": "A metal path keeps the huge spark away from the building.",
-          "ref": "science-0408"
+          "funFact": "Both are the same temperature really.",
+          "ref": "science-0818"
         },
         {
-          "question": "What do we call a disease that spreads across the whole world?",
+          "question": "What does yeast feed on to make bread dough rise?",
           "options": [
-            "A tsunami",
-            "An allergy",
-            "A drought",
-            "A pandemic"
+            "Salt",
+            "Pepper",
+            "Oil",
+            "Sugar"
           ],
           "correctIndex": 3,
           "odds": 1,
           "category": "Science",
-          "funFact": "The word means “all the people”.",
-          "ref": "science-0619"
-        },
-        {
-          "question": "Which sugar is found naturally in milk?",
-          "options": [
-            "Maltose",
-            "Lactose",
-            "Fructose",
-            "Sucrose"
-          ],
-          "correctIndex": 1,
-          "odds": 2,
-          "category": "Science",
-          "funFact": "People who can’t digest it well are called lactose intolerant.",
-          "ref": "science-1032"
+          "funFact": "It gives off gas bubbles that puff up the dough.",
+          "ref": "science-0309"
         },
         {
           "question": "In computing, what does “PDF” stand for?",
@@ -902,6 +772,20 @@
           "category": "Science",
           "funFact": "Each new generation of mobile networks is usually faster.",
           "ref": "science-0751"
+        },
+        {
+          "question": "What does the Beaufort scale measure?",
+          "options": [
+            "Rainfall",
+            "Wind strength",
+            "Earthquake size",
+            "Humidity"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "It runs from 0 (calm) to 12 (hurricane force).",
+          "ref": "science-0644"
         },
         {
           "question": "Which Frenchman gave his name to an early type of photograph in 1839?",
@@ -936,46 +820,46 @@
     {
       "questions": [
         {
-          "question": "What kind of medicine stops you feeling pain during an operation?",
+          "question": "How many teeth are in a full adult set, including wisdom teeth?",
           "options": [
-            "An anaesthetic",
-            "A plaster",
-            "An antibiotic",
-            "A vaccine"
+            "28",
+            "36",
+            "32",
+            "20"
           ],
-          "correctIndex": 0,
+          "correctIndex": 2,
           "odds": 1,
           "category": "Science",
-          "funFact": "Patients stay comfortable or asleep.",
-          "ref": "science-0822"
+          "funFact": "Children have just 20 baby teeth.",
+          "ref": "science-0169"
         },
         {
-          "question": "Which vitamin are oranges famous for?",
+          "question": "Sound cannot travel through which of these?",
           "options": [
-            "Vitamin D",
-            "Vitamin C",
-            "Vitamin K",
-            "Vitamin A"
+            "Air",
+            "Steel",
+            "A vacuum",
+            "Water"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Sound needs particles to pass it on, and empty space has none.",
+          "ref": "science-0805"
+        },
+        {
+          "question": "How does a 3D printer make an object?",
+          "options": [
+            "By cutting it with scissors",
+            "By building it up in layers",
+            "By melting it in a mould",
+            "By carving a solid block"
           ],
           "correctIndex": 1,
           "odds": 1,
           "category": "Science",
-          "funFact": "Vitamin C helps your body heal cuts and grazes.",
-          "ref": "science-0237"
-        },
-        {
-          "question": "What does the Beaufort scale measure?",
-          "options": [
-            "Rainfall",
-            "Wind strength",
-            "Earthquake size",
-            "Humidity"
-          ],
-          "correctIndex": 1,
-          "odds": 2,
-          "category": "Science",
-          "funFact": "It runs from 0 (calm) to 12 (hurricane force).",
-          "ref": "science-0644"
+          "funFact": "Plastic is laid down thin layer by thin layer.",
+          "ref": "science-0606"
         },
         {
           "question": "Which change makes an electromagnet stronger?",
@@ -1006,6 +890,20 @@
           "ref": "science-1039"
         },
         {
+          "question": "On a gas hob, which colour of flame is the hottest?",
+          "options": [
+            "Red",
+            "Orange",
+            "Blue",
+            "Yellow"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "A yellow flame is cooler and leaves sooty marks.",
+          "ref": "science-0749"
+        },
+        {
           "question": "What is the clear fluid carried around the body by the lymphatic system?",
           "options": [
             "Lymph",
@@ -1032,66 +930,52 @@
           "category": "Science",
           "funFact": "It is roughly the size of an almond.",
           "ref": "science-0661"
-        },
-        {
-          "question": "Which unit measures the power of a spectacle lens?",
-          "options": [
-            "The lux",
-            "The lumen",
-            "The candela",
-            "The dioptre"
-          ],
-          "correctIndex": 3,
-          "odds": 3,
-          "category": "Science",
-          "funFact": "Opticians write these numbers on your glasses prescription.",
-          "ref": "science-1052"
         }
       ]
     },
     {
       "questions": [
         {
-          "question": "What is the chemical symbol for carbon?",
+          "question": "What is the crusty white deposit that builds up in kettles in hard-water areas?",
           "options": [
-            "Ca",
-            "C",
-            "Cb",
-            "Co"
-          ],
-          "correctIndex": 1,
-          "odds": 1,
-          "category": "Science",
-          "funFact": "The symbol for carbon is C.",
-          "ref": "el-carbon"
-        },
-        {
-          "question": "What do Wi-Fi signals travel as?",
-          "options": [
-            "Water waves",
-            "Magnetic strings",
-            "Sound waves",
-            "Radio waves"
+            "Mould",
+            "Ash",
+            "Frost",
+            "Limescale"
           ],
           "correctIndex": 3,
           "odds": 1,
           "category": "Science",
-          "funFact": "Your router is basically a small radio transmitter.",
-          "ref": "science-0595"
+          "funFact": "Heating hard water leaves minerals behind.",
+          "ref": "science-0720"
         },
         {
-          "question": "On a gas hob, which colour of flame is the hottest?",
+          "question": "For about how long should you wash your hands?",
           "options": [
-            "Red",
-            "Orange",
-            "Blue",
-            "Yellow"
+            "20 seconds",
+            "2 seconds",
+            "20 minutes",
+            "2 minutes"
           ],
-          "correctIndex": 2,
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Enough time to scrub away germs properly.",
+          "ref": "science-0913"
+        },
+        {
+          "question": "What is the chemical symbol for gold?",
+          "options": [
+            "Au",
+            "Ag",
+            "Go",
+            "Gd"
+          ],
+          "correctIndex": 0,
           "odds": 2,
           "category": "Science",
-          "funFact": "A yellow flame is cooler and leaves sooty marks.",
-          "ref": "science-0749"
+          "funFact": "Au comes from “aurum”, the Latin word for gold. Ag is silver.",
+          "ref": "science-0001"
         },
         {
           "question": "Which particle in an atom’s nucleus carries a positive charge?",
@@ -1122,6 +1006,20 @@
           "ref": "science-0631"
         },
         {
+          "question": "Which unit measures the power of a spectacle lens?",
+          "options": [
+            "The lux",
+            "The lumen",
+            "The candela",
+            "The dioptre"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Science",
+          "funFact": "Opticians write these numbers on your glasses prescription.",
+          "ref": "science-1052"
+        },
+        {
           "question": "What is the SI unit of radioactivity?",
           "options": [
             "The gray",
@@ -1148,6 +1046,80 @@
           "category": "Science",
           "funFact": "A compass needle twitched near a wire.",
           "ref": "science-0445"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which nutrient helps your muscles grow and repair?",
+          "options": [
+            "Salt",
+            "Water",
+            "Fibre",
+            "Protein"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Eggs, beans, fish and meat are rich in it.",
+          "ref": "science-0402"
+        },
+        {
+          "question": "What word describes something that will not dissolve in water, like sand?",
+          "options": [
+            "Transparent",
+            "Soluble",
+            "Insoluble",
+            "Liquid"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Stir sand into water and it just sinks to the bottom.",
+          "ref": "science-1020"
+        },
+        {
+          "question": "What does “LAN” stand for in computer networks?",
+          "options": [
+            "Linked Active Nodes",
+            "Local Area Network",
+            "Long Antenna Net",
+            "Large Access Node"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "A school or office often has one.",
+          "ref": "science-0846"
+        },
+        {
+          "question": "Why is the sky blue on a clear day?",
+          "options": [
+            "The sea reflects in it",
+            "Dust is blue",
+            "Air scatters blue light most",
+            "Blue gas fills the sky"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "Short blue waves bounce around air molecules more than red.",
+          "ref": "science-0341"
+        },
+        {
+          "question": "What is a line on a weather map joining places of equal air pressure called?",
+          "options": [
+            "An isobar",
+            "A meridian",
+            "An isotope",
+            "A tide line"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "Lines close together mean strong winds.",
+          "ref": "science-0840"
         },
         {
           "question": "Which Hungarian journalist invented the modern ballpoint pen?",
@@ -1162,6 +1134,34 @@
           "category": "Science",
           "funFact": "He copied the quick-drying ink used by newspaper printers.",
           "ref": "science-0356"
+        },
+        {
+          "question": "How many oxygen atoms are in one molecule of ozone?",
+          "options": [
+            "2",
+            "4",
+            "3",
+            "1"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Science",
+          "funFact": "Ozone high in the sky shields us from the Sun’s ultraviolet rays.",
+          "ref": "science-0280"
+        },
+        {
+          "question": "What is the change in a siren’s pitch as it passes you called?",
+          "options": [
+            "The Coriolis effect",
+            "The greenhouse effect",
+            "The Doppler effect",
+            "The domino effect"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Science",
+          "funFact": "Sound waves bunch up as the siren comes closer and stretch as it leaves.",
+          "ref": "science-0200"
         }
       ]
     }

@@ -3,116 +3,116 @@
   "number": 56,
   "questions": [
     {
-      "question": "When is the best time to see the stars?",
+      "question": "Which planet have the rovers Curiosity and Perseverance explored?",
       "options": [
-        "At midday",
-        "At night",
-        "At breakfast",
-        "At lunchtime"
+        "Mercury",
+        "Mars",
+        "Jupiter",
+        "Venus"
       ],
       "correctIndex": 1,
       "odds": 1,
       "category": "Space",
-      "funFact": "Stars are there in the day too, but the bright Sun hides them.",
-      "ref": "space-0236"
+      "funFact": "Both car-sized rovers have trundled across the Martian surface.",
+      "ref": "space-0263"
     },
     {
-      "question": "What is the main circuit board inside a computer called?",
+      "question": "What is the main job of your immune system?",
       "options": [
-        "The keyboard",
-        "The mousepad",
-        "The speaker",
-        "The motherboard"
+        "Making you sleepy",
+        "Digesting food",
+        "Moving your limbs",
+        "Defending you against germs"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "Science",
-      "funFact": "Everything else plugs into it.",
-      "ref": "science-0808"
+      "funFact": "Tiny patrol cells in your blood do much of the work.",
+      "ref": "science-0620"
     },
     {
-      "question": "What is the capital of Wales?",
+      "question": "What is the cold, treeless Arctic landscape called?",
       "options": [
-        "Wrexham",
-        "Newport",
-        "Swansea",
-        "Cardiff"
+        "Jungle",
+        "Tundra",
+        "Steppe",
+        "Savanna"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 1,
       "category": "Geography",
-      "funFact": "Cardiff is the capital of Wales. Swansea is another city there.",
-      "ref": "cap-wales"
+      "funFact": "The ground below the surface stays frozen all year.",
+      "ref": "geography-0447"
     },
     {
-      "question": "A £40 price goes up by 10%, then down by 10%. What is the final price?",
+      "question": "What is 4 + 2 × 8?",
       "options": [
-        "£36",
-        "£44",
-        "£40",
-        "£39.60"
+        "19",
+        "20",
+        "18",
+        "21"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 2,
       "category": "Maths",
-      "funFact": "£40 + 10% = £44. Then £44 − 10% (£4.40) = £39.60.",
-      "ref": "maths-0103"
+      "funFact": "Multiply first: 2 × 8 = 16, then add 4 to get 20.",
+      "ref": "g:order:50020"
     },
     {
-      "question": "Who is the arch-enemy of the detective Sherlock Holmes?",
+      "question": "Which nonsense poem begins “’Twas brillig, and the slithy toves”?",
       "options": [
-        "Colonel Moran",
-        "Irene Adler",
-        "Professor Moriarty",
-        "Mycroft Holmes"
+        "Jabberwocky",
+        "The Owl and the Pussy-cat",
+        "The Walrus and the Carpenter",
+        "The Hunting of the Snark"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 2,
       "category": "Words",
-      "funFact": "They tumble together into the Reichenbach Falls.",
-      "ref": "words-0509"
+      "funFact": "It is found in “Through the Looking-Glass”.",
+      "ref": "words-0927"
     },
     {
-      "question": "Which Galápagos lizard dives into the sea to graze on seaweed?",
+      "question": "What kind of animal is a newt?",
       "options": [
-        "Gecko",
-        "Chameleon",
-        "Skink",
-        "Marine iguana"
+        "Bird",
+        "Fish",
+        "Mammal",
+        "Amphibian"
       ],
       "correctIndex": 3,
       "odds": 2,
       "category": "Nature",
-      "funFact": "It sneezes out the extra salt it swallows.",
-      "ref": "nature-0520"
+      "funFact": "Newts are amphibians that spend part of their life in water and part on land.",
+      "ref": "kind-a-newt"
     },
     {
-      "question": "Where did the ancient Greeks visit a famous oracle of Apollo?",
+      "question": "At which 1954 battle did Vietnamese forces defeat the French?",
       "options": [
-        "Delphi",
-        "Knossos",
-        "Sparta",
-        "Corinth"
+        "Hanoi",
+        "Dien Bien Phu",
+        "Saigon",
+        "Hue"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "History",
+      "funFact": "It ended France’s rule in Indochina.",
+      "ref": "history-0794"
+    },
+    {
+      "question": "What does a horologist make and repair?",
+      "options": [
+        "Clocks and watches",
+        "Violins",
+        "Telescopes",
+        "Maps"
       ],
       "correctIndex": 0,
       "odds": 3,
-      "category": "History",
-      "funFact": "Visitors asked the priestess, called the Pythia, about the future.",
-      "ref": "history-0307"
-    },
-    {
-      "question": "What does the French dessert name “crème brûlée” mean in English?",
-      "options": [
-        "Cooked egg",
-        "Sweet milk",
-        "Frozen cream",
-        "Burnt cream"
-      ],
-      "correctIndex": 3,
-      "odds": 3,
       "category": "General knowledge",
-      "funFact": "A hard caramel crust covers the creamy custard.",
-      "ref": "general-0583"
+      "funFact": "Its name comes from the Greek for “hour”.",
+      "ref": "general-0477"
     }
   ]
 }

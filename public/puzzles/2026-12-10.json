@@ -3,88 +3,88 @@
   "number": 8,
   "questions": [
     {
-      "question": "On which continent is the Sahara Desert?",
+      "question": "What is a tropical storm called in the Indian Ocean and near Australia?",
       "options": [
-        "South America",
-        "Africa",
-        "Asia",
-        "Australia"
+        "A typhoon",
+        "A cyclone",
+        "A monsoon",
+        "A blizzard"
       ],
       "correctIndex": 1,
       "odds": 1,
       "category": "Geography",
-      "funFact": "The Sahara stretches right across the north of Africa.",
-      "ref": "geography-0277"
+      "funFact": "Hurricanes, typhoons and cyclones are all the same kind of storm.",
+      "ref": "geography-0941"
     },
     {
-      "question": "Which Russian spacecraft has been flying crews since 1967?",
+      "question": "Which can be seen from more places on Earth?",
       "options": [
-        "Soyuz",
-        "Voskhod",
-        "Apollo",
-        "Vostok"
+        "They’re exactly equal",
+        "A solar eclipse",
+        "A lunar eclipse",
+        "Neither can be seen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Space",
-      "funFact": "Its name is the Russian word for “union”.",
-      "ref": "space-0730"
+      "funFact": "Anyone on Earth’s night side can see the Moon darken.",
+      "ref": "space-1041"
     },
     {
-      "question": "Complete the proverb: “Too many cooks spoil the ___”.",
+      "question": "In “Rumpelstiltskin”, what is the little man asked to spin straw into?",
       "options": [
-        "Broth",
-        "Meal",
-        "Cake",
-        "Pie"
+        "Rope",
+        "Silk",
+        "Wool",
+        "Gold"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Words",
-      "funFact": "Too many people on a job can ruin it.",
-      "ref": "words-0312"
+      "funFact": "The miller boasted that his daughter could do this.",
+      "ref": "words-0713"
     },
     {
-      "question": "What is the chemical symbol for gold?",
+      "question": "What is the chemical symbol for platinum?",
       "options": [
-        "Au",
-        "Ag",
-        "Go",
-        "Gd"
+        "Pa",
+        "P",
+        "Pt",
+        "Pl"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Science",
-      "funFact": "Au comes from “aurum”, the Latin word for gold. Ag is silver.",
-      "ref": "science-0001"
+      "funFact": "The symbol for platinum is Pt.",
+      "ref": "el-platinum"
     },
     {
-      "question": "Which explorer gave his first name to America?",
+      "question": "Whose U-2 spy plane was shot down over the Soviet Union in 1960?",
       "options": [
-        "Marco Polo",
-        "John Cabot",
-        "Amerigo Vespucci",
-        "Christopher Columbus"
+        "John Glenn",
+        "Alan Shepard",
+        "Gary Powers",
+        "Chuck Yeager"
       ],
       "correctIndex": 2,
       "odds": 2,
       "category": "History",
-      "funFact": "A 1507 map was the first to use the name “America”.",
-      "ref": "history-0295"
+      "funFact": "He was later swapped for a Soviet spy on a Berlin bridge.",
+      "ref": "history-1057"
     },
     {
-      "question": "Coffee beans are really the seeds inside which fruit?",
+      "question": "Which insects are thought to be put off by a zebra’s stripes?",
       "options": [
-        "A nut husk",
-        "A bean pod",
-        "A seed head",
-        "A red cherry-like fruit"
+        "Ants",
+        "Biting flies",
+        "Butterflies",
+        "Beetles"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 2,
       "category": "Nature",
-      "funFact": "The fruits grow on an evergreen shrub.",
-      "ref": "nature-0834"
+      "funFact": "The stripes seem to confuse them as they try to land.",
+      "ref": "nature-0620"
     },
     {
       "question": "What is the median of 3, 9, 4, 12?",
@@ -101,18 +101,18 @@
       "ref": "maths-0066"
     },
     {
-      "question": "How many lines does a sonnet have?",
+      "question": "Which word game did American architect Alfred Butts invent in the 1930s?",
       "options": [
-        "10",
-        "12",
-        "14",
-        "16"
+        "Boggle",
+        "Monopoly",
+        "Cluedo",
+        "Scrabble"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 3,
       "category": "General knowledge",
-      "funFact": "A sonnet is a 14-line poem — Shakespeare wrote 154 of them.",
-      "ref": "general-0151"
+      "funFact": "It was first called Lexiko, then Criss-Crosswords.",
+      "ref": "general-0889"
     }
   ]
 }

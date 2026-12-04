@@ -3,88 +3,88 @@
   "number": 57,
   "questions": [
     {
-      "question": "What colour are dandelion flowers?",
+      "question": "What do we call a place where bees are kept?",
       "options": [
-        "Purple",
-        "Black",
-        "Blue",
-        "Yellow"
+        "A kennel",
+        "An aviary",
+        "An apiary",
+        "An aquarium"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Later they turn into fluffy white “clocks” full of seeds.",
-      "ref": "nature-0210"
+      "funFact": "It may hold dozens of hives.",
+      "ref": "nature-0380"
     },
     {
-      "question": "On about which date is the shortest day of the year in the UK?",
+      "question": "What do GPS satellites help you to do?",
       "options": [
-        "21 June",
-        "21 March",
-        "1 January",
-        "21 December"
+        "Find where you are",
+        "Spot asteroids",
+        "Track the Moon",
+        "Predict eclipses"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Space",
-      "funFact": "After it, daylight hours slowly begin to grow.",
-      "ref": "space-0816"
+      "funFact": "Your phone listens to signals from several of them.",
+      "ref": "space-0343"
     },
     {
-      "question": "What is the coloured part of your eye called?",
+      "question": "What do we call a mixture where one thing dissolves evenly in another?",
       "options": [
-        "The retina",
-        "The cornea",
-        "The iris",
-        "The pupil"
+        "A solution",
+        "A crystal",
+        "A powder",
+        "A gas"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Science",
-      "funFact": "The iris is a ring of muscle that changes the size of your pupil.",
-      "ref": "science-0155"
+      "funFact": "Salt water is a solution of salt in water.",
+      "ref": "science-0313"
     },
     {
-      "question": "Brasília is the capital of which country?",
+      "question": "What is the currency of Nigeria?",
       "options": [
-        "Paraguay",
-        "Cuba",
-        "Brazil",
-        "Uruguay"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "Geography",
-      "funFact": "Brasília is the capital of Brazil.",
-      "ref": "capr-brazil"
-    },
-    {
-      "question": "Which spelling means “standing still”?",
-      "options": [
-        "Stationory",
-        "Stationairy",
-        "Stationary",
-        "Stationery"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "Words",
-      "funFact": "Tip: stationEry is for Envelopes; stationAry is for standing.",
-      "ref": "words-1028"
-    },
-    {
-      "question": "Who became the first president of modern Turkey in 1923?",
-      "options": [
-        "İsmet İnönü",
-        "Enver Pasha",
-        "Suleiman",
-        "Mustafa Kemal Atatürk"
+        "The shilling",
+        "The cedi",
+        "The rand",
+        "The naira"
       ],
       "correctIndex": 3,
       "odds": 2,
+      "category": "Geography",
+      "funFact": "Its symbol is ₦.",
+      "ref": "geography-0669"
+    },
+    {
+      "question": "What is the name of Thor’s hammer in Norse myth?",
+      "options": [
+        "Draupnir",
+        "Mjölnir",
+        "Gram",
+        "Gungnir"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Gungnir is the spear of Thor’s father, Odin.",
+      "ref": "words-1023"
+    },
+    {
+      "question": "Which city’s battle of 1942–43 turned the tide on the Eastern Front in World War II?",
+      "options": [
+        "Stalingrad",
+        "Kyiv",
+        "Berlin",
+        "Leningrad"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
       "category": "History",
-      "funFact": "His surname, given in 1934, means “Father of the Turks”.",
-      "ref": "history-0872"
+      "funFact": "It is now called Volgograd.",
+      "ref": "history-0960"
     },
     {
       "question": "Which mathematician helped crack the Enigma code at Bletchley Park?",
@@ -101,18 +101,18 @@
       "ref": "maths-0059"
     },
     {
-      "question": "Songkran, a festival of water fights, marks the traditional New Year in which country?",
+      "question": "Which Hungarian composer and pianist wrote the “Hungarian Rhapsodies”?",
       "options": [
-        "Brazil",
-        "Thailand",
-        "Mexico",
-        "Japan"
+        "Antonín Dvořák",
+        "Béla Bartók",
+        "Zoltán Kodály",
+        "Franz Liszt"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "odds": 3,
       "category": "General knowledge",
-      "funFact": "People soak each other in the streets with buckets and hoses.",
-      "ref": "general-0572"
+      "funFact": "He was a dazzling piano showman of the 1800s.",
+      "ref": "general-0982"
     }
   ]
 }

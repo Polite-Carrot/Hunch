@@ -3,88 +3,88 @@
   "number": 44,
   "questions": [
     {
-      "question": "What is bread dough mainly made from?",
+      "question": "What is the centre of an atom called?",
       "options": [
-        "Gravel",
-        "Flour",
-        "Soap",
-        "Wool"
+        "The electron",
+        "The orbit",
+        "The nucleus",
+        "The membrane"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "Mixed with water and yeast, it is then baked until golden.",
-      "ref": "science-0380"
+      "funFact": "The nucleus holds protons and neutrons, with electrons whizzing round it.",
+      "ref": "science-0117"
     },
     {
-      "question": "What do we call a person who draws maps?",
+      "question": "Which sea lies to the north of Turkey?",
       "options": [
-        "A geologist",
-        "A pilot",
-        "A cartographer",
-        "A botanist"
+        "The Irish Sea",
+        "The Dead Sea",
+        "The Black Sea",
+        "The Red Sea"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Geography",
-      "funFact": "The job’s name comes from Greek and Latin for “map” and “write”.",
-      "ref": "geography-0372"
+      "funFact": "Its name is a colour, but the water is not black.",
+      "ref": "geography-0382"
     },
     {
-      "question": "China’s Chang’e Moon missions are named after a legendary what?",
+      "question": "Easter’s date depends on the Moon and which other event?",
       "options": [
-        "Sun king",
-        "Dragon",
-        "Star hunter",
-        "Moon goddess"
+        "A solar eclipse",
+        "The winter solstice",
+        "The spring equinox",
+        "The summer solstice"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Space",
-      "funFact": "In the old tale, Chang’e floated up to live on the Moon.",
-      "ref": "space-0921"
+      "funFact": "Easter follows the first full moon after it.",
+      "ref": "space-0741"
     },
     {
-      "question": "Which Mexican priest began the 1810 call for independence from Spain?",
+      "question": "Which British surgeon pioneered using carbolic acid to keep operations germ-free?",
       "options": [
-        "Emiliano Zapata",
-        "Benito Juárez",
-        "Miguel Hidalgo",
-        "Simón Bolívar"
+        "James Simpson",
+        "Humphry Davy",
+        "Joseph Lister",
+        "Edward Jenner"
       ],
       "correctIndex": 2,
       "odds": 2,
       "category": "History",
-      "funFact": "His call is remembered as the “Cry of Dolores”.",
-      "ref": "history-0972"
+      "funFact": "His spray cut deaths from infection after surgery.",
+      "ref": "history-0368"
     },
     {
-      "question": "Which Brazilian art form blends martial arts, dance and music?",
+      "question": "In tenpin bowling, what is knocking down all ten pins with one ball called?",
       "options": [
-        "Tai chi",
-        "Samba",
-        "Capoeira",
-        "Judo"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "General knowledge",
-      "funFact": "Players move in a circle called a roda.",
-      "ref": "general-0852"
-    },
-    {
-      "question": "What is the name of Dumbledore’s pet phoenix?",
-      "options": [
-        "Pigwidgeon",
-        "Fawkes",
-        "Errol",
-        "Crookshanks"
+        "A spare",
+        "A strike",
+        "A gutter",
+        "A split"
       ],
       "correctIndex": 1,
       "odds": 2,
+      "category": "General knowledge",
+      "funFact": "Three strikes in a row is nicknamed a “turkey”.",
+      "ref": "general-0200"
+    },
+    {
+      "question": "In the NATO phonetic alphabet, which word stands for “T”?",
+      "options": [
+        "Romeo",
+        "Victor",
+        "Sierra",
+        "Tango"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
       "category": "Words",
-      "funFact": "It bursts into flames and is reborn from its ashes.",
-      "ref": "words-0637"
+      "funFact": "Pilots and radio operators use it to spell clearly.",
+      "ref": "words-0336"
     },
     {
       "question": "What is 2 to the power of 9?",
@@ -101,18 +101,18 @@
       "ref": "g:power2:50020"
     },
     {
-      "question": "“Quercus” is the scientific name for which group of trees?",
+      "question": "Which dinosaur had a tall sail on its back?",
       "options": [
-        "Pines",
-        "Willows",
-        "Oaks",
-        "Maples"
+        "Diplodocus",
+        "Spinosaurus",
+        "Iguanodon",
+        "Allosaurus"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 3,
       "category": "Nature",
-      "funFact": "There are hundreds of kinds of oak around the world.",
-      "ref": "nature-0183"
+      "funFact": "Spinosaurus probably spent much of its time hunting fish.",
+      "ref": "nature-0274"
     }
   ]
 }

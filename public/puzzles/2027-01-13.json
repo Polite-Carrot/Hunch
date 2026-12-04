@@ -3,116 +3,116 @@
   "number": 42,
   "questions": [
     {
-      "question": "Which clever sea animal clicks and whistles to talk?",
+      "question": "Which North American animal has a black “mask” and a ringed tail?",
       "options": [
-        "A jellyfish",
-        "A starfish",
-        "A dolphin",
-        "A crab"
+        "The otter",
+        "The skunk",
+        "The raccoon",
+        "The badger"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Dolphins even seem to have whistles that work like names.",
-      "ref": "nature-0216"
+      "funFact": "Raccoons often “wash” their food with their nimble paws.",
+      "ref": "nature-0229"
     },
     {
-      "question": "What does the Moon’s gravity cause in Earth’s seas?",
+      "question": "Which rocky planet has the thickest atmosphere?",
       "options": [
-        "Icebergs",
-        "Hurricanes",
-        "Whirlpools",
-        "Tides"
+        "Venus",
+        "Earth",
+        "Mars",
+        "Mercury"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Space",
-      "funFact": "The Moon tugs on the oceans, making the sea rise and fall twice a day.",
-      "ref": "space-0178"
+      "funFact": "Standing there would feel like being deep under the sea.",
+      "ref": "space-0821"
     },
     {
-      "question": "Which grumpy green character stole Christmas in a Dr Seuss book?",
+      "question": "What is the traditional Japanese robe with wide sleeves called?",
       "options": [
-        "Kermit",
-        "The Hulk",
-        "The Grinch",
-        "Yoda"
-      ],
-      "correctIndex": 2,
-      "odds": 1,
-      "category": "General knowledge",
-      "funFact": "His heart was “two sizes too small”.",
-      "ref": "general-0430"
-    },
-    {
-      "question": "What is a cliché?",
-      "options": [
-        "A foreign word",
-        "An overused phrase",
-        "A rhyming couplet",
-        "A spelling mistake"
+        "A sari",
+        "A kimono",
+        "A kilt",
+        "A poncho"
       ],
       "correctIndex": 1,
-      "odds": 2,
-      "category": "Words",
-      "funFact": "Like “at the end of the day”.",
-      "ref": "words-0415"
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "It is tied with a sash called an obi.",
+      "ref": "general-0418"
     },
     {
-      "question": "A flight takes off at 22:40 and lands at 01:15 the next day. How long is it?",
+      "question": "Which spelling means “standing still”?",
       "options": [
-        "3 h 25 min",
-        "3 h 35 min",
-        "2 h 35 min",
-        "2 h 25 min"
+        "Stationory",
+        "Stationairy",
+        "Stationary",
+        "Stationery"
       ],
       "correctIndex": 2,
       "odds": 2,
-      "category": "Maths",
-      "funFact": "22:40 to midnight is 1 h 20 min; plus 1 h 15 min = 2 h 35 min.",
-      "ref": "maths-0162"
+      "category": "Words",
+      "funFact": "Tip: stationEry is for Envelopes; stationAry is for standing.",
+      "ref": "words-1028"
     },
     {
-      "question": "What was the codename for Germany’s 1941 invasion of the Soviet Union?",
+      "question": "What is the area of a triangle with a base of 10 cm and a height of 6 cm?",
       "options": [
-        "Operation Overlord",
-        "Operation Market Garden",
-        "Operation Sea Lion",
-        "Operation Barbarossa"
+        "60 cm²",
+        "16 cm²",
+        "32 cm²",
+        "30 cm²"
       ],
       "correctIndex": 3,
       "odds": 2,
-      "category": "History",
-      "funFact": "It was named after a medieval emperor.",
-      "ref": "history-0775"
+      "category": "Maths",
+      "funFact": "Area = ½ × base × height = ½ × 10 × 6 = 30 cm².",
+      "ref": "maths-0100"
     },
     {
-      "question": "Which river forms much of the border between the USA and Mexico?",
+      "question": "Which British king was on the throne during the American Revolution?",
       "options": [
-        "The Brazos",
-        "The Pecos",
-        "The Rio Grande",
-        "The Colorado"
+        "George III",
+        "William IV",
+        "George IV",
+        "George II"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "He reigned for sixty years, from 1760 to 1820.",
+      "ref": "history-0660"
+    },
+    {
+      "question": "Which strait separates the islands of Corsica and Sardinia?",
+      "options": [
+        "The Strait of Dover",
+        "The Strait of Otranto",
+        "The Strait of Bonifacio",
+        "The Strait of Messina"
       ],
       "correctIndex": 2,
       "odds": 3,
       "category": "Geography",
-      "funFact": "In Mexico the same river is called the Río Bravo.",
-      "ref": "geography-0171"
+      "funFact": "Its waters are famous for treacherous winds.",
+      "ref": "geography-0695"
     },
     {
-      "question": "What does “DNA” stand for?",
+      "question": "Which element has the symbol W?",
       "options": [
-        "Deoxyribonucleic acid",
-        "Dynamic nuclear atom",
-        "Double nitrogen acid",
-        "Dinitro ammonia"
+        "Sulfur",
+        "Lithium",
+        "Silicon",
+        "Tungsten"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 3,
       "category": "Science",
-      "funFact": "It is a very long molecule found in nearly every cell.",
-      "ref": "science-0759"
+      "funFact": "W is the symbol for tungsten. It comes from “wolfram”, its old Latin name.",
+      "ref": "elr-tungsten"
     }
   ]
 }

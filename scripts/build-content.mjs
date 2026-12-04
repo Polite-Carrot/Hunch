@@ -39,13 +39,15 @@ export const PACKS = [
 const MATHS_GENERATORS = { hard: ['order'], xhard: ['times2d', 'cube', 'power2', 'prime', 'brackets', 'roman3'] };
 const MATHS_GENERATED_EVERY = 3;
 const CATEGORY_LABEL = { ...Object.fromEntries(PACKS.map((p) => [p.id, p.title])), general: 'General knowledge' };
+// Tuned for adults: the bank's "easy" tier (capital of France, legs on a spider) is never
+// used, so nothing is a free all-in. Normal pays Evens, hard 2/1, extra hard 3/1.
 const DEFAULT_MIX = [
-  [1, [3, 3, 1, 1]],
+  [1, [0, 5, 2, 1]],
   [10, [0, 2, 3, 3]],
 ];
 const ODDS = { easy: 1, normal: 1, hard: 2, xhard: 3 };
 const DIFFS = ['easy', 'normal', 'hard', 'xhard'];
-const DAILY_SLOTS = ['easy', 'normal', 'normal', 'hard', 'hard', 'hard', 'xhard', 'xhard'];
+const DAILY_SLOTS = ['normal', 'normal', 'normal', 'hard', 'hard', 'hard', 'xhard', 'xhard'];
 
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
@@ -91,13 +93,19 @@ for (const c of Object.keys(pools))
     }
   }
 
-function take(category, difficulty) {
+/** `kinds`: generator kinds already used in this level or day, so no level gets two of the same sum. */
+function take(category, difficulty, kinds = new Set()) {
   let pool = pools[category][difficulty];
-  if (category === 'maths' && (++mathsTaken[difficulty] % MATHS_GENERATED_EVERY === 0 || !pool.some((q) => !usedFacts.has(q.fact))))
+  const kindOf = (q) => (q.id.startsWith('g:') ? q.id.split(':')[1] : null);
+  const fresh = (q) => !usedFacts.has(q.fact) && !used.has(norm(q.q)) && !kinds.has(kindOf(q));
+  if (category === 'maths' && (++mathsTaken[difficulty] % MATHS_GENERATED_EVERY === 0 || !pool.some(fresh))) {
     pool = generated[difficulty];
-  const i = pool.findIndex((q) => !usedFacts.has(q.fact) && !used.has(norm(q.q)));
+    if (!pool.some(fresh)) pool = pools[category][difficulty]; // every generator kind already in this level
+  }
+  const i = pool.findIndex(fresh);
   if (i < 0) throw new Error(`Bank ran out of ${difficulty} ${category} questions`);
   const [q] = pool.splice(i, 1);
+  if (kindOf(q)) kinds.add(kindOf(q));
   usedFacts.add(q.fact);
   used.add(norm(q.q));
   return toHunch(q);
@@ -144,7 +152,8 @@ for (const p of PACKS) {
   Object.assign(pack, { id: p.id, title: p.title, icon: p.icon, colour: p.colour, blurb: p.blurb });
   for (let L = pack.levels.length + 1; L <= p.levels; L++) {
     const mix = mixFor(L, p.mix);
-    const questions = DIFFS.flatMap((d, k) => Array.from({ length: mix[k] }, () => take(p.id, d)));
+    const kinds = new Set();
+    const questions = DIFFS.flatMap((d, k) => Array.from({ length: mix[k] }, () => take(p.id, d, kinds)));
     pack.levels.push({ questions });
     newLevels++;
   }

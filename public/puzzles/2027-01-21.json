@@ -3,102 +3,102 @@
   "number": 50,
   "questions": [
     {
-      "question": "What do we call a deep hole dug in the ground to reach water?",
+      "question": "Brussels is the capital of which country?",
       "options": [
-        "A well",
-        "A dam",
-        "A harbour",
-        "A canal"
+        "Russia",
+        "Estonia",
+        "Malta",
+        "Belgium"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Geography",
-      "funFact": "People once hauled up buckets on a rope to use it.",
-      "ref": "geography-0808"
+      "funFact": "Brussels is the capital of Belgium.",
+      "ref": "capr-belgium"
     },
     {
-      "question": "Which inventor is famous for making a practical light bulb?",
+      "question": "Which scale from 0 to 14 shows how acidic or alkaline something is?",
       "options": [
-        "Thomas Edison",
-        "Isaac Newton",
-        "Alexander Graham Bell",
-        "Charles Darwin"
+        "The Beaufort scale",
+        "The Richter scale",
+        "The Mohs scale",
+        "The pH scale"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Science",
-      "funFact": "Edison’s long-lasting bulb of 1879 helped light up homes.",
-      "ref": "science-0164"
+      "funFact": "Lemon juice sits low on it and soapy water sits high.",
+      "ref": "science-0715"
     },
     {
-      "question": "Which word completes “___ going to the park this afternoon”?",
+      "question": "If a task is “a piece of cake”, what is it?",
       "options": [
-        "There",
-        "Their",
-        "They’re",
-        "Theyre"
+        "Very easy",
+        "Very tasty",
+        "Very small",
+        "Very messy"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Words",
-      "funFact": "It is a short way of writing “they are”.",
-      "ref": "words-0596"
+      "funFact": "Something that’s a piece of cake is as easy as eating one!",
+      "ref": "words-0152"
     },
     {
-      "question": "Which Antarctic seal hunts penguins?",
+      "question": "Which tree’s wood is used to make cricket bats?",
       "options": [
-        "The leopard seal",
-        "The harp seal",
-        "The elephant seal",
-        "The crabeater seal"
+        "Beech",
+        "Ash",
+        "Willow",
+        "Oak"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Special cricket bat willows grow quickly and have light, springy wood.",
+      "ref": "nature-0356"
+    },
+    {
+      "question": "What are the biggest tides, at new and full moon, called?",
+      "options": [
+        "Spring tides",
+        "Tidal waves",
+        "Summer tides",
+        "Neap tides"
       ],
       "correctIndex": 0,
       "odds": 2,
-      "category": "Nature",
-      "funFact": "Its spotted coat gives it its name.",
-      "ref": "nature-0933"
-    },
-    {
-      "question": "What type of star is the Sun?",
-      "options": [
-        "A white dwarf",
-        "A red giant",
-        "A yellow dwarf",
-        "A blue supergiant"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
       "category": "Space",
-      "funFact": "The Sun is a fairly ordinary middle-aged yellow dwarf star.",
-      "ref": "space-0210"
+      "funFact": "The Sun and Moon line up and pull together.",
+      "ref": "space-0355"
     },
     {
-      "question": "How many murder weapons are in a classic game of Cluedo?",
+      "question": "In which unit is a horse’s height traditionally measured?",
       "options": [
-        "5",
-        "9",
-        "6",
-        "7"
+        "Stones",
+        "Hands",
+        "Furlongs",
+        "Cubits"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "The set includes a dagger and a rope.",
-      "ref": "general-0560"
+      "funFact": "One is about four inches.",
+      "ref": "general-0669"
     },
     {
-      "question": "What was the failed 1961 US-backed invasion of Cuba known as?",
+      "question": "Which Norwegian explorer let his ship Fram freeze into the Arctic ice in 1893?",
       "options": [
-        "The Bay of Pigs",
-        "The Berlin Airlift",
-        "The Suez Crisis",
-        "The Tet Offensive"
+        "Fridtjof Nansen",
+        "Carsten Borchgrevink",
+        "Otto Sverdrup",
+        "Thor Heyerdahl"
       ],
       "correctIndex": 0,
       "odds": 3,
       "category": "History",
-      "funFact": "Cuban forces defeated the invaders within about three days.",
-      "ref": "history-0980"
+      "funFact": "He hoped the drifting ice would carry him towards the North Pole.",
+      "ref": "history-0700"
     },
     {
       "question": "£60 is shared in the ratio 2 : 3 : 7. How much is the biggest share?",

@@ -3,102 +3,102 @@
   "number": 26,
   "questions": [
     {
-      "question": "What did Victorian schoolchildren often write on?",
+      "question": "What big iron stove heated a Victorian kitchen and cooked the meals?",
       "options": [
-        "Slate boards",
-        "Paper towels",
-        "Computer screens",
-        "Plastic sheets"
+        "A microwave",
+        "A range",
+        "An Aga",
+        "A kiln"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 1,
       "category": "History",
-      "funFact": "They scratched words with chalk on small slate boards.",
-      "ref": "history-0319"
+      "funFact": "Coal burned inside, with ovens and a hot plate on top.",
+      "ref": "history-1035"
     },
     {
-      "question": "Which dance from Argentina is performed by couples in a close hold?",
+      "question": "Which fast food chain sells the Big Mac?",
       "options": [
-        "The tango",
-        "The jig",
-        "The conga",
-        "The polka"
+        "Burger King",
+        "McDonald’s",
+        "Subway",
+        "KFC"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "It began in Buenos Aires.",
-      "ref": "general-0429"
+      "funFact": "The Big Mac has two beef patties and a special sauce.",
+      "ref": "general-0269"
     },
     {
-      "question": "What do trees form in winter that open into leaves in spring?",
+      "question": "Which red-haired ape lives in the rainforests of Borneo and Sumatra?",
       "options": [
-        "Buds",
-        "Cones",
-        "Roots",
-        "Berries"
+        "Gibbon",
+        "Gorilla",
+        "Chimpanzee",
+        "Orangutan"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Tight little buds hold the new leaves folded up inside.",
-      "ref": "nature-0809"
+      "funFact": "It spends most of its life high in the trees.",
+      "ref": "nature-0487"
     },
     {
-      "question": "Which side of the body does the left half of your brain mainly control?",
+      "question": "What is the standard unit of energy?",
       "options": [
-        "The right side",
-        "The left side",
-        "Only the face",
-        "Only the legs"
+        "The joule",
+        "The newton",
+        "The pascal",
+        "The ampere"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "Science",
-      "funFact": "The signals cross over on their way down.",
-      "ref": "science-0930"
+      "funFact": "It’s named after English brewer and physicist James Prescott Joule.",
+      "ref": "science-0264"
     },
     {
-      "question": "Which country’s flag shows a red dragon?",
+      "question": "Which river carved out the Grand Canyon?",
       "options": [
-        "England",
-        "Scotland",
-        "Wales",
-        "Ireland"
+        "The Mississippi",
+        "The Rio Grande",
+        "The Colorado",
+        "The Columbia"
       ],
       "correctIndex": 2,
       "odds": 2,
       "category": "Geography",
-      "funFact": "The red dragon, Y Ddraig Goch, has been a Welsh symbol for centuries.",
-      "ref": "geography-0159"
+      "funFact": "The Colorado River took millions of years to cut the canyon over a mile deep.",
+      "ref": "geography-0155"
     },
     {
-      "question": "Which astronomer, who wore a metal nose, charted stars before telescopes?",
+      "question": "Which star cluster is also called the Seven Sisters?",
       "options": [
-        "Johannes Kepler",
-        "Nicolaus Copernicus",
-        "Tycho Brahe",
-        "Edmond Halley"
+        "The Southern Cross",
+        "The Pleiades",
+        "The Plough",
+        "The Hyades"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 2,
       "category": "Space",
-      "funFact": "He lost part of his nose in a duel and wore a replacement.",
-      "ref": "space-0349"
+      "funFact": "In Greek myth the Pleiades were seven sisters, daughters of Atlas.",
+      "ref": "space-0282"
     },
     {
-      "question": "Which poet wrote “Because I could not stop for Death”?",
+      "question": "The leotard is named after a Frenchman who was what?",
       "options": [
-        "Sylvia Plath",
-        "Christina Rossetti",
-        "Elizabeth Browning",
-        "Emily Dickinson"
+        "A gymnastics coach",
+        "A fashion designer",
+        "A ballet dancer",
+        "A trapeze artist"
       ],
       "correctIndex": 3,
       "odds": 3,
       "category": "Words",
-      "funFact": "Most of her poems were published only after she died.",
-      "ref": "words-0745"
+      "funFact": "Jules Léotard inspired the song “The Daring Young Man on the Flying Trapeze”.",
+      "ref": "words-1041"
     },
     {
       "question": "What is 25 × 19?",

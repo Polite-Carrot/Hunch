@@ -3,102 +3,102 @@
   "number": 45,
   "questions": [
     {
-      "question": "In Toy Story, what do the squeaky green aliens worship?",
+      "question": "In which US state is the famous Meteor Crater?",
       "options": [
-        "The Moon",
-        "The Claw",
-        "A rocket",
-        "Buzz"
+        "Nevada",
+        "Arizona",
+        "Florida",
+        "Texas"
       ],
       "correctIndex": 1,
       "odds": 1,
       "category": "Space",
-      "funFact": "“The Claw is our master!”",
-      "ref": "space-0595"
+      "funFact": "It is over a kilometre wide.",
+      "ref": "space-0740"
     },
     {
-      "question": "Which chocolate bar has the slogan “Have a break”?",
+      "question": "In cricket, what are the three upright wooden sticks the batter defends called?",
       "options": [
-        "Bounty",
-        "Twix",
-        "KitKat",
-        "Mars"
+        "The boundary",
+        "The bails",
+        "The crease",
+        "The stumps"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "Its four-finger shape snaps apart.",
-      "ref": "general-0332"
+      "funFact": "The bowler tries to hit them with the ball.",
+      "ref": "general-0526"
     },
     {
-      "question": "Which rock splits into thin sheets and is used for roof tiles?",
+      "question": "Which lab equipment gives a gas flame for heating things?",
       "options": [
-        "Pumice",
-        "Chalk",
-        "Slate",
-        "Granite"
+        "A voltmeter",
+        "A centrifuge",
+        "A Bunsen burner",
+        "A pipette"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "Many old roofs are covered in it.",
-      "ref": "science-0814"
+      "funFact": "It is named after a German chemist.",
+      "ref": "science-0816"
     },
     {
-      "question": "Which duke led the English army to victory at Blenheim in 1704?",
+      "question": "In which German city were Nazi leaders tried after World War II?",
       "options": [
-        "Duke of Marlborough",
-        "Duke of Monmouth",
-        "Duke of Wellington",
-        "Duke of Cumberland"
+        "Munich",
+        "Hamburg",
+        "Berlin",
+        "Nuremberg"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Judges from four Allied nations sat on the court.",
+      "ref": "history-0869"
+    },
+    {
+      "question": "What is the capital of Finland?",
+      "options": [
+        "Helsinki",
+        "Turku",
+        "Oulu",
+        "Tampere"
       ],
       "correctIndex": 0,
       "odds": 2,
-      "category": "History",
-      "funFact": "Queen Anne rewarded him with Blenheim Palace.",
-      "ref": "history-0762"
+      "category": "Geography",
+      "funFact": "Helsinki is the capital of Finland. Tampere is another city there.",
+      "ref": "cap-finland"
     },
     {
-      "question": "What is the longest river in Europe?",
+      "question": "Which sea turtle is the largest in the world?",
       "options": [
-        "The Danube",
-        "The Dnieper",
-        "The Volga",
-        "The Rhine"
+        "Green turtle",
+        "Loggerhead",
+        "Leatherback",
+        "Hawksbill"
       ],
       "correctIndex": 2,
       "odds": 2,
-      "category": "Geography",
-      "funFact": "The Volga flows through Russia and empties into the Caspian Sea.",
-      "ref": "geography-0166"
+      "category": "Nature",
+      "funFact": "Its shell is leathery, and it can weigh over 500 kg.",
+      "ref": "nature-0722"
     },
     {
-      "question": "Which group of long-necked dinosaurs includes the biggest land animals ever?",
+      "question": "What is a “retronym”, such as “acoustic guitar”?",
       "options": [
-        "Raptors",
-        "Sauropods",
-        "Ceratopsians",
-        "Theropods"
+        "A word from a person’s name",
+        "A name to tell old from new",
+        "A word spelt backwards",
+        "A rude nickname"
       ],
       "correctIndex": 1,
-      "odds": 2,
-      "category": "Nature",
-      "funFact": "Sauropods walked on four pillar-like legs and ate plants.",
-      "ref": "nature-1019"
-    },
-    {
-      "question": "Who wrote the 1869 novel “Lorna Doone”?",
-      "options": [
-        "R.D. Blackmore",
-        "Wilkie Collins",
-        "Thomas Hardy",
-        "Anthony Trollope"
-      ],
-      "correctIndex": 0,
       "odds": 3,
       "category": "Words",
-      "funFact": "It is a romance set on Exmoor.",
-      "ref": "words-0961"
+      "funFact": "It was needed once electric versions came along.",
+      "ref": "words-0670"
     },
     {
       "question": "What is 17 × 17?",

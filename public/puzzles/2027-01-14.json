@@ -3,116 +3,116 @@
   "number": 43,
   "questions": [
     {
-      "question": "What does the Sun seem to do during the day?",
+      "question": "Which Greek goddess of the Moon gave NASA’s Moon-return programme its name?",
       "options": [
-        "Move across the sky",
-        "Shrink to a dot",
-        "Turn bright blue",
-        "Stay in one spot"
+        "Artemis",
+        "Aphrodite",
+        "Hera",
+        "Athena"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "Space",
-      "funFact": "It isn’t really the Sun moving – it’s our planet turning.",
-      "ref": "space-1018"
+      "funFact": "She was the twin sister of Apollo.",
+      "ref": "space-0515"
     },
     {
-      "question": "Which Scottish instrument has a bag and several pipes called drones?",
+      "question": "Which instrument has pipes and pedals and is often played in churches?",
       "options": [
-        "Bugle",
-        "Banjo",
-        "Bagpipes",
-        "Harmonium"
+        "The banjo",
+        "The oboe",
+        "The bugle",
+        "The organ"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "The player squeezes the bag to keep the notes going.",
-      "ref": "general-0336"
+      "funFact": "Big church organs can have thousands of pipes.",
+      "ref": "general-0738"
     },
     {
-      "question": "Which king followed Queen Victoria on the British throne in 1901?",
+      "question": "Which Asian country was the scene of a long war that ended in 1975?",
       "options": [
-        "Edward VIII",
-        "William IV",
-        "Edward VII",
-        "George V"
+        "Thailand",
+        "Japan",
+        "Korea",
+        "Vietnam"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 1,
       "category": "History",
-      "funFact": "He was 59 when he became king.",
-      "ref": "history-0933"
+      "funFact": "The war ended when northern forces took the southern capital.",
+      "ref": "history-1043"
     },
     {
-      "question": "Which tropical tree’s milky latex is used to make natural rubber?",
+      "question": "Which shaggy Arctic grazer forms a ring to guard its young from wolves?",
       "options": [
-        "The rubber tree",
-        "The teak",
-        "The ebony",
-        "The mahogany"
+        "The musk ox",
+        "The yak",
+        "The bison",
+        "The reindeer"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "Nature",
-      "funFact": "Workers collect the latex by tapping the bark.",
-      "ref": "nature-0521"
+      "funFact": "Its coat reaches almost to the ground.",
+      "ref": "nature-0621"
     },
     {
-      "question": "How many faces does an octahedron have?",
+      "question": "A £40 price goes up by 10%, then down by 10%. What is the final price?",
       "options": [
-        "6",
-        "10",
-        "12",
-        "8"
+        "£36",
+        "£44",
+        "£40",
+        "£39.60"
       ],
       "correctIndex": 3,
       "odds": 2,
       "category": "Maths",
-      "funFact": "“Octa” means eight: a regular octahedron has 8 triangular faces.",
-      "ref": "maths-0097"
+      "funFact": "£40 + 10% = £44. Then £44 − 10% (£4.40) = £39.60.",
+      "ref": "maths-0103"
     },
     {
-      "question": "Which US city is home to the 192-metre Gateway Arch?",
+      "question": "Which river flows through the Italian city of Florence?",
       "options": [
-        "Denver",
-        "St. Louis",
-        "Memphis",
-        "Kansas City"
+        "The Adige",
+        "The Arno",
+        "The Tiber",
+        "The Po"
       ],
       "correctIndex": 1,
       "odds": 2,
       "category": "Geography",
-      "funFact": "It celebrates the city as the “Gateway to the West”.",
-      "ref": "geography-0466"
+      "funFact": "The famous Ponte Vecchio bridge crosses it.",
+      "ref": "geography-0671"
     },
     {
-      "question": "What is the loss of water vapour from a plant’s leaves called?",
+      "question": "Which effect makes a spinning football swerve in the air?",
       "options": [
-        "Germination",
-        "Transpiration",
-        "Respiration",
-        "Photosynthesis"
+        "The Coriolis effect",
+        "The Magnus effect",
+        "The Doppler effect",
+        "The Joule effect"
       ],
       "correctIndex": 1,
       "odds": 3,
       "category": "Science",
-      "funFact": "A large tree can give off hundreds of litres of water on a hot day.",
-      "ref": "science-0275"
+      "funFact": "Spin makes air pressure differ on each side of the ball.",
+      "ref": "science-1065"
     },
     {
-      "question": "The word “disaster” literally means what, from “dis-” and “astro”?",
+      "question": "What is the opposite of “ephemeral”?",
       "options": [
-        "Bad star",
-        "Broken land",
-        "Sudden storm",
-        "Great fall"
+        "Fleeting",
+        "Brief",
+        "Eternal",
+        "Passing"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 3,
       "category": "Words",
-      "funFact": "People once believed the stars controlled events.",
-      "ref": "words-0535"
+      "funFact": "The opposite of “ephemeral” is “eternal”. The others mean something close to “ephemeral” or nothing like it.",
+      "ref": "opp-ephemeral"
     }
   ]
 }

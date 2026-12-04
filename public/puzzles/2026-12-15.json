@@ -3,116 +3,116 @@
   "number": 13,
   "questions": [
     {
-      "question": "What do we call a large, flat area of low land?",
+      "question": "What do we call a hole that suddenly opens when the ground collapses?",
       "options": [
-        "A peak",
-        "A plain",
-        "A canyon",
-        "A cliff"
+        "A crater",
+        "A geyser",
+        "A cave",
+        "A sinkhole"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Geography",
-      "funFact": "Farmers love them because the flat land is good for crops.",
-      "ref": "geography-0637"
+      "funFact": "Sinkholes often form where rain slowly dissolves rock underground.",
+      "ref": "geography-0947"
     },
     {
-      "question": "Who wrote “The Lion, the Witch and the Wardrobe”?",
+      "question": "Which book would you use to find another word for “big”?",
       "options": [
-        "J.R.R. Tolkien",
-        "Philip Pullman",
-        "Roald Dahl",
-        "C.S. Lewis"
+        "An atlas",
+        "An encyclopedia",
+        "A thesaurus",
+        "A diary"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Words",
-      "funFact": "Four children step through a wardrobe into the snowy land of Narnia.",
-      "ref": "words-0159"
+      "funFact": "Its name comes from a Greek word meaning “treasury”.",
+      "ref": "words-0494"
     },
     {
-      "question": "For about how long should you wash your hands?",
+      "question": "What is the main chip that carries out a computer’s instructions called?",
       "options": [
-        "20 seconds",
-        "2 seconds",
-        "20 minutes",
-        "2 minutes"
+        "The keyboard",
+        "The router",
+        "The monitor",
+        "The processor"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Science",
-      "funFact": "Enough time to scrub away germs properly.",
-      "ref": "science-0913"
+      "funFact": "It is often called the “brain” of the computer.",
+      "ref": "science-0506"
     },
     {
-      "question": "What was the first American satellite, launched in 1958?",
+      "question": "In August 2026, which mainland European country saw a total solar eclipse?",
       "options": [
-        "Explorer 1",
-        "Telstar",
-        "Echo",
-        "Vanguard 1"
+        "Italy",
+        "Spain",
+        "Germany",
+        "France"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 2,
       "category": "Space",
-      "funFact": "It found the Van Allen radiation belts.",
-      "ref": "space-0653"
+      "funFact": "The Moon’s shadow crossed Greenland, Iceland and Spain as the Sun hung low.",
+      "ref": "space-0956"
     },
     {
-      "question": "A circle has a radius of 7 cm. What is its diameter?",
+      "question": "Which of these is the smallest?",
       "options": [
-        "3.5 cm",
-        "21 cm",
-        "49 cm",
-        "14 cm"
+        "0.3",
+        "0.38",
+        "0.045",
+        "0.4"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Maths",
-      "funFact": "The diameter is twice the radius: 2 × 7 = 14 cm.",
-      "ref": "maths-0052"
+      "funFact": "0.045 is under five hundredths; the others are 0.3 or more.",
+      "ref": "maths-0164"
     },
     {
-      "question": "Which Japanese dish is made of seafood and vegetables deep-fried in light batter?",
+      "question": "Which architect designed the Guggenheim Museum in Bilbao?",
       "options": [
-        "Miso",
-        "Teriyaki",
-        "Sashimi",
-        "Tempura"
+        "Renzo Piano",
+        "Norman Foster",
+        "Frank Gehry",
+        "Zaha Hadid"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "It is often dipped in a light sauce.",
-      "ref": "general-0853"
+      "funFact": "Its curves are covered in shiny titanium.",
+      "ref": "general-0441"
     },
     {
-      "question": "Which animals are the hippopotamus’s closest living relatives?",
+      "question": "Which thin layer under a tree’s bark makes new wood each year?",
       "options": [
-        "Elephants",
-        "Whales",
-        "Rhinos",
-        "Pigs"
+        "The heartwood",
+        "The cambium",
+        "The crown",
+        "The pith"
       ],
       "correctIndex": 1,
       "odds": 3,
       "category": "Nature",
-      "funFact": "Hippos and whales shared an ancestor over 50 million years ago.",
-      "ref": "nature-0263"
+      "funFact": "Its yearly growth forms each ring.",
+      "ref": "nature-0955"
     },
     {
-      "question": "Which British explorer named Africa’s largest lake after the queen in 1858?",
+      "question": "Which Chinese dynasty, ruling from 618 to 907, is seen as a golden age of poetry?",
       "options": [
-        "Richard Burton",
-        "Henry Stanley",
-        "Mungo Park",
-        "John Hanning Speke"
+        "The Shang",
+        "The Tang",
+        "The Zhou",
+        "The Song"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 3,
       "category": "History",
-      "funFact": "He believed, rightly, that it was a source of the Nile.",
-      "ref": "history-1086"
+      "funFact": "Its capital, Chang’an, was one of the biggest cities in the world.",
+      "ref": "history-0687"
     }
   ]
 }
