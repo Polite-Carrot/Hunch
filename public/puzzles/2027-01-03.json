@@ -3,116 +3,116 @@
   "number": 32,
   "questions": [
     {
-      "question": "What do we call a huge, slow-moving river of ice?",
+      "question": "Which country’s people are nicknamed “Kiwis”?",
       "options": [
-        "A delta",
-        "A lagoon",
-        "A glacier",
-        "A geyser"
-      ],
-      "correctIndex": 2,
-      "odds": 1,
-      "category": "Geography",
-      "funFact": "Glaciers creep along so slowly you can’t see them move, but they carve out whole valleys.",
-      "ref": "geography-0112"
-    },
-    {
-      "question": "How does a 3D printer make an object?",
-      "options": [
-        "By cutting it with scissors",
-        "By building it up in layers",
-        "By melting it in a mould",
-        "By carving a solid block"
-      ],
-      "correctIndex": 1,
-      "odds": 1,
-      "category": "Science",
-      "funFact": "Plastic is laid down thin layer by thin layer.",
-      "ref": "science-0606"
-    },
-    {
-      "question": "What did the ancient Greeks call their independent city-states?",
-      "options": [
-        "Legions",
-        "Poleis",
-        "Ziggurats",
-        "Provinces"
-      ],
-      "correctIndex": 1,
-      "odds": 1,
-      "category": "History",
-      "funFact": "Each had its own laws and army.",
-      "ref": "history-0747"
-    },
-    {
-      "question": "Which astronomer, who wore a metal nose, charted stars before telescopes?",
-      "options": [
-        "Johannes Kepler",
-        "Nicolaus Copernicus",
-        "Tycho Brahe",
-        "Edmond Halley"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "Space",
-      "funFact": "He lost part of his nose in a duel and wore a replacement.",
-      "ref": "space-0349"
-    },
-    {
-      "question": "In rugby union, what is the tight huddle where forwards push against each other?",
-      "options": [
-        "A lineout",
-        "A scrum",
-        "A maul",
-        "A ruck"
-      ],
-      "correctIndex": 1,
-      "odds": 2,
-      "category": "General knowledge",
-      "funFact": "It is used to restart play after a minor mistake.",
-      "ref": "general-0547"
-    },
-    {
-      "question": "Which African bird is famous for weaving hanging nests from grass?",
-      "options": [
-        "A shoebill",
-        "A weaver bird",
-        "A secretary bird",
-        "A hornbill"
-      ],
-      "correctIndex": 1,
-      "odds": 2,
-      "category": "Nature",
-      "funFact": "Males weave several nests to impress a mate.",
-      "ref": "nature-0615"
-    },
-    {
-      "question": "The leotard is named after a Frenchman who was what?",
-      "options": [
-        "A gymnastics coach",
-        "A fashion designer",
-        "A ballet dancer",
-        "A trapeze artist"
+        "Ireland",
+        "Australia",
+        "Canada",
+        "New Zealand"
       ],
       "correctIndex": 3,
-      "odds": 3,
-      "category": "Words",
-      "funFact": "Jules Léotard inspired the song “The Daring Young Man on the Flying Trapeze”.",
-      "ref": "words-1041"
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The nickname comes from the country’s flightless bird.",
+      "ref": "geography-0421"
     },
     {
-      "question": "What does “DNA” stand for?",
+      "question": "What is the program you use to look at web pages called?",
       "options": [
-        "Deoxyribonucleic acid",
-        "Dynamic nuclear atom",
-        "Double nitrogen acid",
-        "Dinitro ammonia"
+        "A browser",
+        "A printer",
+        "A battery",
+        "A router"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "It fetches pages from all over the world.",
+      "ref": "science-0809"
+    },
+    {
+      "question": "In which modern country did the Aztecs live?",
+      "options": [
+        "Mexico",
+        "Egypt",
+        "Peru",
+        "Brazil"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "History",
+      "funFact": "The Aztec capital stood where Mexico City is today.",
+      "ref": "history-0129"
+    },
+    {
+      "question": "Which star cluster is also called the Seven Sisters?",
+      "options": [
+        "The Southern Cross",
+        "The Pleiades",
+        "The Plough",
+        "The Hyades"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "In Greek myth the Pleiades were seven sisters, daughters of Atlas.",
+      "ref": "space-0282"
+    },
+    {
+      "question": "What are the black, chewy liquorice sweets from a Yorkshire town called?",
+      "options": [
+        "Jelly babies",
+        "Dolly mixtures",
+        "Wine gums",
+        "Pontefract cakes"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "They were first made in the town of Pontefract.",
+      "ref": "general-0352"
+    },
+    {
+      "question": "What is 7 + 4 × 6?",
+      "options": [
+        "21",
+        "33",
+        "31",
+        "41"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 4 × 6 = 24, then add 7 to get 31.",
+      "ref": "g:order:50019"
+    },
+    {
+      "question": "Grasshoppers and crickets belong to which insect order?",
+      "options": [
+        "Diptera",
+        "Hymenoptera",
+        "Orthoptera",
+        "Hemiptera"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "The name means “straight wings”.",
+      "ref": "nature-0742"
+    },
+    {
+      "question": "Who coined the word “cyberspace” in a 1982 short story?",
+      "options": [
+        "William Gibson",
+        "Philip K. Dick",
+        "Arthur C. Clarke",
+        "Isaac Asimov"
       ],
       "correctIndex": 0,
       "odds": 3,
-      "category": "Science",
-      "funFact": "It is a very long molecule found in nearly every cell.",
-      "ref": "science-0759"
+      "category": "Words",
+      "funFact": "The story was “Burning Chrome”; his novel “Neuromancer” spread the word.",
+      "ref": "words-1040"
     }
   ]
 }

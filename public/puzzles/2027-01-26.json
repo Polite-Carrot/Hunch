@@ -3,116 +3,116 @@
   "number": 55,
   "questions": [
     {
-      "question": "Which vehicle with a siren takes poorly people to hospital?",
+      "question": "Which Disney character is a duck who wears a sailor shirt?",
       "options": [
-        "A taxi",
-        "An ambulance",
-        "A tractor",
-        "A bin lorry"
+        "Daffy Duck",
+        "Goofy",
+        "Pluto",
+        "Donald Duck"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "The word “AMBULANCE” is often written backwards so drivers can read it in mirrors.",
-      "ref": "general-0237"
+      "funFact": "He is famous for his grumbly, squawky voice.",
+      "ref": "general-0817"
     },
     {
-      "question": "Koalas are not bears. What kind of mammals are they?",
+      "question": "Which tiny, tough pony breed comes from islands north of Scotland?",
       "options": [
-        "Marsupials",
-        "Monotremes",
-        "Primates",
-        "Rodents"
+        "The Arab",
+        "The Shire",
+        "The Shetland pony",
+        "The Welsh pony"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Baby koalas finish growing in their mother’s pouch.",
-      "ref": "nature-0491"
+      "funFact": "Shetlands grow thick coats against the windy island weather.",
+      "ref": "nature-1001"
     },
     {
-      "question": "In which ocean does the island country of Iceland lie?",
+      "question": "What do we call the flat land beside a river that floods when it overflows?",
       "options": [
-        "The Pacific",
-        "The Indian",
-        "The Atlantic",
-        "The Southern"
+        "A plateau",
+        "A delta",
+        "A floodplain",
+        "A desert"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Geography",
-      "funFact": "It sits on a ridge that runs down the middle of that ocean.",
-      "ref": "geography-0546"
+      "funFact": "Floodplains have rich soil, which makes them good for farming.",
+      "ref": "geography-0948"
     },
     {
-      "question": "Which Moroccan traveller spent about 30 years journeying through Africa and Asia in the 1300s?",
+      "question": "Who was the first person to walk on the Moon?",
       "options": [
-        "Mansa Musa",
-        "Zheng He",
-        "Ibn Battuta",
-        "Marco Polo"
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Michael Collins"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 2,
       "category": "History",
-      "funFact": "He dictated his travel stories after returning home.",
-      "ref": "history-0557"
+      "funFact": "Neil Armstrong stepped onto the Moon in 1969. Buzz Aldrin followed him minutes later.",
+      "ref": "history-0002"
     },
     {
-      "question": "What type of star is the Sun?",
+      "question": "What is the area of a triangle with a base of 10 cm and a height of 6 cm?",
       "options": [
-        "A white dwarf",
-        "A red giant",
-        "A yellow dwarf",
-        "A blue supergiant"
+        "60 cm²",
+        "16 cm²",
+        "32 cm²",
+        "30 cm²"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Area = ½ × base × height = ½ × 10 × 6 = 30 cm².",
+      "ref": "maths-0100"
+    },
+    {
+      "question": "What are the biggest tides, at new and full moon, called?",
+      "options": [
+        "Spring tides",
+        "Tidal waves",
+        "Summer tides",
+        "Neap tides"
+      ],
+      "correctIndex": 0,
       "odds": 2,
       "category": "Space",
-      "funFact": "The Sun is a fairly ordinary middle-aged yellow dwarf star.",
-      "ref": "space-0210"
+      "funFact": "The Sun and Moon line up and pull together.",
+      "ref": "space-0355"
     },
     {
-      "question": "Who is the arch-enemy of the detective Sherlock Holmes?",
+      "question": "Who published “Tales of Mother Goose” in 1697?",
       "options": [
-        "Colonel Moran",
-        "Irene Adler",
-        "Professor Moriarty",
-        "Mycroft Holmes"
+        "Jacob Grimm",
+        "Hans Christian Andersen",
+        "Jean de La Fontaine",
+        "Charles Perrault"
       ],
-      "correctIndex": 2,
-      "odds": 2,
+      "correctIndex": 3,
+      "odds": 3,
       "category": "Words",
-      "funFact": "They tumble together into the Reichenbach Falls.",
-      "ref": "words-0509"
+      "funFact": "The French collection includes “Bluebeard” and “Little Red Riding Hood”.",
+      "ref": "words-1053"
     },
     {
-      "question": "Which non-metal element is a liquid at room temperature?",
+      "question": "Which element has the symbol W?",
       "options": [
         "Sulfur",
-        "Iodine",
-        "Chlorine",
-        "Bromine"
+        "Lithium",
+        "Silicon",
+        "Tungsten"
       ],
       "correctIndex": 3,
       "odds": 3,
       "category": "Science",
-      "funFact": "It’s a dark red-brown liquid with a nasty smell.",
-      "ref": "science-0346"
-    },
-    {
-      "question": "“Quercus” is the scientific name for which group of trees?",
-      "options": [
-        "Pines",
-        "Willows",
-        "Oaks",
-        "Maples"
-      ],
-      "correctIndex": 2,
-      "odds": 3,
-      "category": "Nature",
-      "funFact": "There are hundreds of kinds of oak around the world.",
-      "ref": "nature-0183"
+      "funFact": "W is the symbol for tungsten. It comes from “wolfram”, its old Latin name.",
+      "ref": "elr-tungsten"
     }
   ]
 }

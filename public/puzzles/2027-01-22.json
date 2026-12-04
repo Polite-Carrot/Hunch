@@ -3,88 +3,102 @@
   "number": 51,
   "questions": [
     {
-      "question": "Which country’s people are nicknamed “Kiwis”?",
+      "question": "Which continent is Peru in?",
       "options": [
-        "Ireland",
-        "Australia",
-        "Canada",
-        "New Zealand"
+        "Europe",
+        "Asia",
+        "Africa",
+        "South America"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "Geography",
-      "funFact": "The nickname comes from the country’s flightless bird.",
-      "ref": "geography-0421"
+      "funFact": "It is on the Pacific side of the continent.",
+      "ref": "geography-0639"
     },
     {
-      "question": "What is the main chip that carries out a computer’s instructions called?",
+      "question": "What are the white streaks left behind high-flying jets called?",
       "options": [
-        "The keyboard",
-        "The router",
-        "The monitor",
-        "The processor"
+        "Rainbows",
+        "Shadows",
+        "Vapour trails",
+        "Echoes"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "It is often called the “brain” of the computer.",
-      "ref": "science-0506"
+      "funFact": "Engine exhaust turns to ice crystals in the cold air.",
+      "ref": "science-0815"
     },
     {
-      "question": "Which is the only big cat that lives in social groups?",
+      "question": "Which small Australian marsupial looks as though it is always smiling?",
       "options": [
-        "Leopard",
-        "Jaguar",
-        "Lion",
-        "Tiger"
+        "The bilby",
+        "The numbat",
+        "The quokka",
+        "The wombat"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Related females often stay together for life.",
-      "ref": "nature-0695"
+      "funFact": "Its curved mouth makes it a popular selfie star.",
+      "ref": "nature-0887"
     },
     {
-      "question": "Who showed in 1628 that blood circulates around the body?",
+      "question": "Three numbers in a row (like 7, 8, 9) add up to 45. What is the largest?",
       "options": [
-        "William Harvey",
-        "Andreas Vesalius",
-        "Galen",
-        "Hippocrates"
+        "17",
+        "16",
+        "15",
+        "14"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 2,
-      "category": "History",
-      "funFact": "His book on the heart’s pumping upset many old ideas.",
-      "ref": "history-0374"
+      "category": "Maths",
+      "funFact": "The middle one is 45 ÷ 3 = 15, so they are 14, 15, 16.",
+      "ref": "maths-0169"
     },
     {
-      "question": "Which planet is often called the Morning Star?",
+      "question": "In which German city were Nazi leaders tried after World War II?",
       "options": [
-        "Venus",
-        "Saturn",
-        "Jupiter",
-        "Mars"
-      ],
-      "correctIndex": 0,
-      "odds": 2,
-      "category": "Space",
-      "funFact": "Venus shines brilliantly near the horizon before sunrise, so it earned this nickname.",
-      "ref": "space-0196"
-    },
-    {
-      "question": "Who wrote “The Wind in the Willows”?",
-      "options": [
-        "Lewis Carroll",
-        "A.A. Milne",
-        "J.M. Barrie",
-        "Kenneth Grahame"
+        "Munich",
+        "Hamburg",
+        "Berlin",
+        "Nuremberg"
       ],
       "correctIndex": 3,
       "odds": 2,
+      "category": "History",
+      "funFact": "Judges from four Allied nations sat on the court.",
+      "ref": "history-0869"
+    },
+    {
+      "question": "Roughly how long does daylight last at one spot on the Moon?",
+      "options": [
+        "About 24 hours",
+        "About 12 hours",
+        "About two weeks",
+        "About a year"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The Moon turns very slowly, so its days are long.",
+      "ref": "space-0754"
+    },
+    {
+      "question": "What is a “retronym”, such as “acoustic guitar”?",
+      "options": [
+        "A word from a person’s name",
+        "A name to tell old from new",
+        "A word spelt backwards",
+        "A rude nickname"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
       "category": "Words",
-      "funFact": "Kenneth Grahame first told stories of Mole, Ratty and Toad to his young son.",
-      "ref": "words-0241"
+      "funFact": "It was needed once electric versions came along.",
+      "ref": "words-0670"
     },
     {
       "question": "What is a chesterfield?",
@@ -99,20 +113,6 @@
       "category": "General knowledge",
       "funFact": "Its arms and back are the same height.",
       "ref": "general-0577"
-    },
-    {
-      "question": "Which type of low, flat, grey cloud often covers the whole sky like a blanket?",
-      "options": [
-        "Cumulus",
-        "Cirrus",
-        "Altocumulus",
-        "Stratus"
-      ],
-      "correctIndex": 3,
-      "odds": 3,
-      "category": "Science",
-      "funFact": "Its name comes from the Latin for “layer”.",
-      "ref": "science-0556"
     }
   ]
 }

@@ -3,116 +3,116 @@
   "number": 17,
   "questions": [
     {
-      "question": "What do we call a bridge that carries a canal or water pipe across a valley?",
+      "question": "In which country is Mount Fuji?",
       "options": [
-        "A drawbridge",
-        "A viaduct",
-        "An aqueduct",
-        "A causeway"
+        "Nepal",
+        "Japan",
+        "China",
+        "India"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Snowy Mount Fuji is Japan’s tallest mountain – and a volcano!",
+      "ref": "geography-0193"
+    },
+    {
+      "question": "What word describes something that will not dissolve in water, like sand?",
+      "options": [
+        "Transparent",
+        "Soluble",
+        "Insoluble",
+        "Liquid"
       ],
       "correctIndex": 2,
       "odds": 1,
-      "category": "Geography",
-      "funFact": "The Romans built many, some still standing.",
-      "ref": "geography-0824"
-    },
-    {
-      "question": "What does yeast feed on to make bread dough rise?",
-      "options": [
-        "Salt",
-        "Pepper",
-        "Oil",
-        "Sugar"
-      ],
-      "correctIndex": 3,
-      "odds": 1,
       "category": "Science",
-      "funFact": "It gives off gas bubbles that puff up the dough.",
-      "ref": "science-0309"
+      "funFact": "Stir sand into water and it just sinks to the bottom.",
+      "ref": "science-1020"
     },
     {
-      "question": "Which Russian spacecraft has been flying crews since 1967?",
+      "question": "What happened when an Apollo 15 astronaut dropped a hammer and a feather on the Moon?",
       "options": [
-        "Soyuz",
-        "Voskhod",
-        "Apollo",
-        "Vostok"
+        "They landed together",
+        "The hammer bounced",
+        "The feather floated away",
+        "The feather landed first"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "Space",
-      "funFact": "Its name is the Russian word for “union”.",
-      "ref": "space-0730"
+      "funFact": "With no air to slow it, the feather fell as fast as the hammer.",
+      "ref": "space-0417"
     },
     {
-      "question": "Who was the first Tudor king of England?",
+      "question": "Which is better value: 500 g for £1.20 or 750 g for £1.65?",
       "options": [
-        "Henry VII",
-        "Henry VIII",
-        "Richard III",
-        "Edward VI"
+        "Cannot tell",
+        "They are the same",
+        "500 g for £1.20",
+        "750 g for £1.65"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Per 100 g: 24p for the first, 22p for the second.",
+      "ref": "maths-0168"
+    },
+    {
+      "question": "Which Elizabethan courtier sponsored the “lost colony” of Roanoke?",
+      "options": [
+        "Sir Francis Walsingham",
+        "Sir John Hawkins",
+        "Sir Philip Sidney",
+        "Sir Walter Raleigh"
+      ],
+      "correctIndex": 3,
       "odds": 2,
       "category": "History",
-      "funFact": "Henry VII won the crown at the Battle of Bosworth in 1485.",
-      "ref": "history-0141"
+      "funFact": "Its settlers vanished, leaving only the word “Croatoan” carved on a post.",
+      "ref": "history-0666"
     },
     {
-      "question": "In basketball, how many points is a shot from beyond the arc worth?",
+      "question": "What is the currency of Switzerland?",
       "options": [
-        "5",
-        "2",
-        "4",
-        "3"
+        "The krone",
+        "The euro",
+        "The pound",
+        "The Swiss franc"
       ],
       "correctIndex": 3,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "The arc is called the three-point line.",
-      "ref": "general-0283"
+      "funFact": "Switzerland kept its own franc instead of joining the euro.",
+      "ref": "general-0203"
     },
     {
-      "question": "What do we call tropical trees that grow in salty coastal water on tangled roots?",
+      "question": "Which thin layer under a tree’s bark makes new wood each year?",
       "options": [
-        "Willows",
-        "Mangroves",
-        "Palms",
-        "Baobabs"
+        "The heartwood",
+        "The cambium",
+        "The crown",
+        "The pith"
       ],
       "correctIndex": 1,
-      "odds": 2,
+      "odds": 3,
       "category": "Nature",
-      "funFact": "Their roots shelter young fish.",
-      "ref": "nature-0625"
+      "funFact": "Its yearly growth forms each ring.",
+      "ref": "nature-0955"
     },
     {
-      "question": "Which Cyclops, son of Poseidon, is tricked by a man calling himself “Nobody”?",
+      "question": "What does the Latin phrase “ipso facto” mean?",
       "options": [
-        "Argus",
-        "Polyphemus",
-        "Talos",
-        "Typhon"
+        "By that very fact",
+        "As a favour",
+        "In good faith",
+        "For its own sake"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "odds": 3,
       "category": "Words",
-      "funFact": "He shouted that “Nobody” was hurting him, so no one came to help.",
-      "ref": "words-1058"
-    },
-    {
-      "question": "What is the change in a siren’s pitch as it passes you called?",
-      "options": [
-        "The Coriolis effect",
-        "The greenhouse effect",
-        "The Doppler effect",
-        "The domino effect"
-      ],
-      "correctIndex": 2,
-      "odds": 3,
-      "category": "Science",
-      "funFact": "Sound waves bunch up as the siren comes closer and stretch as it leaves.",
-      "ref": "science-0200"
+      "funFact": "It states that something follows directly from a fact.",
+      "ref": "words-0963"
     }
   ]
 }

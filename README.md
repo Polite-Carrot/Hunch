@@ -145,7 +145,7 @@ Pages serves files with a 10-minute cache. That's fine here, because the service
 
 ## Levels
 
-Alongside the daily puzzle there are **level packs**: Geography, Science, Space, Nature, History, Words and General Knowledge, with 10 levels each.
+Alongside the daily puzzle there are **level packs**: Geography, Science, Space, Nature, History, Words, General Knowledge and Maths, with 10 levels each. Maths uses only hard and extra-hard questions, so every Maths level pays 2/1 or 3/1.
 
 - **Rules:** a level plays exactly like the daily (100 chips, 8 questions, same stakes and hedging), and levels get harder through a pack.
 - **Stars:** finish without going bust for ★, reach 200 chips for ★★, 400 for ★★★. The best score per level is kept (`levels.v1` in storage).
@@ -165,12 +165,13 @@ npm run content
 - **Stable:** existing levels and day files are never changed, so players' stars and past answer pages stay valid.
 - **No repeats:** no fact is used twice across all levels and days, including the hand-written early days.
 - **Odds:** bank difficulties map to odds as easy/normal → Evens, hard → 2/1, extra hard → 3/1.
-- **Mix:** levels blend from mostly easy (level 1) to mostly hard (level 10). A daily puzzle is easy, normal ×2, hard ×3, extra hard ×2 across 7 categories.
+- **Mix:** levels blend from mostly easy (level 1) to mostly hard (level 10). A daily puzzle is easy, normal ×2, hard ×3, extra hard ×2 across 8 categories, with maths always in one of the hard or extra-hard slots.
+- **Maths:** easy and normal maths is binned. What's used is the bank's hand-written hard and extra-hard maths, plus the harder generators (`MATHS_GENERATORS`: BODMAS traps, two-digit multiplication, cubes, powers of 2, primes, brackets, Roman-numeral years). Generated sums are worked out, so they can't be wrong. About one maths question in three is generated, which means maths never runs out.
 - **Settings:** to add a pack or grow one, edit `PACKS` in `scripts/build-content.mjs` and run the command again.
 
 The monthly refresh is now `npm run content`, then commit.
 
-The original hand-written puzzles for 5–16 December were replaced before anyone played them. They're kept in `content/handwritten/` (96 questions, including Sport and UK culture, which the bank doesn't cover) for a future pack. 3 and 4 December keep their hand-written questions because they'd already been played. The service worker's puzzle cache was bumped to `hunch-puzzles-v2` so devices drop the old December copy.
+The original hand-written puzzles for 5–16 December were replaced before anyone played them. They're kept in `content/handwritten/` (96 questions, including Sport and UK culture, which the bank doesn't cover) for a future pack. 3 and 4 December keep their hand-written questions because they'd already been played. The service worker's puzzle cache name (now `hunch-puzzles-v3`) is bumped whenever unplayed puzzles are re-dealt, so devices drop the old copy.
 
 ## SEO & sharing
 

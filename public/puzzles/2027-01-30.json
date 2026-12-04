@@ -3,88 +3,102 @@
   "number": 59,
   "questions": [
     {
-      "question": "Before sugar was common, what did ancient Egyptians and Romans use to sweeten food?",
+      "question": "The Great Sphinx of Giza has a lion’s body and whose head?",
       "options": [
-        "Treacle",
-        "Maple syrup",
-        "Jam",
-        "Honey"
+        "A person’s",
+        "A bird’s",
+        "A cat’s",
+        "A dog’s"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "odds": 1,
       "category": "History",
-      "funFact": "It was collected from wild nests and later from kept hives.",
-      "ref": "history-0612"
+      "funFact": "The Sphinx has a lion’s body and a human head, probably a pharaoh’s.",
+      "ref": "history-0178"
     },
     {
-      "question": "Which plant, kissed under at Christmas, grows on trees as a parasite?",
+      "question": "Which shaggy, long-haired ox lives high in the Himalayas?",
       "options": [
-        "Mistletoe",
-        "Holly",
-        "Ivy",
-        "Moss"
+        "The yak",
+        "The bison",
+        "The zebu",
+        "The llama"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Its white berries are poisonous to us.",
-      "ref": "nature-0402"
+      "funFact": "Its thick coat and big lungs suit thin, cold mountain air.",
+      "ref": "nature-0888"
     },
     {
-      "question": "What does the suffix “-er” often show, as in “teacher”?",
+      "question": "Who wrote the “Diary of a Wimpy Kid” books?",
       "options": [
-        "The past",
-        "A question",
-        "A person who does it",
-        "More than one"
+        "David Walliams",
+        "Jacqueline Wilson",
+        "Jeff Kinney",
+        "Rick Riordan"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Words",
-      "funFact": "A baker bakes and a singer sings.",
-      "ref": "words-0910"
+      "funFact": "Greg Heffley is his hero.",
+      "ref": "words-0388"
     },
     {
-      "question": "Which planet is an “ice giant” along with Neptune?",
+      "question": "A £80 coat has 25% off, then a further £10 off. What is the final price?",
       "options": [
-        "Saturn",
-        "Uranus",
-        "Mars",
-        "Jupiter"
+        "£45",
+        "£50",
+        "£55",
+        "£70"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "25% of £80 = £20, so £60; then £10 off = £50.",
+      "ref": "maths-0157"
+    },
+    {
+      "question": "Who became China’s first astronaut in space, in 2003?",
+      "options": [
+        "Jing Haipeng",
+        "Yang Liwei",
+        "Liu Yang",
+        "Zhai Zhigang"
       ],
       "correctIndex": 1,
       "odds": 2,
       "category": "Space",
-      "funFact": "Ice giants contain lots of water, ammonia and methane ices.",
-      "ref": "space-0283"
+      "funFact": "Chinese astronauts are called taikonauts.",
+      "ref": "space-0549"
     },
     {
-      "question": "Which science studies how living things and their surroundings affect each other?",
+      "question": "In physics, what do you get by multiplying mass by velocity?",
       "options": [
-        "Ecology",
-        "Anatomy",
-        "Astronomy",
-        "Geology"
+        "Pressure",
+        "Density",
+        "Power",
+        "Momentum"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 2,
       "category": "Science",
-      "funFact": "Ecologists study food webs, habitats and how nature fits together.",
-      "ref": "science-0365"
+      "funFact": "A heavy lorry moving fast has huge momentum.",
+      "ref": "science-1041"
     },
     {
-      "question": "What is the capital of Finland?",
+      "question": "Which US state is nicknamed the “Land of 10,000 Lakes”?",
       "options": [
-        "Helsinki",
-        "Turku",
-        "Oulu",
-        "Tampere"
+        "Minnesota",
+        "Michigan",
+        "Wisconsin",
+        "Maine"
       ],
       "correctIndex": 0,
-      "odds": 2,
+      "odds": 3,
       "category": "Geography",
-      "funFact": "Helsinki is the capital of Finland. Tampere is another city there.",
-      "ref": "cap-finland"
+      "funFact": "It really has more than 11,000 of them.",
+      "ref": "geography-0610"
     },
     {
       "question": "What does a horologist make and repair?",
@@ -99,20 +113,6 @@
       "category": "General knowledge",
       "funFact": "Its name comes from the Greek for “hour”.",
       "ref": "general-0477"
-    },
-    {
-      "question": "Which dinosaur had a tall sail on its back?",
-      "options": [
-        "Diplodocus",
-        "Spinosaurus",
-        "Iguanodon",
-        "Allosaurus"
-      ],
-      "correctIndex": 1,
-      "odds": 3,
-      "category": "Nature",
-      "funFact": "Spinosaurus probably spent much of its time hunting fish.",
-      "ref": "nature-0274"
     }
   ]
 }

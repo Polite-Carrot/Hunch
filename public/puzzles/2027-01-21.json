@@ -3,116 +3,116 @@
   "number": 50,
   "questions": [
     {
-      "question": "What is the tallest mountain in the world?",
+      "question": "What do we call a deep hole dug in the ground to reach water?",
       "options": [
-        "Kilimanjaro",
-        "K2",
-        "Mount Everest",
-        "Mont Blanc"
+        "A well",
+        "A dam",
+        "A harbour",
+        "A canal"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Geography",
-      "funFact": "Mount Everest, on the border of Nepal and China, is 8,849 metres above sea level.",
-      "ref": "geography-0107"
+      "funFact": "People once hauled up buckets on a rope to use it.",
+      "ref": "geography-0808"
     },
     {
-      "question": "A playground swing going back and forth works like which object?",
+      "question": "Which inventor is famous for making a practical light bulb?",
       "options": [
-        "A spring",
-        "A lever",
-        "A pendulum",
-        "A pulley"
+        "Thomas Edison",
+        "Isaac Newton",
+        "Alexander Graham Bell",
+        "Charles Darwin"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Edison’s long-lasting bulb of 1879 helped light up homes.",
+      "ref": "science-0164"
+    },
+    {
+      "question": "Which word completes “___ going to the park this afternoon”?",
+      "options": [
+        "There",
+        "Their",
+        "They’re",
+        "Theyre"
       ],
       "correctIndex": 2,
       "odds": 1,
-      "category": "Science",
-      "funFact": "A pendulum is a weight swinging to and fro from a fixed point.",
-      "ref": "science-1003"
-    },
-    {
-      "question": "Complete the saying: “The grass is always greener on the other ___”.",
-      "options": [
-        "Farm",
-        "Side",
-        "Road",
-        "Hill"
-      ],
-      "correctIndex": 1,
-      "odds": 1,
       "category": "Words",
-      "funFact": "Other people’s lives can seem better than yours.",
-      "ref": "words-0810"
+      "funFact": "It is a short way of writing “they are”.",
+      "ref": "words-0596"
     },
     {
-      "question": "Which shaggy Arctic grazer forms a ring to guard its young from wolves?",
+      "question": "Which Antarctic seal hunts penguins?",
       "options": [
-        "The musk ox",
-        "The yak",
-        "The bison",
-        "The reindeer"
+        "The leopard seal",
+        "The harp seal",
+        "The elephant seal",
+        "The crabeater seal"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "Nature",
-      "funFact": "Its coat reaches almost to the ground.",
-      "ref": "nature-0621"
+      "funFact": "Its spotted coat gives it its name.",
+      "ref": "nature-0933"
     },
     {
-      "question": "In January 2024, which country became the fifth to soft-land on the Moon?",
+      "question": "What type of star is the Sun?",
       "options": [
-        "Israel",
-        "Japan",
-        "Germany",
-        "South Korea"
+        "A white dwarf",
+        "A red giant",
+        "A yellow dwarf",
+        "A blue supergiant"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Space",
-      "funFact": "Its SLIM lander, nicknamed the “Moon Sniper”, came down on its nose.",
-      "ref": "space-1054"
+      "funFact": "The Sun is a fairly ordinary middle-aged yellow dwarf star.",
+      "ref": "space-0210"
     },
     {
-      "question": "What are the black, chewy liquorice sweets from a Yorkshire town called?",
+      "question": "How many murder weapons are in a classic game of Cluedo?",
       "options": [
-        "Jelly babies",
-        "Dolly mixtures",
-        "Wine gums",
-        "Pontefract cakes"
+        "5",
+        "9",
+        "6",
+        "7"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "They were first made in the town of Pontefract.",
-      "ref": "general-0352"
+      "funFact": "The set includes a dagger and a rope.",
+      "ref": "general-0560"
     },
     {
-      "question": "Which Chinese dynasty, ruling from 618 to 907, is seen as a golden age of poetry?",
+      "question": "What was the failed 1961 US-backed invasion of Cuba known as?",
       "options": [
-        "The Shang",
-        "The Tang",
-        "The Zhou",
-        "The Song"
+        "The Bay of Pigs",
+        "The Berlin Airlift",
+        "The Suez Crisis",
+        "The Tet Offensive"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "odds": 3,
       "category": "History",
-      "funFact": "Its capital, Chang’an, was one of the biggest cities in the world.",
-      "ref": "history-0687"
+      "funFact": "Cuban forces defeated the invaders within about three days.",
+      "ref": "history-0980"
     },
     {
-      "question": "Which nerve carries signals from the eye to the brain?",
+      "question": "£60 is shared in the ratio 2 : 3 : 7. How much is the biggest share?",
       "options": [
-        "The auditory nerve",
-        "The vagus nerve",
-        "The sciatic nerve",
-        "The optic nerve"
+        "£25",
+        "£30",
+        "£42",
+        "£35"
       ],
       "correctIndex": 3,
       "odds": 3,
-      "category": "Science",
-      "funFact": "Where it leaves the eye there are no light sensors, so you have a blind spot.",
-      "ref": "science-0560"
+      "category": "Maths",
+      "funFact": "2 + 3 + 7 = 12 parts; £60 ÷ 12 = £5; 7 × £5 = £35.",
+      "ref": "maths-0175"
     }
   ]
 }

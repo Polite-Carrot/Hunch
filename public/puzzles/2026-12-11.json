@@ -3,116 +3,116 @@
   "number": 9,
   "questions": [
     {
-      "question": "The Great Sphinx of Giza has a lion’s body and whose head?",
+      "question": "What was the biggest room in a medieval castle, used for feasts, called?",
       "options": [
-        "A person’s",
-        "A bird’s",
-        "A cat’s",
-        "A dog’s"
+        "The great hall",
+        "The chapel",
+        "The armoury",
+        "The dungeon"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "History",
-      "funFact": "The Sphinx has a lion’s body and a human head, probably a pharaoh’s.",
-      "ref": "history-0178"
+      "funFact": "Lords, knights and servants often ate there together.",
+      "ref": "history-0807"
     },
     {
-      "question": "Which astronomer presented the 1980 TV series “Cosmos”?",
+      "question": "What is an astronaut from Russia often called?",
       "options": [
-        "Carl Sagan",
-        "Stephen Hawking",
-        "Patrick Moore",
-        "Neil Armstrong"
+        "A taikonaut",
+        "A cosmonaut",
+        "An aeronaut",
+        "An argonaut"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 1,
       "category": "Space",
-      "funFact": "His series made space a hit with viewers around the world.",
-      "ref": "space-0328"
+      "funFact": "Russian space travellers are called cosmonauts, from “cosmos”, meaning the universe.",
+      "ref": "space-0176"
     },
     {
-      "question": "Which tiny, tough pony breed comes from islands north of Scotland?",
+      "question": "How many humps does a Bactrian camel have?",
       "options": [
-        "The Arab",
-        "The Shire",
-        "The Shetland pony",
-        "The Welsh pony"
+        "4",
+        "1",
+        "3",
+        "2"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Shetlands grow thick coats against the windy island weather.",
-      "ref": "nature-1001"
+      "funFact": "It comes from the cold deserts of Central Asia.",
+      "ref": "nature-0590"
     },
     {
-      "question": "Which vitamin does your skin make in sunlight?",
+      "question": "A rectangle has an area of 48 cm² and is 8 cm long. What is its perimeter?",
       "options": [
-        "Vitamin C",
-        "Vitamin A",
-        "Vitamin K",
-        "Vitamin D"
+        "14 cm",
+        "56 cm",
+        "24 cm",
+        "28 cm"
       ],
       "correctIndex": 3,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Width = 48 ÷ 8 = 6; perimeter = 2 × (8 + 6) = 28 cm.",
+      "ref": "maths-0170"
+    },
+    {
+      "question": "What does “LAN” stand for in computer networks?",
+      "options": [
+        "Linked Active Nodes",
+        "Local Area Network",
+        "Long Antenna Net",
+        "Large Access Node"
+      ],
+      "correctIndex": 1,
       "odds": 2,
       "category": "Science",
-      "funFact": "Vitamin D helps your body use calcium to build strong bones.",
-      "ref": "science-0189"
+      "funFact": "A school or office often has one.",
+      "ref": "science-0846"
     },
     {
-      "question": "How many murder weapons are in a classic game of Cluedo?",
+      "question": "How many strings does a concert harp usually have?",
       "options": [
-        "5",
-        "9",
-        "6",
-        "7"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "General knowledge",
-      "funFact": "The set includes a dagger and a rope.",
-      "ref": "general-0560"
-    },
-    {
-      "question": "In which English county is the famous Iron Bridge over the River Severn?",
-      "options": [
-        "Norfolk",
-        "Dorset",
-        "Cumbria",
-        "Shropshire"
+        "52",
+        "36",
+        "24",
+        "47"
       ],
       "correctIndex": 3,
       "odds": 2,
-      "category": "Geography",
-      "funFact": "It was the world’s first major bridge made of cast iron.",
-      "ref": "geography-0757"
+      "category": "General knowledge",
+      "funFact": "It also has seven pedals.",
+      "ref": "general-0353"
     },
     {
-      "question": "What is the name of Doctor Dolittle’s parrot?",
+      "question": "Which strait separates the US state of Florida from Cuba?",
       "options": [
-        "Jip",
-        "Gub-Gub",
-        "Dab-Dab",
-        "Polynesia"
+        "The Straits of Florida",
+        "The Yucatán Channel",
+        "The Bahama Banks",
+        "The Windward Passage"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "The warm Gulf Stream begins to flow through it.",
+      "ref": "geography-0797"
+    },
+    {
+      "question": "In poetry, what is a dactyl?",
+      "options": [
+        "Two stressed beats",
+        "A ten-syllable line",
+        "One unstressed, one stressed",
+        "One stressed, two unstressed"
       ],
       "correctIndex": 3,
       "odds": 3,
       "category": "Words",
-      "funFact": "She teaches him animal languages.",
-      "ref": "words-0845"
-    },
-    {
-      "question": "Which ESA telescope, launched in 2023, studies dark matter and dark energy?",
-      "options": [
-        "Cheops",
-        "Euclid",
-        "Gaia",
-        "Kepler"
-      ],
-      "correctIndex": 1,
-      "odds": 3,
-      "category": "Space",
-      "funFact": "It will map billions of galaxies across a third of the sky.",
-      "ref": "space-0880"
+      "funFact": "Its name comes from the Greek for “finger”.",
+      "ref": "words-0857"
     }
   ]
 }

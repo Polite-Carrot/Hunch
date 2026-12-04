@@ -3,116 +3,116 @@
   "number": 33,
   "questions": [
     {
-      "question": "What do we call a large, flat area of low land?",
+      "question": "What do we call a report telling us what the weather will be like?",
       "options": [
-        "A peak",
-        "A plain",
-        "A canyon",
-        "A cliff"
+        "A postcard",
+        "A forecast",
+        "A diary",
+        "A recipe"
       ],
       "correctIndex": 1,
       "odds": 1,
       "category": "Geography",
-      "funFact": "Farmers love them because the flat land is good for crops.",
-      "ref": "geography-0637"
+      "funFact": "Weather forecasters use satellites and computers to make predictions.",
+      "ref": "geography-0907"
     },
     {
-      "question": "What is the crusty white deposit that builds up in kettles in hard-water areas?",
+      "question": "Which soil drains water away fastest?",
       "options": [
-        "Mould",
-        "Ash",
-        "Frost",
-        "Limescale"
+        "Peat",
+        "Sandy soil",
+        "Mud",
+        "Clay soil"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 1,
       "category": "Science",
-      "funFact": "Heating hard water leaves minerals behind.",
-      "ref": "science-0720"
+      "funFact": "Its big grains leave large gaps for water to trickle through.",
+      "ref": "science-0909"
     },
     {
-      "question": "What is the height difference between high and low tide called?",
+      "question": "In David Bowie’s song “Space Oddity”, what is the astronaut called?",
       "options": [
-        "The neap",
-        "The tidal range",
-        "The tidal bore",
-        "The tide line"
+        "Major Tom",
+        "Sergeant Pepper",
+        "Captain Kirk",
+        "Colonel Dan"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Space",
-      "funFact": "It can be well over 10 metres in Britain’s Severn Estuary.",
-      "ref": "space-1043"
+      "funFact": "Ground Control keeps calling him.",
+      "ref": "space-0430"
     },
     {
-      "question": "Which insects are thought to be put off by a zebra’s stripes?",
+      "question": "What is a seedling’s first leaf, packed inside the seed, called?",
       "options": [
-        "Ants",
-        "Biting flies",
-        "Butterflies",
-        "Beetles"
-      ],
-      "correctIndex": 1,
-      "odds": 2,
-      "category": "Nature",
-      "funFact": "The stripes seem to confuse them as they try to land.",
-      "ref": "nature-0620"
-    },
-    {
-      "question": "Which crop’s failure caused the Great Famine in Ireland from 1845?",
-      "options": [
-        "Barley",
-        "Oats",
-        "Potatoes",
-        "Wheat"
+        "A petal",
+        "A stamen",
+        "A cotyledon",
+        "A sepal"
       ],
       "correctIndex": 2,
       "odds": 2,
-      "category": "History",
-      "funFact": "A blight rotted the plants in the fields year after year.",
-      "ref": "history-0860"
+      "category": "Nature",
+      "funFact": "Beans and peas have two of them.",
+      "ref": "nature-0629"
     },
     {
-      "question": "In “The Tempest”, what is Prospero’s daughter called?",
+      "question": "Who led North Vietnam’s communist government from 1945 until his death in 1969?",
       "options": [
-        "Viola",
-        "Hermia",
-        "Portia",
-        "Miranda"
+        "Ngo Dinh Diem",
+        "Sukarno",
+        "Pol Pot",
+        "Ho Chi Minh"
       ],
       "correctIndex": 3,
       "odds": 2,
-      "category": "Words",
-      "funFact": "She has grown up on the island and has seen few people.",
-      "ref": "words-0922"
+      "category": "History",
+      "funFact": "He declared Vietnam’s independence in 1945.",
+      "ref": "history-0871"
     },
     {
-      "question": "How many furlongs are there in a mile?",
+      "question": "What is a poem written in praise of something called?",
       "options": [
-        "4",
-        "12",
-        "10",
-        "8"
+        "A riddle",
+        "A ballad",
+        "An ode",
+        "An elegy"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Keats wrote one to a nightingale.",
+      "ref": "words-0324"
+    },
+    {
+      "question": "In golf, what is a friendly free replay of a bad shot informally called?",
+      "options": [
+        "A gimme",
+        "A birdie",
+        "A bunker",
+        "A mulligan"
       ],
       "correctIndex": 3,
       "odds": 3,
       "category": "General knowledge",
-      "funFact": "A furlong is an eighth of a mile — about 201 metres.",
-      "ref": "general-0153"
+      "funFact": "It is not allowed in official rules.",
+      "ref": "general-0568"
     },
     {
-      "question": "What is the loss of water vapour from a plant’s leaves called?",
+      "question": "What is 10 cubed?",
       "options": [
-        "Germination",
-        "Transpiration",
-        "Respiration",
-        "Photosynthesis"
+        "1,000",
+        "1,010",
+        "990",
+        "1,002"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "odds": 3,
-      "category": "Science",
-      "funFact": "A large tree can give off hundreds of litres of water on a hot day.",
-      "ref": "science-0275"
+      "category": "Maths",
+      "funFact": "10 cubed is 10 × 10 × 10 = 1,000.",
+      "ref": "g:cube:50019"
     }
   ]
 }

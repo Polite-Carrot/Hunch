@@ -3,116 +3,116 @@
   "number": 12,
   "questions": [
     {
-      "question": "What are the swirly patterns on your fingertips called?",
+      "question": "Which of these can cause tooth decay if you eat too much?",
       "options": [
-        "Freckles",
-        "Wrinkles",
-        "Fingerprints",
-        "Dimples"
+        "Carrots",
+        "Cucumber",
+        "Sticky sweets",
+        "Celery"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "No two people have the same ones, not even identical twins.",
-      "ref": "science-0373"
+      "funFact": "Bacteria in your mouth turn sugar into acid that harms teeth.",
+      "ref": "science-0293"
     },
     {
-      "question": "What does the prefix “bi-” mean, as in “bicycle”?",
+      "question": "What do Americans call a British “jumper”?",
       "options": [
-        "Two",
-        "Three",
-        "Half",
-        "One"
+        "A tunic",
+        "A sweater",
+        "A vest",
+        "A cardigan"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 1,
       "category": "Words",
-      "funFact": "It also begins the word “biped”.",
-      "ref": "words-0715"
+      "funFact": "The British word suggests it is something to leap in.",
+      "ref": "words-0581"
     },
     {
-      "question": "Which 1965 novel by Frank Herbert is set on the desert planet Arrakis?",
+      "question": "What is the height difference between high and low tide called?",
       "options": [
-        "Neuromancer",
-        "Foundation",
-        "Dune",
-        "Solaris"
+        "The neap",
+        "The tidal range",
+        "The tidal bore",
+        "The tide line"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 1,
       "category": "Space",
-      "funFact": "Giant sandworms roam its dunes.",
-      "ref": "space-0742"
+      "funFact": "It can be well over 10 metres in Britain’s Severn Estuary.",
+      "ref": "space-1043"
     },
     {
-      "question": "What is the line darts players stand behind called?",
+      "question": "What is 2 + 5 × 9?",
       "options": [
-        "The crease",
-        "The oche",
-        "The baseline",
-        "The hog line"
-      ],
-      "correctIndex": 1,
-      "odds": 2,
-      "category": "General knowledge",
-      "funFact": "The oche (said “ockey”) is 2.37 metres from the board.",
-      "ref": "general-0132"
-    },
-    {
-      "question": "Which lawyer became the leading figure of the French Revolution’s Reign of Terror?",
-      "options": [
-        "Jean-Paul Marat",
-        "Maximilien Robespierre",
-        "Georges Danton",
-        "Marquis de Lafayette"
-      ],
-      "correctIndex": 1,
-      "odds": 2,
-      "category": "History",
-      "funFact": "He himself fell from power in July 1794.",
-      "ref": "history-0667"
-    },
-    {
-      "question": "What do sharks keep replacing throughout their lives?",
-      "options": [
-        "Their teeth",
-        "Their scales",
-        "Their eyes",
-        "Their fins"
+        "47",
+        "57",
+        "52",
+        "37"
       ],
       "correctIndex": 0,
       "odds": 2,
-      "category": "Nature",
-      "funFact": "Rows of spare teeth move forward like a conveyor belt.",
-      "ref": "nature-0830"
+      "category": "Maths",
+      "funFact": "Multiply first: 5 × 9 = 45, then add 2 to get 47.",
+      "ref": "g:order:50015"
     },
     {
-      "question": "Which strait separates the islands of Corsica and Sardinia?",
+      "question": "Which Baroque composer wrote the “Brandenburg Concertos”?",
       "options": [
-        "The Strait of Dover",
-        "The Strait of Otranto",
-        "The Strait of Bonifacio",
-        "The Strait of Messina"
+        "Purcell",
+        "Vivaldi",
+        "J. S. Bach",
+        "Haydn"
       ],
       "correctIndex": 2,
-      "odds": 3,
-      "category": "Geography",
-      "funFact": "Its waters are famous for treacherous winds.",
-      "ref": "geography-0695"
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "There are six, dedicated to the Margrave of Brandenburg.",
+      "ref": "general-0759"
     },
     {
-      "question": "What is the left-hand page of an open book called?",
+      "question": "Which Australian outlaw wore homemade iron armour at Glenrowan in 1880?",
       "options": [
-        "Colophon",
-        "Recto",
-        "Folio",
-        "Verso"
+        "Ned Kelly",
+        "Ben Hall",
+        "Captain Moonlite",
+        "Dan Morgan"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "The armour was hammered out of plough parts.",
+      "ref": "history-0864"
+    },
+    {
+      "question": "Dimetrodon, with its tall sail, was more closely related to which group?",
+      "options": [
+        "Crocodiles",
+        "Dinosaurs",
+        "Lizards",
+        "Mammals"
       ],
       "correctIndex": 3,
       "odds": 3,
-      "category": "Words",
-      "funFact": "Its opposite is the right-hand page.",
-      "ref": "words-0538"
+      "category": "Nature",
+      "funFact": "It was not a dinosaur and lived before them.",
+      "ref": "nature-0838"
+    },
+    {
+      "question": "Rabat is the capital of which country?",
+      "options": [
+        "Morocco",
+        "Zimbabwe",
+        "Tanzania",
+        "Libya"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "Rabat is the capital of Morocco.",
+      "ref": "capr-morocco"
     }
   ]
 }

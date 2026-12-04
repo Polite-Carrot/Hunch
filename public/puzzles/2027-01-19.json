@@ -3,116 +3,116 @@
   "number": 48,
   "questions": [
     {
-      "question": "What fills a hot air balloon to make it rise?",
+      "question": "What does a plaster cast do for a broken arm?",
       "options": [
-        "Cold air",
-        "Sand",
-        "Hot air",
-        "Water"
+        "Cools it down",
+        "Stops it itching",
+        "Holds the bone still",
+        "Makes the bone grow"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "A burner roars to keep the balloon aloft.",
-      "ref": "science-0470"
+      "funFact": "It keeps everything in place while it heals.",
+      "ref": "science-0781"
     },
     {
-      "question": "Who wrote the “Harry Potter” books?",
+      "question": "What does the suffix “-er” often show, as in “teacher”?",
       "options": [
-        "Jacqueline Wilson",
-        "J.K. Rowling",
-        "C.S. Lewis",
-        "Enid Blyton"
+        "The past",
+        "A question",
+        "A person who does it",
+        "More than one"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Words",
-      "funFact": "The first book came out in 1997 – and the boy wizard became a worldwide hit.",
-      "ref": "words-0145"
+      "funFact": "A baker bakes and a singer sings.",
+      "ref": "words-0910"
     },
     {
-      "question": "In which country is Kruger National Park, famous for safaris?",
+      "question": "Which English seaside resort is famous for its tower and Pleasure Beach?",
       "options": [
-        "Kenya",
-        "South Africa",
-        "Namibia",
-        "Botswana"
+        "Bournemouth",
+        "Blackpool",
+        "Margate",
+        "Skegness"
       ],
       "correctIndex": 1,
       "odds": 1,
       "category": "Geography",
-      "funFact": "You might spot lions, rhinos, elephants and buffalo.",
-      "ref": "geography-0553"
+      "funFact": "Its tower was inspired by the one in Paris.",
+      "ref": "geography-0646"
     },
     {
-      "question": "Which British surgeon pioneered using carbolic acid to keep operations germ-free?",
+      "question": "Which British king was on the throne during the American Revolution?",
       "options": [
-        "James Simpson",
-        "Humphry Davy",
-        "Joseph Lister",
-        "Edward Jenner"
+        "George III",
+        "William IV",
+        "George IV",
+        "George II"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 2,
       "category": "History",
-      "funFact": "His spray cut deaths from infection after surgery.",
-      "ref": "history-0368"
+      "funFact": "He reigned for sixty years, from 1760 to 1820.",
+      "ref": "history-0660"
     },
     {
-      "question": "Which star cluster is also called the Seven Sisters?",
+      "question": "Which red supergiant star marks Orion’s shoulder?",
       "options": [
-        "The Southern Cross",
-        "The Pleiades",
-        "The Plough",
-        "The Hyades"
+        "Rigel",
+        "Betelgeuse",
+        "Vega",
+        "Sirius"
       ],
       "correctIndex": 1,
       "odds": 2,
       "category": "Space",
-      "funFact": "In Greek myth the Pleiades were seven sisters, daughters of Atlas.",
-      "ref": "space-0282"
+      "funFact": "Betelgeuse is so big it would swallow the orbit of Mars.",
+      "ref": "space-0281"
     },
     {
-      "question": "Many lizards can drop and regrow what?",
+      "question": "Which shaggy Arctic grazer forms a ring to guard its young from wolves?",
       "options": [
-        "Their eyes",
-        "Their tongue",
-        "Their tail",
-        "Their legs"
+        "The musk ox",
+        "The yak",
+        "The bison",
+        "The reindeer"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 2,
       "category": "Nature",
-      "funFact": "The dropped tail wriggles to distract the predator.",
-      "ref": "nature-0245"
+      "funFact": "Its coat reaches almost to the ground.",
+      "ref": "nature-0621"
     },
     {
-      "question": "How many players does a baseball team have on the field when fielding?",
+      "question": "In old British slang, how much money was a “monkey”?",
       "options": [
-        "10",
-        "11",
-        "9",
-        "8"
+        "£50",
+        "£500",
+        "£5",
+        "£25"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 3,
       "category": "General knowledge",
-      "funFact": "Nine fielders cover the diamond, including the pitcher and catcher.",
-      "ref": "general-0229"
+      "funFact": "A “pony” was a smaller sum.",
+      "ref": "general-0688"
     },
     {
-      "question": "Who wrote the 1869 novel “Lorna Doone”?",
+      "question": "What is the next prime number after 30?",
       "options": [
-        "R.D. Blackmore",
-        "Wilkie Collins",
-        "Thomas Hardy",
-        "Anthony Trollope"
+        "31",
+        "51",
+        "49",
+        "33"
       ],
       "correctIndex": 0,
       "odds": 3,
-      "category": "Words",
-      "funFact": "It is a romance set on Exmoor.",
-      "ref": "words-0961"
+      "category": "Maths",
+      "funFact": "The next number with no factors except 1 and itself is 31.",
+      "ref": "g:prime:50021"
     }
   ]
 }

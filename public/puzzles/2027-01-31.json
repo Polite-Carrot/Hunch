@@ -3,116 +3,116 @@
   "number": 60,
   "questions": [
     {
-      "question": "What is bread dough mainly made from?",
+      "question": "What are the swirly patterns on your fingertips called?",
       "options": [
-        "Gravel",
-        "Flour",
-        "Soap",
-        "Wool"
+        "Freckles",
+        "Wrinkles",
+        "Fingerprints",
+        "Dimples"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "Mixed with water and yeast, it is then baked until golden.",
-      "ref": "science-0380"
+      "funFact": "No two people have the same ones, not even identical twins.",
+      "ref": "science-0373"
     },
     {
-      "question": "What does the Moon’s gravity cause in Earth’s seas?",
+      "question": "Which 1965 novel by Frank Herbert is set on the desert planet Arrakis?",
       "options": [
-        "Icebergs",
-        "Hurricanes",
-        "Whirlpools",
-        "Tides"
+        "Neuromancer",
+        "Foundation",
+        "Dune",
+        "Solaris"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Space",
-      "funFact": "The Moon tugs on the oceans, making the sea rise and fall twice a day.",
-      "ref": "space-0178"
+      "funFact": "Giant sandworms roam its dunes.",
+      "ref": "space-0742"
     },
     {
-      "question": "Which lively Latin dance shares its name with a spicy sauce?",
+      "question": "Which spice is ground from the dried berries of a climbing vine?",
       "options": [
-        "Salsa",
-        "Foxtrot",
-        "Polka",
-        "Waltz"
+        "Black pepper",
+        "Paprika",
+        "Nutmeg",
+        "Ginger"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "It comes from Cuba and Puerto Rico.",
-      "ref": "general-0628"
+      "funFact": "It sits next to the salt on many dining tables.",
+      "ref": "general-0534"
     },
     {
-      "question": "Which giant extinct shark’s name means “big tooth”?",
+      "question": "How many sides does a heptagon have?",
       "options": [
-        "Dunkleosteus",
-        "Basilosaurus",
-        "Helicoprion",
-        "Megalodon"
+        "8",
+        "6",
+        "9",
+        "7"
       ],
       "correctIndex": 3,
       "odds": 2,
-      "category": "Nature",
-      "funFact": "Its fossil teeth are larger than a human hand.",
-      "ref": "nature-0419"
+      "category": "Maths",
+      "funFact": "A heptagon has 7 sides.",
+      "ref": "shape-heptagon"
     },
     {
-      "question": "Which English explorer gave his name to a huge Canadian bay he sailed into in 1610?",
+      "question": "Which amphibian do volunteers help across roads on spring nights?",
       "options": [
-        "Martin Frobisher",
-        "Henry Hudson",
-        "James Cook",
-        "John Cabot"
+        "The grass snake",
+        "The common toad",
+        "The hedgehog",
+        "The slow-worm"
       ],
       "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Toads walk back to the pond where they were born.",
+      "ref": "nature-0635"
+    },
+    {
+      "question": "Which Moroccan traveller spent about 30 years journeying through Africa and Asia in the 1300s?",
+      "options": [
+        "Mansa Musa",
+        "Zheng He",
+        "Ibn Battuta",
+        "Marco Polo"
+      ],
+      "correctIndex": 2,
       "odds": 2,
       "category": "History",
-      "funFact": "His crew mutinied, and he was never seen again.",
-      "ref": "history-0955"
+      "funFact": "He dictated his travel stories after returning home.",
+      "ref": "history-0557"
     },
     {
-      "question": "Which Atlantic island group, famous for its wine, belongs to Portugal?",
+      "question": "Which strait separates the islands of Corsica and Sardinia?",
       "options": [
-        "The Azores",
-        "Madeira",
-        "The Canaries",
-        "The Faroes"
+        "The Strait of Dover",
+        "The Strait of Otranto",
+        "The Strait of Bonifacio",
+        "The Strait of Messina"
       ],
-      "correctIndex": 1,
-      "odds": 2,
+      "correctIndex": 2,
+      "odds": 3,
       "category": "Geography",
-      "funFact": "Its flower festival fills the streets each spring.",
-      "ref": "geography-0590"
+      "funFact": "Its waters are famous for treacherous winds.",
+      "ref": "geography-0695"
     },
     {
-      "question": "“Mortgage” comes from Old French words meaning “dead” and what?",
+      "question": "A trochee is a poetic foot with which pattern?",
       "options": [
-        "Wage",
-        "Home",
-        "Pledge",
-        "Debt"
+        "Two weak, one strong",
+        "One strong, two weak",
+        "Stressed then unstressed",
+        "Unstressed then stressed"
       ],
       "correctIndex": 2,
       "odds": 3,
       "category": "Words",
-      "funFact": "The pledge is “dead” once the loan is repaid.",
-      "ref": "words-0958"
-    },
-    {
-      "question": "Who holds the record for most total time in space, over 1,100 days?",
-      "options": [
-        "Gennady Padalka",
-        "Peggy Whitson",
-        "Sergei Krikalev",
-        "Oleg Kononenko"
-      ],
-      "correctIndex": 3,
-      "odds": 3,
-      "category": "Space",
-      "funFact": "The Russian cosmonaut built up the total on ISS missions from 2008 to 2024.",
-      "ref": "space-1072"
+      "funFact": "“Tyger, tyger, burning bright” is built on it.",
+      "ref": "words-0655"
     }
   ]
 }

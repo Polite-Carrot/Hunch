@@ -3,116 +3,116 @@
   "number": 7,
   "questions": [
     {
-      "question": "What do we call a large, very dry area of land?",
+      "question": "What do we call a small pool of seawater left among the rocks when the tide goes out?",
       "options": [
-        "A swamp",
-        "A forest",
-        "A jungle",
-        "A desert"
-      ],
-      "correctIndex": 3,
-      "odds": 1,
-      "category": "Geography",
-      "funFact": "Deserts get very little rain. Not all are hot — Antarctica is a desert too.",
-      "ref": "geography-0104"
-    },
-    {
-      "question": "Glass is hard but shatters easily. Which word describes this?",
-      "options": [
-        "Brittle",
-        "Waterproof",
-        "Flexible",
-        "Elastic"
+        "A rock pool",
+        "A volcano",
+        "A glacier",
+        "A canal"
       ],
       "correctIndex": 0,
       "odds": 1,
-      "category": "Science",
-      "funFact": "Brittle things snap rather than bend.",
-      "ref": "science-0803"
+      "category": "Geography",
+      "funFact": "Crabs, shrimps and little fish often hide in rock pools.",
+      "ref": "geography-0720"
     },
     {
-      "question": "China’s Chang’e Moon missions are named after a legendary what?",
+      "question": "How does a 3D printer make an object?",
       "options": [
-        "Sun king",
-        "Dragon",
-        "Star hunter",
-        "Moon goddess"
+        "By cutting it with scissors",
+        "By building it up in layers",
+        "By melting it in a mould",
+        "By carving a solid block"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Plastic is laid down thin layer by thin layer.",
+      "ref": "science-0606"
+    },
+    {
+      "question": "Which planet is named after the Roman god of war?",
+      "options": [
+        "Jupiter",
+        "Mars",
+        "Saturn",
+        "Mercury"
+      ],
+      "correctIndex": 1,
       "odds": 1,
       "category": "Space",
-      "funFact": "In the old tale, Chang’e floated up to live on the Moon.",
-      "ref": "space-0921"
+      "funFact": "Mars is named after the Roman god of war, perhaps because of its blood-red colour.",
+      "ref": "space-0125"
     },
     {
-      "question": "What is the name of Thor’s hammer in Norse myth?",
+      "question": "How many lines does a traditional haiku have?",
       "options": [
-        "Draupnir",
-        "Mjölnir",
-        "Gram",
-        "Gungnir"
+        "14",
+        "3",
+        "4",
+        "5"
       ],
       "correctIndex": 1,
       "odds": 2,
       "category": "Words",
-      "funFact": "Gungnir is the spear of Thor’s father, Odin.",
-      "ref": "words-1023"
+      "funFact": "A haiku has three lines of five, seven and five syllables.",
+      "ref": "words-0167"
     },
     {
-      "question": "Eggshells are mostly made of which substance?",
+      "question": "What does a snake flick in and out to help it smell?",
       "options": [
-        "Chitin",
-        "Calcium carbonate",
-        "Silica",
-        "Keratin"
+        "Its tongue",
+        "Its scales",
+        "Its fangs",
+        "Its tail"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "odds": 2,
       "category": "Nature",
-      "funFact": "The same mineral makes up chalk and limestone.",
-      "ref": "nature-0824"
+      "funFact": "The tongue picks up scents and passes them to a special organ in the mouth.",
+      "ref": "nature-0175"
     },
     {
-      "question": "Which 1746 battle crushed the last Jacobite rising?",
+      "question": "What is 10 + 6 × 4?",
       "options": [
-        "Flodden",
-        "Culloden",
-        "Bannockburn",
-        "Stirling Bridge"
+        "29",
+        "64",
+        "35",
+        "34"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 6 × 4 = 24, then add 10 to get 34.",
+      "ref": "g:order:50014"
+    },
+    {
+      "question": "Who founded the Mughal Empire in India?",
+      "options": [
+        "Shah Jahan",
+        "Babur",
+        "Aurangzeb",
+        "Akbar"
       ],
       "correctIndex": 1,
-      "odds": 2,
+      "odds": 3,
       "category": "History",
-      "funFact": "It was the last major battle fought on British soil.",
-      "ref": "history-0552"
+      "funFact": "Babur won the Battle of Panipat in 1526 to found the empire.",
+      "ref": "history-0231"
     },
     {
-      "question": "What did Percy Shaw of Halifax invent in 1934 to light up roads at night?",
+      "question": "In ballet, what is a “plié”?",
       "options": [
-        "Zebra crossings",
-        "Traffic lights",
-        "Reflective jackets",
-        "Cat’s eyes"
+        "A tiptoe stand",
+        "A spin",
+        "A bending of the knees",
+        "A high leap"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 3,
       "category": "General knowledge",
-      "funFact": "They gleam when car headlights hit them.",
-      "ref": "general-0992"
-    },
-    {
-      "question": "What is the green coating that forms on old copper and brass called?",
-      "options": [
-        "Graphite",
-        "Tarnish",
-        "Limescale",
-        "Verdigris"
-      ],
-      "correctIndex": 3,
-      "odds": 3,
-      "category": "Science",
-      "funFact": "It forms as copper slowly reacts with air and moisture.",
-      "ref": "science-1059"
+      "funFact": "The word is French for “bent”.",
+      "ref": "general-0470"
     }
   ]
 }

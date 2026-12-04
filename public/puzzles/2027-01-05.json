@@ -3,116 +3,116 @@
   "number": 34,
   "questions": [
     {
-      "question": "Who copied books by hand in medieval monasteries?",
+      "question": "Before sugar was common, what did ancient Egyptians and Romans use to sweeten food?",
       "options": [
-        "Knights",
-        "Blacksmiths",
-        "Jesters",
-        "Monks"
+        "Treacle",
+        "Maple syrup",
+        "Jam",
+        "Honey"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "History",
-      "funFact": "Before printing, a single book could take months to copy.",
-      "ref": "history-0328"
+      "funFact": "It was collected from wild nests and later from kept hives.",
+      "ref": "history-0612"
     },
     {
-      "question": "In which African country is the Maasai Mara reserve?",
+      "question": "Which American city is nicknamed “Motor City”?",
       "options": [
-        "Kenya",
-        "Zambia",
-        "Ghana",
-        "Nigeria"
+        "Boston",
+        "Denver",
+        "Detroit",
+        "Dallas"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Geography",
-      "funFact": "Lions and wildebeest roam its open grassland.",
-      "ref": "geography-0455"
+      "funFact": "It was the heart of the US car industry.",
+      "ref": "geography-0462"
     },
     {
-      "question": "For about how long should you wash your hands?",
+      "question": "Who is usually credited with inventing the telephone?",
       "options": [
-        "20 seconds",
-        "2 seconds",
-        "20 minutes",
-        "2 minutes"
+        "John Logie Baird",
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Guglielmo Marconi"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "Enough time to scrub away germs properly.",
-      "ref": "science-0913"
+      "funFact": "Bell was granted a patent for the telephone in 1876.",
+      "ref": "science-0158"
     },
     {
-      "question": "Which tiny ocean drifters form the base of most marine food webs?",
+      "question": "Which is the largest living reptile?",
       "options": [
-        "Phytoplankton",
-        "Barnacles",
-        "Jellyfish",
-        "Sponges"
+        "Green anaconda",
+        "Saltwater crocodile",
+        "Nile monitor",
+        "Komodo dragon"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 2,
       "category": "Nature",
-      "funFact": "They also make much of the oxygen we breathe.",
-      "ref": "nature-0415"
+      "funFact": "Big males can grow longer than a small car.",
+      "ref": "nature-0504"
     },
     {
-      "question": "Which planet is fifth from the Sun?",
+      "question": "What is a solid with a polygon base and triangle faces meeting at a point?",
       "options": [
-        "Saturn",
-        "Jupiter",
-        "Mars",
-        "Earth"
+        "A cuboid",
+        "A cone",
+        "A prism",
+        "A pyramid"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "A pyramid’s triangular faces meet at a top point (apex). A cone has a circular base.",
+      "ref": "maths-0105"
+    },
+    {
+      "question": "In January 2024, which country became the fifth to soft-land on the Moon?",
+      "options": [
+        "Israel",
+        "Japan",
+        "Germany",
+        "South Korea"
       ],
       "correctIndex": 1,
       "odds": 2,
       "category": "Space",
-      "funFact": "In order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
-      "ref": "planet-5"
+      "funFact": "Its SLIM lander, nicknamed the “Moon Sniper”, came down on its nose.",
+      "ref": "space-1054"
     },
     {
-      "question": "What is the name of the Weasley family’s home in “Harry Potter”?",
+      "question": "What is the opposite of “verbose”?",
       "options": [
-        "The Den",
-        "The Nest",
-        "The Warren",
-        "The Burrow"
+        "Chatty",
+        "Concise",
+        "Wordy",
+        "Rambling"
       ],
-      "correctIndex": 3,
-      "odds": 2,
+      "correctIndex": 1,
+      "odds": 3,
       "category": "Words",
-      "funFact": "It is tall, crooked and magical.",
-      "ref": "words-0830"
+      "funFact": "The opposite of “verbose” is “concise”. The others mean something close to “verbose” or nothing like it.",
+      "ref": "opp-verbose"
     },
     {
-      "question": "In golf, what is a friendly free replay of a bad shot informally called?",
+      "question": "What are the beams under railway tracks that hold the rails in place called?",
       "options": [
-        "A gimme",
-        "A birdie",
-        "A bunker",
-        "A mulligan"
+        "Joists",
+        "Pylons",
+        "Girders",
+        "Sleepers"
       ],
       "correctIndex": 3,
       "odds": 3,
       "category": "General knowledge",
-      "funFact": "It is not allowed in official rules.",
-      "ref": "general-0568"
-    },
-    {
-      "question": "What is a small mountain lake in a glacier-carved hollow often called?",
-      "options": [
-        "A fen",
-        "A burn",
-        "A broad",
-        "A tarn"
-      ],
-      "correctIndex": 3,
-      "odds": 3,
-      "category": "Geography",
-      "funFact": "The Lake District is dotted with little tarns!",
-      "ref": "geography-0251"
+      "funFact": "They are traditionally made of wood, now often concrete.",
+      "ref": "general-0575"
     }
   ]
 }

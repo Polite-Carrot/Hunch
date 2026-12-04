@@ -3,46 +3,46 @@
   "number": 44,
   "questions": [
     {
-      "question": "Which gadget makes a voice louder so a crowd can hear it?",
+      "question": "What is bread dough mainly made from?",
       "options": [
-        "A thermometer",
-        "A compass",
-        "A megaphone",
-        "A telescope"
+        "Gravel",
+        "Flour",
+        "Soap",
+        "Wool"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 1,
       "category": "Science",
-      "funFact": "A megaphone focuses the sound so a voice carries further.",
-      "ref": "science-0693"
+      "funFact": "Mixed with water and yeast, it is then baked until golden.",
+      "ref": "science-0380"
     },
     {
-      "question": "Which American city is nicknamed “Motor City”?",
+      "question": "What do we call a person who draws maps?",
       "options": [
-        "Boston",
-        "Denver",
-        "Detroit",
-        "Dallas"
+        "A geologist",
+        "A pilot",
+        "A cartographer",
+        "A botanist"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Geography",
-      "funFact": "It was the heart of the US car industry.",
-      "ref": "geography-0462"
+      "funFact": "The job’s name comes from Greek and Latin for “map” and “write”.",
+      "ref": "geography-0372"
     },
     {
-      "question": "What causes day and night on Earth?",
+      "question": "China’s Chang’e Moon missions are named after a legendary what?",
       "options": [
-        "Clouds covering the Sun",
-        "Earth spinning",
-        "The Sun going round the Earth",
-        "The Moon blocking the Sun"
+        "Sun king",
+        "Dragon",
+        "Star hunter",
+        "Moon goddess"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Space",
-      "funFact": "As Earth spins, your side faces the Sun (day) and then turns away from it (night).",
-      "ref": "space-0129"
+      "funFact": "In the old tale, Chang’e floated up to live on the Moon.",
+      "ref": "space-0921"
     },
     {
       "question": "Which Mexican priest began the 1810 call for independence from Spain?",
@@ -59,60 +59,60 @@
       "ref": "history-0972"
     },
     {
-      "question": "Which symbol at the start of a stave shows the pitch of the notes?",
+      "question": "Which Brazilian art form blends martial arts, dance and music?",
       "options": [
-        "A rest",
-        "A bar line",
-        "A slur",
-        "A clef"
+        "Tai chi",
+        "Samba",
+        "Capoeira",
+        "Judo"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "The treble clef is also called the G clef.",
-      "ref": "general-1044"
+      "funFact": "Players move in a circle called a roda.",
+      "ref": "general-0852"
     },
     {
-      "question": "What is a cliché?",
+      "question": "What is the name of Dumbledore’s pet phoenix?",
       "options": [
-        "A foreign word",
-        "An overused phrase",
-        "A rhyming couplet",
-        "A spelling mistake"
+        "Pigwidgeon",
+        "Fawkes",
+        "Errol",
+        "Crookshanks"
       ],
       "correctIndex": 1,
       "odds": 2,
       "category": "Words",
-      "funFact": "Like “at the end of the day”.",
-      "ref": "words-0415"
+      "funFact": "It bursts into flames and is reborn from its ashes.",
+      "ref": "words-0637"
     },
     {
-      "question": "Grasshoppers and crickets belong to which insect order?",
+      "question": "What is 2 to the power of 9?",
       "options": [
-        "Diptera",
-        "Hymenoptera",
-        "Orthoptera",
-        "Hemiptera"
+        "514",
+        "512",
+        "511",
+        "256"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Doubling 2 again and again, 9 twos multiplied together make 512.",
+      "ref": "g:power2:50020"
+    },
+    {
+      "question": "“Quercus” is the scientific name for which group of trees?",
+      "options": [
+        "Pines",
+        "Willows",
+        "Oaks",
+        "Maples"
       ],
       "correctIndex": 2,
       "odds": 3,
       "category": "Nature",
-      "funFact": "The name means “straight wings”.",
-      "ref": "nature-0742"
-    },
-    {
-      "question": "The rock fortress of Sigiriya, atop a huge column of stone, is in which country?",
-      "options": [
-        "Sri Lanka",
-        "Nepal",
-        "Thailand",
-        "Cambodia"
-      ],
-      "correctIndex": 0,
-      "odds": 3,
-      "category": "Geography",
-      "funFact": "Frescoes of maidens decorate a gallery on its rock face.",
-      "ref": "geography-0903"
+      "funFact": "There are hundreds of kinds of oak around the world.",
+      "ref": "nature-0183"
     }
   ]
 }

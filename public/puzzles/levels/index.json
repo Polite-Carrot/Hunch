@@ -55,6 +55,14 @@
       "colour": "#16c7c0",
       "blurb": "A bit of everything",
       "levels": 10
+    },
+    {
+      "id": "maths",
+      "title": "Maths",
+      "icon": "➗",
+      "colour": "#ffd028",
+      "blurb": "Primes, powers, ratios and trick sums",
+      "levels": 10
     }
   ]
 }

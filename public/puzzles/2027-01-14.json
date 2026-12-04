@@ -3,116 +3,116 @@
   "number": 43,
   "questions": [
     {
-      "question": "Why do astronaut helmets have a gold-coloured visor?",
+      "question": "What does the Sun seem to do during the day?",
       "options": [
-        "To look smart",
-        "To keep air in",
-        "To block bright sunlight",
-        "To see in the dark"
+        "Move across the sky",
+        "Shrink to a dot",
+        "Turn bright blue",
+        "Stay in one spot"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Space",
-      "funFact": "The thin gold layer works like sunglasses.",
-      "ref": "space-0507"
+      "funFact": "It isn’t really the Sun moving – it’s our planet turning.",
+      "ref": "space-1018"
     },
     {
-      "question": "Which grumpy green character stole Christmas in a Dr Seuss book?",
+      "question": "Which Scottish instrument has a bag and several pipes called drones?",
       "options": [
-        "Kermit",
-        "The Hulk",
-        "The Grinch",
-        "Yoda"
+        "Bugle",
+        "Banjo",
+        "Bagpipes",
+        "Harmonium"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "His heart was “two sizes too small”.",
-      "ref": "general-0430"
+      "funFact": "The player squeezes the bag to keep the notes going.",
+      "ref": "general-0336"
     },
     {
-      "question": "Which revolutionary took power in Cuba in 1959?",
+      "question": "Which king followed Queen Victoria on the British throne in 1901?",
       "options": [
-        "Hugo Chávez",
-        "Simón Bolívar",
-        "Fidel Castro",
-        "Che Guevara"
+        "Edward VIII",
+        "William IV",
+        "Edward VII",
+        "George V"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "History",
-      "funFact": "He led Cuba for nearly fifty years.",
-      "ref": "history-1042"
+      "funFact": "He was 59 when he became king.",
+      "ref": "history-0933"
     },
     {
-      "question": "Which Scottish mountain bird turns white in winter?",
+      "question": "Which tropical tree’s milky latex is used to make natural rubber?",
       "options": [
-        "The ptarmigan",
-        "The capercaillie",
-        "The golden eagle",
-        "The snow goose"
+        "The rubber tree",
+        "The teak",
+        "The ebony",
+        "The mahogany"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "Nature",
-      "funFact": "Its winter feathers blend in with the snow.",
-      "ref": "nature-0931"
+      "funFact": "Workers collect the latex by tapping the bark.",
+      "ref": "nature-0521"
     },
     {
-      "question": "What is the longest river in Europe?",
+      "question": "How many faces does an octahedron have?",
       "options": [
-        "The Danube",
-        "The Dnieper",
-        "The Volga",
-        "The Rhine"
+        "6",
+        "10",
+        "12",
+        "8"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "“Octa” means eight: a regular octahedron has 8 triangular faces.",
+      "ref": "maths-0097"
+    },
+    {
+      "question": "Which US city is home to the 192-metre Gateway Arch?",
+      "options": [
+        "Denver",
+        "St. Louis",
+        "Memphis",
+        "Kansas City"
+      ],
+      "correctIndex": 1,
       "odds": 2,
       "category": "Geography",
-      "funFact": "The Volga flows through Russia and empties into the Caspian Sea.",
-      "ref": "geography-0166"
+      "funFact": "It celebrates the city as the “Gateway to the West”.",
+      "ref": "geography-0466"
     },
     {
-      "question": "What is the dome-shaped muscle beneath the lungs that helps you breathe?",
+      "question": "What is the loss of water vapour from a plant’s leaves called?",
       "options": [
-        "The bladder",
-        "The pancreas",
-        "The spleen",
-        "The diaphragm"
+        "Germination",
+        "Transpiration",
+        "Respiration",
+        "Photosynthesis"
       ],
-      "correctIndex": 3,
-      "odds": 2,
+      "correctIndex": 1,
+      "odds": 3,
       "category": "Science",
-      "funFact": "It flattens when you breathe in and draws air into the lungs.",
-      "ref": "science-0430"
+      "funFact": "A large tree can give off hundreds of litres of water on a hot day.",
+      "ref": "science-0275"
     },
     {
-      "question": "The word “companion” literally means someone you share what with?",
+      "question": "The word “disaster” literally means what, from “dis-” and “astro”?",
       "options": [
-        "Wine",
-        "A home",
-        "Bread",
-        "A road"
+        "Bad star",
+        "Broken land",
+        "Sudden storm",
+        "Great fall"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 3,
       "category": "Words",
-      "funFact": "It comes from the Latin “com” (with) and “panis”.",
-      "ref": "words-0534"
-    },
-    {
-      "question": "What is a fear of the number 13 called?",
-      "options": [
-        "Acrophobia",
-        "Claustrophobia",
-        "Agoraphobia",
-        "Triskaidekaphobia"
-      ],
-      "correctIndex": 3,
-      "odds": 3,
-      "category": "General knowledge",
-      "funFact": "From the Greek for “three and ten”.",
-      "ref": "general-0152"
+      "funFact": "People once believed the stars controlled events.",
+      "ref": "words-0535"
     }
   ]
 }

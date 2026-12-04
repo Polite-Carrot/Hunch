@@ -3,88 +3,102 @@
   "number": 53,
   "questions": [
     {
-      "question": "What do we call a report telling us what the weather will be like?",
+      "question": "What do we call a sudden, violent shaking of the ground?",
       "options": [
-        "A postcard",
-        "A forecast",
-        "A diary",
-        "A recipe"
+        "A tide",
+        "A flood",
+        "An earthquake",
+        "A drought"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Geography",
-      "funFact": "Weather forecasters use satellites and computers to make predictions.",
-      "ref": "geography-0907"
+      "funFact": "It happens when huge slabs of rock slip past each other.",
+      "ref": "geography-0532"
     },
     {
-      "question": "What job do fungi do in a woodland?",
+      "question": "Koalas are not bears. What kind of mammals are they?",
       "options": [
-        "Pollinate flowers",
-        "Break down dead material",
-        "Make honey",
-        "Catch insects"
+        "Marsupials",
+        "Monotremes",
+        "Primates",
+        "Rodents"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Nature",
-      "funFact": "They recycle dead material back into the soil.",
-      "ref": "nature-0895"
+      "funFact": "Baby koalas finish growing in their mother’s pouch.",
+      "ref": "nature-0491"
     },
     {
-      "question": "What does “RAF” stand for?",
+      "question": "Which book genre is full of spaceships, robots and aliens?",
       "options": [
-        "Royal Army Fleet",
-        "Royal Air Force",
-        "Royal Aero Force",
-        "Real Air Fighters"
+        "Biography",
+        "Science fiction",
+        "Historical fiction",
+        "Romance"
       ],
       "correctIndex": 1,
       "odds": 1,
       "category": "Words",
-      "funFact": "Its pilots fly planes and jets.",
-      "ref": "words-0812"
+      "funFact": "Jules Verne and H.G. Wells were early pioneers of it.",
+      "ref": "words-0483"
     },
     {
-      "question": "In physics, what do you get by multiplying mass by velocity?",
+      "question": "What is the point on the ground directly above an earthquake’s origin called?",
       "options": [
-        "Pressure",
-        "Density",
-        "Power",
-        "Momentum"
+        "The focus",
+        "The fault",
+        "The epicentre",
+        "The crater"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Science",
-      "funFact": "A heavy lorry moving fast has huge momentum.",
-      "ref": "science-1041"
+      "funFact": "It usually suffers the strongest shaking.",
+      "ref": "science-0528"
     },
     {
-      "question": "Which red supergiant star marks Orion’s shoulder?",
+      "question": "What gently lowered the Curiosity rover onto Mars on cables in 2012?",
       "options": [
-        "Rigel",
-        "Betelgeuse",
-        "Vega",
-        "Sirius"
+        "Landing legs",
+        "A giant balloon",
+        "A rocket-powered sky crane",
+        "Airbags"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Space",
-      "funFact": "Betelgeuse is so big it would swallow the orbit of Mars.",
-      "ref": "space-0281"
+      "funFact": "The crane set the rover down, then flew away and crashed safely far off.",
+      "ref": "space-0942"
     },
     {
-      "question": "Who was the first person to walk on the Moon?",
+      "question": "Who showed in 1628 that blood circulates around the body?",
       "options": [
-        "Neil Armstrong",
-        "Buzz Aldrin",
-        "Yuri Gagarin",
-        "Michael Collins"
+        "William Harvey",
+        "Andreas Vesalius",
+        "Galen",
+        "Hippocrates"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "History",
-      "funFact": "Neil Armstrong stepped onto the Moon in 1969. Buzz Aldrin followed him minutes later.",
-      "ref": "history-0002"
+      "funFact": "His book on the heart’s pumping upset many old ideas.",
+      "ref": "history-0374"
+    },
+    {
+      "question": "What is (15 + 2) × 6 − 9?",
+      "options": [
+        "91",
+        "103",
+        "92",
+        "93"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Brackets first: 15 + 2 = 17, × 6 = 102, − 9 = 93.",
+      "ref": "g:brackets:50022"
     },
     {
       "question": "In darts, how many points is the outer bull worth?",
@@ -99,20 +113,6 @@
       "category": "General knowledge",
       "funFact": "The outer bull scores 25; the bullseye in the middle scores 50.",
       "ref": "general-0223"
-    },
-    {
-      "question": "Wireworms, pests of crops, are the larvae of which beetles?",
-      "options": [
-        "Click beetles",
-        "Ground beetles",
-        "Ladybirds",
-        "Weevils"
-      ],
-      "correctIndex": 0,
-      "odds": 3,
-      "category": "Nature",
-      "funFact": "The adults can flip themselves over with a loud click.",
-      "ref": "nature-0842"
     }
   ]
 }

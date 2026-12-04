@@ -3,116 +3,116 @@
   "number": 39,
   "questions": [
     {
-      "question": "In the picture book Whatever Next!, where does Baby Bear fly in a cardboard box?",
+      "question": "Why do astronaut helmets have a gold-coloured visor?",
       "options": [
-        "The Sun",
-        "The Moon",
-        "Mars",
-        "Jupiter"
+        "To look smart",
+        "To keep air in",
+        "To block bright sunlight",
+        "To see in the dark"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Space",
-      "funFact": "He takes his teddy and a picnic of buns and a flask.",
-      "ref": "space-0805"
+      "funFact": "The thin gold layer works like sunglasses.",
+      "ref": "space-0507"
     },
     {
-      "question": "Which teeth are the pointed ones used for tearing food?",
+      "question": "What is the main chip that carries out a computer’s instructions called?",
       "options": [
-        "Wisdom teeth",
-        "Molars",
-        "Incisors",
-        "Canines"
+        "The keyboard",
+        "The router",
+        "The monitor",
+        "The processor"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "Science",
-      "funFact": "They’re named after the Latin word for dog.",
-      "ref": "science-0323"
+      "funFact": "It is often called the “brain” of the computer.",
+      "ref": "science-0506"
     },
     {
-      "question": "Who wrote “Alice’s Adventures in Wonderland”?",
+      "question": "Complete the saying: “The grass is always greener on the other ___”.",
       "options": [
-        "Lewis Carroll",
-        "Edward Lear",
-        "A.A. Milne",
-        "Kenneth Grahame"
+        "Farm",
+        "Side",
+        "Road",
+        "Hill"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 1,
       "category": "Words",
-      "funFact": "Lewis Carroll was a pen name – his real name was Charles Dodgson.",
-      "ref": "words-0148"
+      "funFact": "Other people’s lives can seem better than yours.",
+      "ref": "words-0810"
     },
     {
-      "question": "What shape is a UK “give way” road sign?",
+      "question": "Which Greek column style is the most ornate, with leaf decoration?",
       "options": [
-        "A circle",
-        "A diamond",
-        "An upside-down triangle",
-        "A square"
+        "Tuscan",
+        "Corinthian",
+        "Ionic",
+        "Doric"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "The red border and white middle make it easy to spot.",
-      "ref": "general-0555"
+      "funFact": "Its top is carved with acanthus leaves.",
+      "ref": "general-0440"
     },
     {
-      "question": "What is a seedling’s first leaf, packed inside the seed, called?",
+      "question": "Which bird stores food by spiking insects and mice on thorns?",
       "options": [
-        "A petal",
-        "A stamen",
-        "A cotyledon",
-        "A sepal"
+        "The shrike",
+        "The starling",
+        "The sparrow",
+        "The swift"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 2,
       "category": "Nature",
-      "funFact": "Beans and peas have two of them.",
-      "ref": "nature-0629"
+      "funFact": "Its habit earned it the nickname “butcher bird”.",
+      "ref": "nature-1033"
     },
     {
-      "question": "Which queen was the last Stuart monarch, dying in 1714?",
+      "question": "Which country fought the USA in a war from 1846 to 1848?",
       "options": [
-        "Victoria",
-        "Mary I",
-        "Mary II",
-        "Anne"
+        "Canada",
+        "Mexico",
+        "Britain",
+        "Spain"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 2,
       "category": "History",
-      "funFact": "No child of hers survived to inherit the crown.",
-      "ref": "history-0854"
+      "funFact": "The USA gained California and much of the Southwest.",
+      "ref": "history-1059"
     },
     {
-      "question": "Which Philippine volcano had a huge eruption in 1991?",
+      "question": "If 5 machines make 5 widgets in 5 minutes, how long do 100 machines take for 100?",
       "options": [
-        "Mount Taal",
-        "Mount Pinatubo",
-        "Mount Mayon",
-        "Mount Apo"
+        "20 minutes",
+        "1 minute",
+        "5 minutes",
+        "100 minutes"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Each machine makes one widget in 5 minutes, so 100 machines make 100 in 5.",
+      "ref": "maths-0063"
+    },
+    {
+      "question": "Which volcano on Martinique destroyed the town of Saint-Pierre in 1902?",
+      "options": [
+        "Mount Etna",
+        "Mount Pelée",
+        "Soufrière Hills",
+        "Popocatépetl"
       ],
       "correctIndex": 1,
       "odds": 3,
       "category": "Geography",
-      "funFact": "Its ash cooled the whole planet slightly for about two years.",
-      "ref": "geography-0995"
-    },
-    {
-      "question": "The appendix is attached to which part of the gut?",
-      "options": [
-        "The stomach",
-        "The oesophagus",
-        "The gall bladder",
-        "The large intestine"
-      ],
-      "correctIndex": 3,
-      "odds": 3,
-      "category": "Science",
-      "funFact": "It is a small pouch where the small and large intestines meet.",
-      "ref": "science-1062"
+      "funFact": "A survivor was found in a thick-walled prison cell.",
+      "ref": "geography-0994"
     }
   ]
 }

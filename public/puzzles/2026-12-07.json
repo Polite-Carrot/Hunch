@@ -3,18 +3,18 @@
   "number": 5,
   "questions": [
     {
-      "question": "What is the imaginary line around the middle of the Earth?",
+      "question": "What do we call a bridge that carries a canal or water pipe across a valley?",
       "options": [
-        "The skyline",
-        "The coastline",
-        "The horizon",
-        "The equator"
+        "A drawbridge",
+        "A viaduct",
+        "An aqueduct",
+        "A causeway"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Geography",
-      "funFact": "The equator splits the Earth into the Northern and Southern Hemispheres.",
-      "ref": "geography-0115"
+      "funFact": "The Romans built many, some still standing.",
+      "ref": "geography-0824"
     },
     {
       "question": "In which sport do you score a “try”?",
@@ -31,88 +31,88 @@
       "ref": "general-0113"
     },
     {
-      "question": "Which inventor is famous for making a practical light bulb?",
+      "question": "How many teeth are in a full adult set, including wisdom teeth?",
       "options": [
-        "Thomas Edison",
-        "Isaac Newton",
-        "Alexander Graham Bell",
-        "Charles Darwin"
+        "28",
+        "36",
+        "32",
+        "20"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "Edison’s long-lasting bulb of 1879 helped light up homes.",
-      "ref": "science-0164"
+      "funFact": "Children have just 20 baby teeth.",
+      "ref": "science-0169"
     },
     {
-      "question": "What are the biggest tides, at new and full moon, called?",
+      "question": "What is the Harvest Moon?",
       "options": [
-        "Spring tides",
-        "Tidal waves",
-        "Summer tides",
-        "Neap tides"
+        "Full moon nearest autumn",
+        "The first new moon of spring",
+        "A moon seen only at dawn",
+        "A moon coloured like wheat"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "Space",
-      "funFact": "The Sun and Moon line up and pull together.",
-      "ref": "space-0355"
+      "funFact": "Farmers once worked late by its bright light.",
+      "ref": "space-0454"
     },
     {
-      "question": "Which tree’s wood is used to make cricket bats?",
+      "question": "What do we call tropical trees that grow in salty coastal water on tangled roots?",
       "options": [
-        "Beech",
-        "Ash",
-        "Willow",
-        "Oak"
+        "Willows",
+        "Mangroves",
+        "Palms",
+        "Baobabs"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 2,
       "category": "Nature",
-      "funFact": "Special cricket bat willows grow quickly and have light, springy wood.",
-      "ref": "nature-0356"
+      "funFact": "Their roots shelter young fish.",
+      "ref": "nature-0625"
     },
     {
-      "question": "Which Dickens character trains child pickpockets?",
+      "question": "Who wrote “The Little Prince”?",
       "options": [
-        "Mr Bumble",
-        "Magwitch",
-        "Fagin",
-        "Bill Sikes"
+        "Alexandre Dumas",
+        "Victor Hugo",
+        "Antoine de Saint-Exupéry",
+        "Jules Verne"
       ],
       "correctIndex": 2,
       "odds": 2,
       "category": "Words",
-      "funFact": "He lives in a den in London and keeps a gang of boys.",
-      "ref": "words-0618"
+      "funFact": "He was also a pilot.",
+      "ref": "words-0832"
     },
     {
-      "question": "Which volcano’s 1815 eruption led to 1816 being the “Year Without a Summer”?",
+      "question": "What is the next prime number after 52?",
       "options": [
-        "Etna",
-        "Tambora",
-        "Krakatoa",
-        "Vesuvius"
+        "69",
+        "63",
+        "53",
+        "57"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 3,
-      "category": "History",
-      "funFact": "Crops failed across Europe and North America.",
-      "ref": "history-0792"
+      "category": "Maths",
+      "funFact": "The next number with no factors except 1 and itself is 53.",
+      "ref": "g:prime:50015"
     },
     {
-      "question": "Which Hungarian composer and pianist wrote the “Hungarian Rhapsodies”?",
+      "question": "Which English king built Westminster Abbey in the 1000s?",
       "options": [
-        "Antonín Dvořák",
-        "Béla Bartók",
-        "Zoltán Kodály",
-        "Franz Liszt"
+        "William the Conqueror",
+        "Alfred the Great",
+        "Henry VIII",
+        "Edward the Confessor"
       ],
       "correctIndex": 3,
       "odds": 3,
-      "category": "General knowledge",
-      "funFact": "He was a dazzling piano showman of the 1800s.",
-      "ref": "general-0982"
+      "category": "History",
+      "funFact": "He died just days after his new church was consecrated.",
+      "ref": "history-0303"
     }
   ]
 }

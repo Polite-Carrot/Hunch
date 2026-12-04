@@ -3,116 +3,116 @@
   "number": 10,
   "questions": [
     {
-      "question": "What does a plaster cast do for a broken arm?",
+      "question": "What are the three main states of matter?",
       "options": [
-        "Cools it down",
-        "Stops it itching",
-        "Holds the bone still",
-        "Makes the bone grow"
+        "Ice, snow and rain",
+        "Solid, liquid and gas",
+        "Hard, soft and runny",
+        "Hot, warm and cold"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Water can be all three.",
+      "ref": "science-0582"
+    },
+    {
+      "question": "Which English hills are famous for villages built of honey-coloured stone?",
+      "options": [
+        "The Pennines",
+        "The Chilterns",
+        "The Cotswolds",
+        "The Mendips"
       ],
       "correctIndex": 2,
       "odds": 1,
-      "category": "Science",
-      "funFact": "It keeps everything in place while it heals.",
-      "ref": "science-0781"
-    },
-    {
-      "question": "Which is England’s second-largest city by population?",
-      "options": [
-        "Liverpool",
-        "Leeds",
-        "Manchester",
-        "Birmingham"
-      ],
-      "correctIndex": 3,
-      "odds": 1,
       "category": "Geography",
-      "funFact": "It lies in the West Midlands.",
-      "ref": "geography-0829"
+      "funFact": "Their golden limestone glows warmly in the sunshine.",
+      "ref": "geography-0752"
     },
     {
-      "question": "On about which date is the shortest day of the year in the UK?",
+      "question": "Which subtitle is given to Star Wars Episode IV, the first film released?",
       "options": [
-        "21 June",
-        "21 March",
-        "1 January",
-        "21 December"
+        "A New Hope",
+        "The Empire Strikes Back",
+        "The Phantom Menace",
+        "Return of the Jedi"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Space",
-      "funFact": "After it, daylight hours slowly begin to grow.",
-      "ref": "space-0816"
+      "funFact": "It first reached cinemas in 1977.",
+      "ref": "space-0818"
     },
     {
-      "question": "Which lighthouse keeper’s daughter rowed out to rescue shipwreck survivors in 1838?",
+      "question": "Who was the first Tudor king of England?",
       "options": [
-        "Grace O’Malley",
-        "Ada Lovelace",
-        "Edith Cavell",
-        "Grace Darling"
+        "Henry VII",
+        "Henry VIII",
+        "Richard III",
+        "Edward VI"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "odds": 2,
       "category": "History",
-      "funFact": "The lighthouse stood on the Farne Islands, off Northumberland.",
-      "ref": "history-0659"
+      "funFact": "Henry VII won the crown at the Battle of Bosworth in 1485.",
+      "ref": "history-0141"
     },
     {
-      "question": "Which whale produces ambergris, once used in perfume?",
+      "question": "Which giant South American snake is among the heaviest in the world?",
       "options": [
-        "Blue whale",
-        "Humpback",
-        "Beluga",
-        "Sperm whale"
+        "Black mamba",
+        "Rattlesnake",
+        "Green anaconda",
+        "Grass snake"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Nature",
-      "funFact": "It forms in the whale’s gut and can wash up on beaches.",
-      "ref": "nature-0518"
+      "funFact": "It lives in swamps and slow rivers.",
+      "ref": "nature-0633"
     },
     {
-      "question": "Which musical term tells a player to play loudly?",
+      "question": "Which high-kicking dance is famously performed at the Moulin Rouge in Paris?",
       "options": [
-        "Adagio",
-        "Largo",
-        "Piano",
-        "Forte"
+        "The foxtrot",
+        "The polka",
+        "The waltz",
+        "The can-can"
       ],
       "correctIndex": 3,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "“Forte” is Italian for “strong”; “piano” means soft.",
-      "ref": "general-0201"
+      "funFact": "Dancers flick up their frilly skirts in a line.",
+      "ref": "general-0955"
     },
     {
-      "question": "What does “e.g.” stand for?",
+      "question": "What is (12 + 8) × 6 − 2?",
       "options": [
-        "Id est",
-        "Ergo gratia",
-        "Exempli gratia",
-        "Et cetera"
-      ],
-      "correctIndex": 2,
-      "odds": 3,
-      "category": "Words",
-      "funFact": "“e.g.” is Latin “exempli gratia” — “for the sake of example”.",
-      "ref": "words-0117"
-    },
-    {
-      "question": "Which US state is nicknamed the “Land of 10,000 Lakes”?",
-      "options": [
-        "Minnesota",
-        "Michigan",
-        "Wisconsin",
-        "Maine"
+        "118",
+        "117",
+        "80",
+        "116"
       ],
       "correctIndex": 0,
       "odds": 3,
-      "category": "Geography",
-      "funFact": "It really has more than 11,000 of them.",
-      "ref": "geography-0610"
+      "category": "Maths",
+      "funFact": "Brackets first: 12 + 8 = 20, × 6 = 120, − 2 = 118.",
+      "ref": "g:brackets:50016"
+    },
+    {
+      "question": "Which pen name did Carlo Lorenzini use for “The Adventures of Pinocchio”?",
+      "options": [
+        "Carlo Collodi",
+        "Carlo Verdi",
+        "Carlo Rossi",
+        "Carlo Calvino"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "He took it from his mother’s home town.",
+      "ref": "words-0843"
     }
   ]
 }

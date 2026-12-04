@@ -3,46 +3,46 @@
   "number": 26,
   "questions": [
     {
-      "question": "What did people use a spinning wheel to make?",
+      "question": "What did Victorian schoolchildren often write on?",
       "options": [
-        "Thread",
-        "Bread",
-        "Paper",
-        "Flour"
+        "Slate boards",
+        "Paper towels",
+        "Computer screens",
+        "Plastic sheets"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "History",
-      "funFact": "It twisted wool or flax fibres into yarn for weaving cloth.",
-      "ref": "history-1005"
+      "funFact": "They scratched words with chalk on small slate boards.",
+      "ref": "history-0319"
     },
     {
-      "question": "What is the highest-value Bank of England note in everyday use?",
+      "question": "Which dance from Argentina is performed by couples in a close hold?",
       "options": [
-        "£5",
-        "£20",
-        "£100",
-        "£50"
+        "The tango",
+        "The jig",
+        "The conga",
+        "The polka"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "The £50 note is the biggest note you are likely to see in a shop.",
-      "ref": "general-0522"
+      "funFact": "It began in Buenos Aires.",
+      "ref": "general-0429"
     },
     {
-      "question": "Which small mammal digs tunnels and has tiny eyes and velvety fur?",
+      "question": "What do trees form in winter that open into leaves in spring?",
       "options": [
-        "A mole",
-        "A rabbit",
-        "A hedgehog",
-        "A squirrel"
+        "Buds",
+        "Cones",
+        "Roots",
+        "Berries"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Moles leave behind little hills of soil called molehills.",
-      "ref": "nature-0316"
+      "funFact": "Tight little buds hold the new leaves folded up inside.",
+      "ref": "nature-0809"
     },
     {
       "question": "Which side of the body does the left half of your brain mainly control?",
@@ -59,60 +59,60 @@
       "ref": "science-0930"
     },
     {
-      "question": "Which island in the Irish Sea has its own parliament, the Tynwald?",
+      "question": "Which country’s flag shows a red dragon?",
       "options": [
-        "Anglesey",
-        "Rathlin Island",
-        "The Isle of Man",
-        "Lambay Island"
+        "England",
+        "Scotland",
+        "Wales",
+        "Ireland"
       ],
       "correctIndex": 2,
       "odds": 2,
       "category": "Geography",
-      "funFact": "Its TT motorcycle races are held on public roads.",
-      "ref": "geography-0585"
+      "funFact": "The red dragon, Y Ddraig Goch, has been a Welsh symbol for centuries.",
+      "ref": "geography-0159"
     },
     {
-      "question": "What is a pair of stars that orbit each other called?",
+      "question": "Which astronomer, who wore a metal nose, charted stars before telescopes?",
       "options": [
-        "A binary star",
-        "A twin nebula",
-        "A double comet",
-        "A star cluster"
+        "Johannes Kepler",
+        "Nicolaus Copernicus",
+        "Tycho Brahe",
+        "Edmond Halley"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Space",
-      "funFact": "Binary stars are common – lots of the stars we see are actually pairs.",
-      "ref": "space-0205"
+      "funFact": "He lost part of his nose in a duel and wore a replacement.",
+      "ref": "space-0349"
     },
     {
-      "question": "Who wrote “Don Quixote”?",
+      "question": "Which poet wrote “Because I could not stop for Death”?",
       "options": [
-        "Miguel de Cervantes",
-        "Lope de Vega",
-        "Gabriel García Márquez",
-        "Dante Alighieri"
-      ],
-      "correctIndex": 0,
-      "odds": 3,
-      "category": "Words",
-      "funFact": "Don Quixote famously charges at windmills he thinks are giants.",
-      "ref": "words-0198"
-    },
-    {
-      "question": "Which company invented the Post-it Note?",
-      "options": [
-        "Bic",
-        "Kodak",
-        "Xerox",
-        "3M"
+        "Sylvia Plath",
+        "Christina Rossetti",
+        "Elizabeth Browning",
+        "Emily Dickinson"
       ],
       "correctIndex": 3,
       "odds": 3,
-      "category": "General knowledge",
-      "funFact": "Its gentle glue came from a failed attempt to make a strong one.",
-      "ref": "general-0295"
+      "category": "Words",
+      "funFact": "Most of her poems were published only after she died.",
+      "ref": "words-0745"
+    },
+    {
+      "question": "What is 25 × 19?",
+      "options": [
+        "479",
+        "475",
+        "456",
+        "500"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "25 × 19 = 475.",
+      "ref": "g:times2d:50018"
     }
   ]
 }

@@ -17,102 +17,102 @@
       "ref": "nature-0133"
     },
     {
-      "question": "Complete the saying: “Two wrongs don’t make a ___”.",
+      "question": "In “Rumpelstiltskin”, what is the little man asked to spin straw into?",
       "options": [
-        "Win",
-        "Right",
-        "Rule",
-        "Lie"
+        "Rope",
+        "Silk",
+        "Wool",
+        "Gold"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Words",
-      "funFact": "Being unkind back does not fix things.",
-      "ref": "words-0800"
+      "funFact": "The miller boasted that his daughter could do this.",
+      "ref": "words-0713"
     },
     {
-      "question": "How many teeth are in a full adult set, including wisdom teeth?",
+      "question": "What do we call a section of DNA that holds the instructions for one trait?",
       "options": [
-        "28",
-        "36",
-        "32",
-        "20"
+        "A tissue",
+        "A cell",
+        "An organ",
+        "A gene"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Science",
-      "funFact": "Children have just 20 baby teeth.",
-      "ref": "science-0169"
+      "funFact": "Humans have around twenty thousand of them.",
+      "ref": "science-0508"
     },
     {
-      "question": "Which Baroque composer wrote the “Brandenburg Concertos”?",
+      "question": "Which Italian dish of thin raw beef slices is named after a Venetian painter?",
       "options": [
-        "Purcell",
-        "Vivaldi",
-        "J. S. Bach",
-        "Haydn"
+        "Ossobuco",
+        "Bresaola",
+        "Saltimbocca",
+        "Carpaccio"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "There are six, dedicated to the Margrave of Brandenburg.",
-      "ref": "general-0759"
+      "funFact": "Its red colour reminded its inventor of the painter’s work.",
+      "ref": "general-0550"
     },
     {
-      "question": "What is the Harvest Moon?",
+      "question": "What is a pair of stars that orbit each other called?",
       "options": [
-        "Full moon nearest autumn",
-        "The first new moon of spring",
-        "A moon seen only at dawn",
-        "A moon coloured like wheat"
+        "A binary star",
+        "A twin nebula",
+        "A double comet",
+        "A star cluster"
       ],
       "correctIndex": 0,
       "odds": 2,
       "category": "Space",
-      "funFact": "Farmers once worked late by its bright light.",
-      "ref": "space-0454"
+      "funFact": "Binary stars are common – lots of the stars we see are actually pairs.",
+      "ref": "space-0205"
     },
     {
-      "question": "Which Australian outlaw wore homemade iron armour at Glenrowan in 1880?",
+      "question": "What is 10 + 8 × 6?",
       "options": [
-        "Ned Kelly",
-        "Ben Hall",
-        "Captain Moonlite",
-        "Dan Morgan"
+        "56",
+        "63",
+        "58",
+        "59"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "odds": 2,
-      "category": "History",
-      "funFact": "The armour was hammered out of plough parts.",
-      "ref": "history-0864"
+      "category": "Maths",
+      "funFact": "Multiply first: 8 × 6 = 48, then add 10 to get 58.",
+      "ref": "g:order:50017"
     },
     {
-      "question": "Which strait separates the US state of Florida from Cuba?",
+      "question": "Which Roman general famously crossed the Rubicon?",
       "options": [
-        "The Straits of Florida",
-        "The Yucatán Channel",
-        "The Bahama Banks",
-        "The Windward Passage"
+        "Mark Antony",
+        "Pompey",
+        "Julius Caesar",
+        "Augustus"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "History",
+      "funFact": "Caesar crossed the Rubicon river with his army in 49 BC, starting a civil war.",
+      "ref": "history-0164"
+    },
+    {
+      "question": "What is the capital of Tanzania?",
+      "options": [
+        "Arusha",
+        "Zanzibar City",
+        "Dodoma",
+        "Dar es Salaam"
+      ],
+      "correctIndex": 2,
       "odds": 3,
       "category": "Geography",
-      "funFact": "The warm Gulf Stream begins to flow through it.",
-      "ref": "geography-0797"
-    },
-    {
-      "question": "Which pen name did Carlo Lorenzini use for “The Adventures of Pinocchio”?",
-      "options": [
-        "Carlo Collodi",
-        "Carlo Verdi",
-        "Carlo Rossi",
-        "Carlo Calvino"
-      ],
-      "correctIndex": 0,
-      "odds": 3,
-      "category": "Words",
-      "funFact": "He took it from his mother’s home town.",
-      "ref": "words-0843"
+      "funFact": "Dodoma is the capital of Tanzania. Dar es Salaam is another city there.",
+      "ref": "cap-tanzania"
     }
   ]
 }

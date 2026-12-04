@@ -13,7 +13,7 @@ const require = createRequire(import.meta.url);
 globalThis.window = globalThis;
 require('../content/endless-bank/questions.js');
 require('../content/endless-bank/bank.js');
-const { statics, rng, hash } = globalThis.Bank;
+const { statics, rng, hash, generate, GENERATORS } = globalThis.Bank;
 
 const LAUNCH = readFileSync('src/config.ts', 'utf8').match(/LAUNCH_DATE = '(\d{4}-\d{2}-\d{2})'/)[1];
 const PUZZLES = 'public/puzzles';
@@ -28,15 +28,23 @@ export const PACKS = [
   { id: 'history', title: 'History', icon: '🏛️', colour: '#d8a35a', blurb: 'Empires, inventions and turning points', levels: 10 },
   { id: 'words', title: 'Words', icon: '📖', colour: '#ff5d8f', blurb: 'Meanings, origins and wordplay', levels: 10 },
   { id: 'general', title: 'General Knowledge', icon: '💡', colour: '#16c7c0', blurb: 'A bit of everything', levels: 10 },
+  // Hard and extra-hard only, so every level pays 2/1 or 3/1.
+  {
+    id: 'maths', title: 'Maths', icon: '➗', colour: '#ffd028', blurb: 'Primes, powers, ratios and trick sums', levels: 10,
+    mix: [[1, [0, 0, 6, 2]], [10, [0, 0, 2, 6]]],
+  },
 ];
+// Maths: the easy stuff is binned. Hand-written hard/extra-hard questions, plus the
+// harder generators (worked out, so never wrong); about one maths question in three is generated.
+const MATHS_GENERATORS = { hard: ['order'], xhard: ['times2d', 'cube', 'power2', 'prime', 'brackets', 'roman3'] };
+const MATHS_GENERATED_EVERY = 3;
 const CATEGORY_LABEL = { ...Object.fromEntries(PACKS.map((p) => [p.id, p.title])), general: 'General knowledge' };
-const ODDS = { easy: 1, normal: 1, hard: 2, xhard: 3 };
-const DIFFS = ['easy', 'normal', 'hard', 'xhard'];
-// Questions per difficulty at level 1 and at the last anchor; levels between blend.
-const LEVEL_MIX = [
+const DEFAULT_MIX = [
   [1, [3, 3, 1, 1]],
   [10, [0, 2, 3, 3]],
 ];
+const ODDS = { easy: 1, normal: 1, hard: 2, xhard: 3 };
+const DIFFS = ['easy', 'normal', 'hard', 'xhard'];
 const DAILY_SLOTS = ['easy', 'normal', 'normal', 'hard', 'hard', 'hard', 'xhard', 'xhard'];
 
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -59,11 +67,22 @@ const usedFacts = new Set([...used].map((t) => factOf.get(t)).filter(Boolean));
 // ── Pools: written + table questions (no generated maths), shuffled per category/difficulty ──
 const pools = {};
 for (const q of statics) {
-  if (q.category === 'maths') continue;
+  if (q.category === 'maths' && !(q.difficulty in MATHS_GENERATORS)) continue; // too easy
   ((pools[q.category] ??= {})[q.difficulty] ??= []).push(q);
 }
+// Generated maths: a long, seeded supply per difficulty, cycling through the generators.
+const generated = {};
+for (const [d, kinds] of Object.entries(MATHS_GENERATORS)) {
+  const seen = new Set();
+  generated[d] = [];
+  for (let seed = 1; generated[d].length < 600 && seed < 20000; seed++) {
+    const q = generate(kinds[seed % kinds.length], 50000 + seed);
+    if (!seen.has(q.q)) seen.add(q.q), generated[d].push(q);
+  }
+}
+const mathsTaken = { hard: 0, xhard: 0 };
 for (const c of Object.keys(pools))
-  for (const d of DIFFS) {
+  for (const d of DIFFS.filter((d) => pools[c][d])) {
     const r = rng(hash(`hunch:${c}:${d}`));
     pools[c][d].sort((a, b) => a.id.localeCompare(b.id));
     for (let i = pools[c][d].length - 1; i > 0; i--) {
@@ -73,7 +92,9 @@ for (const c of Object.keys(pools))
   }
 
 function take(category, difficulty) {
-  const pool = pools[category][difficulty];
+  let pool = pools[category][difficulty];
+  if (category === 'maths' && (++mathsTaken[difficulty] % MATHS_GENERATED_EVERY === 0 || !pool.some((q) => !usedFacts.has(q.fact))))
+    pool = generated[difficulty];
   const i = pool.findIndex((q) => !usedFacts.has(q.fact) && !used.has(norm(q.q)));
   if (i < 0) throw new Error(`Bank ran out of ${difficulty} ${category} questions`);
   const [q] = pool.splice(i, 1);
@@ -101,7 +122,7 @@ function toHunch(q) {
   };
 }
 
-function mixFor(level) {
+function mixFor(level, LEVEL_MIX = DEFAULT_MIX) {
   const last = LEVEL_MIX.at(-1);
   if (level >= last[0]) return last[1];
   let i = 0;
@@ -122,7 +143,7 @@ for (const p of PACKS) {
   const pack = existingPacks[p.id] ?? { id: p.id, levels: [] };
   Object.assign(pack, { id: p.id, title: p.title, icon: p.icon, colour: p.colour, blurb: p.blurb });
   for (let L = pack.levels.length + 1; L <= p.levels; L++) {
-    const mix = mixFor(L);
+    const mix = mixFor(L, p.mix);
     const questions = DIFFS.flatMap((d, k) => Array.from({ length: mix[k] }, () => take(p.id, d)));
     pack.levels.push({ questions });
     newLevels++;
@@ -137,17 +158,18 @@ const arg = process.argv.indexOf('--until');
 const now = new Date();
 const until = arg > 0 ? process.argv[arg + 1] : new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 2, 0)).toISOString().slice(0, 10);
 const toKey = (d) => d.toISOString().slice(0, 10);
-const cats = PACKS.map((p) => p.id);
+const cats = PACKS.map((p) => p.id).filter((c) => c !== 'maths');
 let newDays = 0;
 for (let d = new Date(LAUNCH + 'T00:00:00Z'); toKey(d) <= until; d.setUTCDate(d.getUTCDate() + 1)) {
   const date = toKey(d);
   const file = `${PUZZLES}/${date}.json`;
   if (existsSync(file)) continue;
   const number = Math.round((d - new Date(LAUNCH + 'T00:00:00Z')) / 864e5) + 1;
-  // Eight slots across seven categories: a seeded rotation, never the same category twice in a row.
+  // Eight slots, eight categories: the seven others in a seeded order, with maths
+  // dropped into one of the hard / extra-hard slots (never an easy one).
   const r = rng(hash(`hunch:daily:${date}`));
-  const order = [...cats].sort(() => r() - 0.5);
-  const slotCats = [...order, order.find((c) => c !== order[6] && c !== order[0])];
+  const slotCats = [...cats].sort(() => r() - 0.5);
+  slotCats.splice(3 + Math.floor(r() * 5), 0, 'maths');
   const questions = DAILY_SLOTS.map((diff, i) => take(slotCats[i], diff));
   write(file, { date, number, questions });
   newDays++;

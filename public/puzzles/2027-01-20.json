@@ -3,88 +3,102 @@
   "number": 49,
   "questions": [
     {
-      "question": "What do we call a passage dug through a mountain for trains or cars?",
+      "question": "What do we call a large, very dry area of land?",
       "options": [
-        "A canyon",
-        "A pier",
-        "A crater",
-        "A tunnel"
+        "A swamp",
+        "A forest",
+        "A jungle",
+        "A desert"
       ],
       "correctIndex": 3,
       "odds": 1,
       "category": "Geography",
-      "funFact": "Some are many kilometres long.",
-      "ref": "geography-0813"
+      "funFact": "Deserts get very little rain. Not all are hot — Antarctica is a desert too.",
+      "ref": "geography-0104"
     },
     {
-      "question": "How many chambers does the human heart have?",
+      "question": "What do we call the tube-and-plunger tool used to give an injection?",
       "options": [
-        "4",
-        "2",
-        "3",
-        "6"
+        "A syringe",
+        "A pipette stand",
+        "A thermometer",
+        "A funnel"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "Science",
-      "funFact": "Two atria on top and two ventricles below.",
-      "ref": "science-0233"
+      "funFact": "Pushing the plunger forces the medicine out through the needle.",
+      "ref": "science-0728"
     },
     {
-      "question": "Which can be seen from more places on Earth?",
+      "question": "Which astronomer presented the 1980 TV series “Cosmos”?",
       "options": [
-        "They’re exactly equal",
-        "A solar eclipse",
-        "A lunar eclipse",
-        "Neither can be seen"
+        "Carl Sagan",
+        "Stephen Hawking",
+        "Patrick Moore",
+        "Neil Armstrong"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Space",
-      "funFact": "Anyone on Earth’s night side can see the Moon darken.",
-      "ref": "space-1041"
+      "funFact": "His series made space a hit with viewers around the world.",
+      "ref": "space-0328"
     },
     {
-      "question": "Which British snake is harmless, olive green and often found near ponds?",
+      "question": "What is a triangle with no equal sides called?",
       "options": [
-        "The smooth snake",
-        "The adder",
-        "The coral snake",
-        "The grass snake"
+        "Scalene",
+        "Isosceles",
+        "Equilateral",
+        "Obtuse"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "odds": 2,
-      "category": "Nature",
-      "funFact": "It swims well and feeds on frogs.",
-      "ref": "nature-0404"
+      "category": "Maths",
+      "funFact": "Scalene triangles have three different side lengths.",
+      "ref": "maths-0043"
     },
     {
-      "question": "In which German city were Nazi leaders tried after World War II?",
+      "question": "Which sea turtle is the largest in the world?",
       "options": [
-        "Munich",
-        "Hamburg",
-        "Berlin",
-        "Nuremberg"
-      ],
-      "correctIndex": 3,
-      "odds": 2,
-      "category": "History",
-      "funFact": "Judges from four Allied nations sat on the court.",
-      "ref": "history-0869"
-    },
-    {
-      "question": "Which UK supermarket uses the slogan “Every little helps”?",
-      "options": [
-        "Sainsbury’s",
-        "Asda",
-        "Tesco",
-        "Morrisons"
+        "Green turtle",
+        "Loggerhead",
+        "Leatherback",
+        "Hawksbill"
       ],
       "correctIndex": 2,
       "odds": 2,
+      "category": "Nature",
+      "funFact": "Its shell is leathery, and it can weigh over 500 kg.",
+      "ref": "nature-0722"
+    },
+    {
+      "question": "Which British surgeon pioneered using carbolic acid to keep operations germ-free?",
+      "options": [
+        "James Simpson",
+        "Humphry Davy",
+        "Joseph Lister",
+        "Edward Jenner"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "History",
+      "funFact": "His spray cut deaths from infection after surgery.",
+      "ref": "history-0368"
+    },
+    {
+      "question": "How many players does a baseball team have on the field when fielding?",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "8"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
       "category": "General knowledge",
-      "funFact": "Its name mixes a tea seller’s initials with a surname.",
-      "ref": "general-0455"
+      "funFact": "Nine fielders cover the diamond, including the pitcher and catcher.",
+      "ref": "general-0229"
     },
     {
       "question": "What is the opposite of “ephemeral”?",
@@ -99,20 +113,6 @@
       "category": "Words",
       "funFact": "The opposite of “ephemeral” is “eternal”. The others mean something close to “ephemeral” or nothing like it.",
       "ref": "opp-ephemeral"
-    },
-    {
-      "question": "Tweezers are an example of which class of lever?",
-      "options": [
-        "Second-class",
-        "First-class",
-        "Fourth-class",
-        "Third-class"
-      ],
-      "correctIndex": 3,
-      "odds": 3,
-      "category": "Science",
-      "funFact": "The effort is applied between the pivot and the load.",
-      "ref": "science-0775"
     }
   ]
 }

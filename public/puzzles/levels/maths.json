@@ -1,0 +1,1169 @@
+{
+  "id": "maths",
+  "title": "Maths",
+  "icon": "➗",
+  "colour": "#ffd028",
+  "blurb": "Primes, powers, ratios and trick sums",
+  "levels": [
+    {
+      "questions": [
+        {
+          "question": "What is a whole number above 1 that is not prime called?",
+          "options": [
+            "A perfect number",
+            "A composite number",
+            "A square number",
+            "An even number"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Composite numbers, like 4, 9 or 15, have factors other than 1 and themselves.",
+          "ref": "maths-0109"
+        },
+        {
+          "question": "What is an angle of more than 180° but less than 360° called?",
+          "options": [
+            "An acute angle",
+            "A straight angle",
+            "An obtuse angle",
+            "A reflex angle"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Reflex angles lie between 180° and 360°.",
+          "ref": "maths-0051"
+        },
+        {
+          "question": "What is 5 + 7 × 9?",
+          "options": [
+            "66",
+            "108",
+            "70",
+            "68"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 7 × 9 = 63, then add 5 to get 68.",
+          "ref": "g:order:50001"
+        },
+        {
+          "question": "I think of a number, multiply by 3, then subtract 4. I get 20. What was my number?",
+          "options": [
+            "4",
+            "16",
+            "8",
+            "12"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Reverse it: 20 + 4 = 24; 24 ÷ 3 = 8.",
+          "ref": "maths-0165"
+        },
+        {
+          "question": "A tank is 50 cm long, 20 cm wide and 30 cm high. How many litres does it hold?",
+          "options": [
+            "300 litres",
+            "30 litres",
+            "100 litres",
+            "3 litres"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "50 × 20 × 30 = 30,000 cm³ = 30 litres.",
+          "ref": "maths-0161"
+        },
+        {
+          "question": "What is 11 + 5 × 3?",
+          "options": [
+            "24",
+            "27",
+            "29",
+            "26"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 5 × 3 = 15, then add 11 to get 26.",
+          "ref": "g:order:50002"
+        },
+        {
+          "question": "You roll two fair dice. What is the chance of getting at least one six?",
+          "options": [
+            "12 in 36",
+            "10 in 36",
+            "11 in 36",
+            "1 in 3"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "No six on either: 5/6 × 5/6 = 25/36. So at least one six = 1 − 25/36 = 11/36.",
+          "ref": "maths-0115"
+        },
+        {
+          "question": "A cube has a total surface area of 54 cm². What is its volume?",
+          "options": [
+            "9 cm³",
+            "27 cm³",
+            "54 cm³",
+            "81 cm³"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Each of the 6 faces is 54 ÷ 6 = 9 cm², so a side is 3 cm. Volume = 3 × 3 × 3 = 27 cm³.",
+          "ref": "maths-0121"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What are the coordinates of the origin on a graph?",
+          "options": [
+            "(1, 1)",
+            "(0, 0)",
+            "(1, 0)",
+            "(0, 1)"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "The origin is where the x-axis and y-axis cross, at (0, 0).",
+          "ref": "maths-0101"
+        },
+        {
+          "question": "You roll two fair dice. What is the chance of getting a double six?",
+          "options": [
+            "1 in 12",
+            "1 in 18",
+            "1 in 36",
+            "1 in 6"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Each die has a 1 in 6 chance of a six: 1/6 × 1/6 = 1/36.",
+          "ref": "maths-0099"
+        },
+        {
+          "question": "What is 10 + 2 × 2?",
+          "options": [
+            "4",
+            "14",
+            "19",
+            "15"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 2 × 2 = 4, then add 10 to get 14.",
+          "ref": "g:order:50003"
+        },
+        {
+          "question": "What number comes next: 2, 6, 18, 54, …?",
+          "options": [
+            "108",
+            "160",
+            "162",
+            "72"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Each number is 3 times the one before: 54 × 3 = 162.",
+          "ref": "maths-0106"
+        },
+        {
+          "question": "What is the sum of all the whole numbers from 1 to 20?",
+          "options": [
+            "200",
+            "190",
+            "420",
+            "210"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Pair them up: 20 × 21 ÷ 2 = 210.",
+          "ref": "maths-0156"
+        },
+        {
+          "question": "What is 9 + 7 × 2?",
+          "options": [
+            "32",
+            "22",
+            "27",
+            "23"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 7 × 2 = 14, then add 9 to get 23.",
+          "ref": "g:order:50004"
+        },
+        {
+          "question": "What is 4 cubed?",
+          "options": [
+            "70",
+            "64",
+            "62",
+            "67"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "4 cubed is 4 × 4 × 4 = 64.",
+          "ref": "g:cube:50001"
+        },
+        {
+          "question": "A bat and ball cost £1.10. The bat costs £1 more than the ball. What is the ball?",
+          "options": [
+            "15p",
+            "10p",
+            "5p",
+            "1p"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Ball 5p, bat £1.05: total £1.10. If the ball were 10p, the bat would be £1.10.",
+          "ref": "maths-0060"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What is the square root of 169?",
+          "options": [
+            "12",
+            "14",
+            "17",
+            "13"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "13 × 13 = 169, so the square root of 169 is 13.",
+          "ref": "maths-0006"
+        },
+        {
+          "question": "Four friends have a mean age of 10. A 15-year-old joins. What is the new mean?",
+          "options": [
+            "12",
+            "12.5",
+            "10",
+            "11"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "4 × 10 = 40 years. 40 + 15 = 55, and 55 ÷ 5 = 11.",
+          "ref": "maths-0108"
+        },
+        {
+          "question": "What is 11 + 4 × 3?",
+          "options": [
+            "21",
+            "23",
+            "45",
+            "27"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 4 × 3 = 12, then add 11 to get 23.",
+          "ref": "g:order:50005"
+        },
+        {
+          "question": "How many faces does a square-based pyramid have?",
+          "options": [
+            "5",
+            "6",
+            "8",
+            "4"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "One square base plus four triangular sides = 5 faces.",
+          "ref": "maths-0042"
+        },
+        {
+          "question": "What is 15% of 80?",
+          "options": [
+            "8",
+            "10",
+            "15",
+            "12"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "10% of 80 is 8 and 5% is 4, so 15% is 8 + 4 = 12.",
+          "ref": "maths-0007"
+        },
+        {
+          "question": "What is Euler’s number, e, to two decimal places?",
+          "options": [
+            "2.71",
+            "2.72",
+            "3.14",
+            "1.62"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "e = 2.71828…, which rounds up to 2.72.",
+          "ref": "maths-0065"
+        },
+        {
+          "question": "What is 2 to the power of 7?",
+          "options": [
+            "127",
+            "128",
+            "132",
+            "136"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Doubling 2 again and again, 7 twos multiplied together make 128.",
+          "ref": "g:power2:50002"
+        },
+        {
+          "question": "Which mathematician reputedly added up 1 to 100 in moments as a schoolboy?",
+          "options": [
+            "Leibniz",
+            "Riemann",
+            "Gauss",
+            "Euler"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Carl Friedrich Gauss paired 1+100, 2+99… making 50 pairs of 101 = 5,050.",
+          "ref": "maths-0120"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What is 6 + 7 × 5?",
+          "options": [
+            "44",
+            "41",
+            "65",
+            "39"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 7 × 5 = 35, then add 6 to get 41.",
+          "ref": "g:order:50006"
+        },
+        {
+          "question": "How big is each inside angle of a regular hexagon?",
+          "options": [
+            "135°",
+            "120°",
+            "108°",
+            "60°"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Angles total (6 − 2) × 180 = 720°, and 720 ÷ 6 = 120°.",
+          "ref": "maths-0040"
+        },
+        {
+          "question": "What is 7 × 13?",
+          "options": [
+            "93",
+            "81",
+            "91",
+            "97"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "7 × 13 = 91. It looks like a prime number, but it isn’t!",
+          "ref": "maths-0014"
+        },
+        {
+          "question": "What is 3 + 9 × 8?",
+          "options": [
+            "75",
+            "77",
+            "79",
+            "71"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 9 × 8 = 72, then add 3 to get 75.",
+          "ref": "g:order:50007"
+        },
+        {
+          "question": "A £20 shirt is reduced by a quarter in a sale. What is the new price?",
+          "options": [
+            "£15",
+            "£5",
+            "£16",
+            "£18"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "A quarter of £20 is £5, so £20 − £5 = £15.",
+          "ref": "maths-0049"
+        },
+        {
+          "question": "What is pi (π) to two decimal places?",
+          "options": [
+            "3.14",
+            "3.16",
+            "3.41",
+            "3.12"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "π is about 3.14159… — the distance round a circle divided by the distance across it.",
+          "ref": "maths-0017"
+        },
+        {
+          "question": "What is the next prime number after 172?",
+          "options": [
+            "173",
+            "183",
+            "175",
+            "177"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "The next number with no factors except 1 and itself is 173.",
+          "ref": "g:prime:50003"
+        },
+        {
+          "question": "In how many different orders can 3 friends stand in a queue?",
+          "options": [
+            "6",
+            "12",
+            "9",
+            "3"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "3 × 2 × 1 = 6 orders.",
+          "ref": "maths-0176"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "How many vertices (corners) does a triangular prism have?",
+          "options": [
+            "6",
+            "8",
+            "9",
+            "5"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Two triangular ends with 3 corners each: 3 + 3 = 6.",
+          "ref": "maths-0047"
+        },
+        {
+          "question": "What is 6 + 6 × 4?",
+          "options": [
+            "37",
+            "27",
+            "28",
+            "30"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 6 × 4 = 24, then add 6 to get 30.",
+          "ref": "g:order:50008"
+        },
+        {
+          "question": "What is the highest common factor of 12 and 18?",
+          "options": [
+            "6",
+            "3",
+            "2",
+            "36"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "12: 1,2,3,4,6,12. 18: 1,2,3,6,9,18. Biggest shared is 6.",
+          "ref": "maths-0166"
+        },
+        {
+          "question": "A shirt costs £12 after 20% off. What was its price before the sale?",
+          "options": [
+            "£16",
+            "£15",
+            "£13.20",
+            "£14.40"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "£12 is 80% of the price, so 1% is 15p and 100% is £15.",
+          "ref": "maths-0188"
+        },
+        {
+          "question": "What is the next prime number after 89?",
+          "options": [
+            "93",
+            "97",
+            "91",
+            "95"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "91 = 7 × 13, 93 = 3 × 31 and 95 = 5 × 19, so the next prime is 97.",
+          "ref": "maths-0008"
+        },
+        {
+          "question": "What is (7 + 8) × 7 − 13?",
+          "options": [
+            "95",
+            "92",
+            "93",
+            "82"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Brackets first: 7 + 8 = 15, × 7 = 105, − 13 = 92.",
+          "ref": "g:brackets:50004"
+        },
+        {
+          "question": "Which of these numbers is prime?",
+          "options": [
+            "91",
+            "57",
+            "83",
+            "87"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "87 = 3 × 29, 91 = 7 × 13, 57 = 3 × 19. 83 has no factors.",
+          "ref": "maths-0172"
+        },
+        {
+          "question": "How many rectangles of any size (squares included) are in a 2 × 2 grid of squares?",
+          "options": [
+            "4",
+            "5",
+            "9",
+            "8"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "4 small + 4 two-square + 1 big = 9.",
+          "ref": "maths-0183"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What is 3 + 5 × 4?",
+          "options": [
+            "22",
+            "23",
+            "32",
+            "24"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 5 × 4 = 20, then add 3 to get 23.",
+          "ref": "g:order:50009"
+        },
+        {
+          "question": "What comes next: 3, 5, 9, 17, 33, …?",
+          "options": [
+            "65",
+            "66",
+            "49",
+            "50"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "The gaps double: +2, +4, +8, +16, so next is +32 = 65.",
+          "ref": "maths-0160"
+        },
+        {
+          "question": "Blue and white paint are mixed 2 : 3. How much blue is in 20 litres of the mix?",
+          "options": [
+            "6 litres",
+            "12 litres",
+            "8 litres",
+            "10 litres"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "2 + 3 = 5 parts; 20 ÷ 5 = 4; 2 × 4 = 8 litres.",
+          "ref": "maths-0159"
+        },
+        {
+          "question": "What is 7 + 3 × 8?",
+          "options": [
+            "32",
+            "31",
+            "29",
+            "36"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 3 × 8 = 24, then add 7 to get 31.",
+          "ref": "g:order:50010"
+        },
+        {
+          "question": "What year is MCXXXV in Roman numerals?",
+          "options": [
+            "1145",
+            "1235",
+            "1035",
+            "1135"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "MCXXXV is 1135.",
+          "ref": "g:roman3:50005"
+        },
+        {
+          "question": "How many diagonals does a hexagon have?",
+          "options": [
+            "9",
+            "6",
+            "3",
+            "12"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "n(n − 3) ÷ 2 = 6 × 3 ÷ 2 = 9.",
+          "ref": "maths-0055"
+        },
+        {
+          "question": "For any convex solid, faces + vertices − edges equals what?",
+          "options": [
+            "2",
+            "1",
+            "0",
+            "4"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Euler’s formula. A cube: 6 + 8 − 12 = 2.",
+          "ref": "maths-0061"
+        },
+        {
+          "question": "What is 24 × 12?",
+          "options": [
+            "312",
+            "291",
+            "284",
+            "288"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "24 × 12 = 288.",
+          "ref": "g:times2d:50006"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What is a whole number that can be positive, negative or zero called?",
+          "options": [
+            "An integer",
+            "A natural number",
+            "A decimal",
+            "A fraction"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Integers are …, minus 2, minus 1, 0, 1, 2, … Natural numbers don’t include negatives.",
+          "ref": "maths-0102"
+        },
+        {
+          "question": "What is the mode of 3, 7, 7, 2, 9?",
+          "options": [
+            "3",
+            "9",
+            "7",
+            "5.6"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "The mode is the most common value: 7 appears twice.",
+          "ref": "maths-0044"
+        },
+        {
+          "question": "What is 11 + 5 × 2?",
+          "options": [
+            "32",
+            "20",
+            "21",
+            "31"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 5 × 2 = 10, then add 11 to get 21.",
+          "ref": "g:order:50011"
+        },
+        {
+          "question": "What do the exterior angles of any convex polygon add up to?",
+          "options": [
+            "180°",
+            "It depends on the sides",
+            "540°",
+            "360°"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Walking round any convex polygon you turn one full circle: 360°.",
+          "ref": "maths-0058"
+        },
+        {
+          "question": "What is the sum of the first 12 odd numbers (1 + 3 + 5 + … + 23)?",
+          "options": [
+            "144",
+            "156",
+            "121",
+            "24"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "The first n odd numbers add up to n², so 12² = 144.",
+          "ref": "maths-0177"
+        },
+        {
+          "question": "What is 9 cubed?",
+          "options": [
+            "728",
+            "731",
+            "730",
+            "729"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "9 cubed is 9 × 9 × 9 = 729.",
+          "ref": "g:cube:50007"
+        },
+        {
+          "question": "What is the binary number 1011 in ordinary (base 10) numbers?",
+          "options": [
+            "11",
+            "13",
+            "9",
+            "7"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "1011 = 8 + 0 + 2 + 1 = 11.",
+          "ref": "maths-0123"
+        },
+        {
+          "question": "Who is called the “father of geometry” and wrote the “Elements”?",
+          "options": [
+            "Euclid",
+            "Pythagoras",
+            "Archimedes",
+            "Plato"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Euclid of Alexandria wrote the Elements around 300 BC.",
+          "ref": "maths-0053"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "How many sides does a dodecagon have?",
+          "options": [
+            "11",
+            "10",
+            "20",
+            "12"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "“Dodeca” means twelve. A shape with 10 sides is a decagon.",
+          "ref": "maths-0015"
+        },
+        {
+          "question": "In a class of 30, 3 in every 5 pupils are girls. How many are boys?",
+          "options": [
+            "15",
+            "10",
+            "18",
+            "12"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "2 in every 5 are boys: 30 ÷ 5 = 6, and 6 × 2 = 12.",
+          "ref": "maths-0046"
+        },
+        {
+          "question": "What is 3 + 3 × 2?",
+          "options": [
+            "9",
+            "14",
+            "5",
+            "8"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 3 × 2 = 6, then add 3 to get 9.",
+          "ref": "g:order:50012"
+        },
+        {
+          "question": "What is 2 to the power of 5?",
+          "options": [
+            "32",
+            "35",
+            "30",
+            "64"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Doubling 2 again and again, 5 twos multiplied together make 32.",
+          "ref": "g:power2:50008"
+        },
+        {
+          "question": "What is the smaller angle between a clock’s hands at 3:30?",
+          "options": [
+            "60°",
+            "75°",
+            "90°",
+            "80°"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Minute hand at 180°; hour hand halfway from 3 to 4 at 105°. 180 − 105 = 75°.",
+          "ref": "maths-0064"
+        },
+        {
+          "question": "Whose “last theorem” was finally proved by Andrew Wiles in the 1990s?",
+          "options": [
+            "Pythagoras",
+            "Euler",
+            "Fermat",
+            "Gauss"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Pierre de Fermat claimed a proof in 1637; Andrew Wiles proved it in 1994–95.",
+          "ref": "maths-0119"
+        },
+        {
+          "question": "What is the next prime number after 42?",
+          "options": [
+            "57",
+            "43",
+            "49",
+            "55"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "The next number with no factors except 1 and itself is 43.",
+          "ref": "g:prime:50009"
+        },
+        {
+          "question": "In which country did zero first get rules as a true number, around 628 AD?",
+          "options": [
+            "Rome",
+            "India",
+            "Greece",
+            "Egypt"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Brahmagupta in India set out the rules for using zero.",
+          "ref": "maths-0184"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which mathematician’s “triangle” has each number as the sum of the two above it?",
+          "options": [
+            "Euclid",
+            "Fibonacci",
+            "Newton",
+            "Pascal"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Pascal’s triangle starts 1; 1 1; 1 2 1; 1 3 3 1… named after Blaise Pascal.",
+          "ref": "maths-0098"
+        },
+        {
+          "question": "How many lines of symmetry does an equilateral triangle have?",
+          "options": [
+            "6",
+            "3",
+            "0",
+            "1"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "One line runs from each corner to the middle of the opposite side: 3 in all.",
+          "ref": "maths-0104"
+        },
+        {
+          "question": "What do the inside angles of a pentagon add up to?",
+          "options": [
+            "360°",
+            "450°",
+            "540°",
+            "720°"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "A pentagon splits into 3 triangles: 3 × 180° = 540°.",
+          "ref": "maths-0116"
+        },
+        {
+          "question": "What is (6 + 9) × 7 − 9?",
+          "options": [
+            "100",
+            "96",
+            "101",
+            "95"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Brackets first: 6 + 9 = 15, × 7 = 105, − 9 = 96.",
+          "ref": "g:brackets:50010"
+        },
+        {
+          "question": "Which Greek mathematician is said to have shouted “Eureka!” in his bath?",
+          "options": [
+            "Pythagoras",
+            "Euclid",
+            "Archimedes",
+            "Aristotle"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Archimedes realised the water he displaced measured his volume.",
+          "ref": "maths-0056"
+        },
+        {
+          "question": "What is the name of the ratio roughly equal to 1.618?",
+          "options": [
+            "Euler’s number",
+            "The golden ratio",
+            "The square root of 2",
+            "Pi"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "The golden ratio is (1 + √5) ÷ 2 ≈ 1.618.",
+          "ref": "maths-0062"
+        },
+        {
+          "question": "What year is MCCLXXVII in Roman numerals?",
+          "options": [
+            "1177",
+            "1277",
+            "1287",
+            "1377"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "MCCLXXVII is 1277.",
+          "ref": "g:roman3:50011"
+        },
+        {
+          "question": "Which of these numbers is divisible by 11?",
+          "options": [
+            "2,728",
+            "2,729",
+            "2,738",
+            "2,748"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "2,728 ÷ 11 = 248. Alternating digits: 2 − 7 + 2 − 8 = minus 11.",
+          "ref": "maths-0181"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "What is 10 + 7 × 2?",
+          "options": [
+            "14",
+            "24",
+            "34",
+            "29"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "Multiply first: 7 × 2 = 14, then add 10 to get 24.",
+          "ref": "g:order:50013"
+        },
+        {
+          "question": "How many sides does a nonagon have?",
+          "options": [
+            "10",
+            "8",
+            "11",
+            "9"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Maths",
+          "funFact": "A nonagon has 9 sides.",
+          "ref": "shape-nonagon"
+        },
+        {
+          "question": "What is 2 to the power of 10?",
+          "options": [
+            "1,024",
+            "1,000",
+            "512",
+            "2,048"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Doubling 2 ten times gives 1,024 — which is why a kilobyte is often 1,024 bytes.",
+          "ref": "maths-0009"
+        },
+        {
+          "question": "What is 29 × 28?",
+          "options": [
+            "812",
+            "841",
+            "814",
+            "816"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "29 × 28 = 812.",
+          "ref": "g:times2d:50012"
+        },
+        {
+          "question": "Pi Day is celebrated on which date?",
+          "options": [
+            "14 March",
+            "1 April",
+            "3 January",
+            "22 July"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Pi is 3.14, so fans use 3/14, the 14th of March.",
+          "ref": "maths-0173"
+        },
+        {
+          "question": "What is a number equal to the sum of its other factors, like 6, called?",
+          "options": [
+            "A Fibonacci number",
+            "A perfect number",
+            "A prime number",
+            "A square number"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "6’s other factors are 1, 2 and 3, and 1 + 2 + 3 = 6.",
+          "ref": "maths-0057"
+        },
+        {
+          "question": "What is 7 cubed?",
+          "options": [
+            "21",
+            "346",
+            "342",
+            "343"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "7 cubed is 7 × 7 × 7 = 343.",
+          "ref": "g:cube:50013"
+        },
+        {
+          "question": "A square has a perimeter of 36 cm. What is its area?",
+          "options": [
+            "81 cm²",
+            "144 cm²",
+            "72 cm²",
+            "36 cm²"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Maths",
+          "funFact": "Each side is 36 ÷ 4 = 9 cm, so the area is 9 × 9 = 81 cm².",
+          "ref": "maths-0117"
+        }
+      ]
+    }
+  ]
+}

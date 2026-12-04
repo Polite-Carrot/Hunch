@@ -17,102 +17,102 @@
       "ref": "nature-0787"
     },
     {
-      "question": "Which planet is named after the Roman god of war?",
+      "question": "How did the Space Shuttle land back on Earth?",
       "options": [
-        "Jupiter",
-        "Mars",
-        "Saturn",
-        "Mercury"
+        "On rocket legs",
+        "Using a giant balloon",
+        "By parachute into the sea",
+        "It glided like a plane"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Space",
-      "funFact": "Mars is named after the Roman god of war, perhaps because of its blood-red colour.",
-      "ref": "space-0125"
+      "funFact": "It touched down on a long runway.",
+      "ref": "space-0736"
     },
     {
-      "question": "Complete the proverb: “Too many cooks spoil the ___”.",
+      "question": "What is the plural of “sheep”?",
       "options": [
-        "Broth",
-        "Meal",
-        "Cake",
-        "Pie"
-      ],
-      "correctIndex": 0,
-      "odds": 1,
-      "category": "Words",
-      "funFact": "Too many people on a job can ruin it.",
-      "ref": "words-0312"
-    },
-    {
-      "question": "What does “LAN” stand for in computer networks?",
-      "options": [
-        "Linked Active Nodes",
-        "Local Area Network",
-        "Long Antenna Net",
-        "Large Access Node"
+        "sheeps",
+        "sheep",
+        "shoop",
+        "sheepes"
       ],
       "correctIndex": 1,
-      "odds": 2,
-      "category": "Science",
-      "funFact": "A school or office often has one.",
-      "ref": "science-0846"
+      "odds": 1,
+      "category": "Words",
+      "funFact": "One sheep, two sheep.",
+      "ref": "plural-sheep"
     },
     {
-      "question": "Santiago de Compostela, the end of the Camino pilgrim routes, is in which Spanish region?",
+      "question": "Why is the sky blue on a clear day?",
       "options": [
-        "Galicia",
-        "Andalusia",
-        "Navarre",
-        "Catalonia"
-      ],
-      "correctIndex": 0,
-      "odds": 2,
-      "category": "Geography",
-      "funFact": "Pilgrims have walked there for over a thousand years.",
-      "ref": "geography-0779"
-    },
-    {
-      "question": "Which wedding anniversary is the golden one?",
-      "options": [
-        "25th",
-        "60th",
-        "50th",
-        "40th"
+        "The sea reflects in it",
+        "Dust is blue",
+        "Air scatters blue light most",
+        "Blue gas fills the sky"
       ],
       "correctIndex": 2,
       "odds": 2,
-      "category": "General knowledge",
-      "funFact": "Silver is 25 years, ruby 40, golden 50 and diamond 60.",
-      "ref": "general-0127"
+      "category": "Science",
+      "funFact": "Short blue waves bounce around air molecules more than red.",
+      "ref": "science-0341"
     },
     {
-      "question": "Which English king built Westminster Abbey in the 1000s?",
+      "question": "Hanoi is the capital of which country?",
       "options": [
-        "William the Conqueror",
-        "Alfred the Great",
-        "Henry VIII",
-        "Edward the Confessor"
+        "Iraq",
+        "Vietnam",
+        "Saudi Arabia",
+        "Jordan"
       ],
-      "correctIndex": 3,
-      "odds": 3,
-      "category": "History",
-      "funFact": "He died just days after his new church was consecrated.",
-      "ref": "history-0303"
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Hanoi is the capital of Vietnam.",
+      "ref": "capr-vietnam"
     },
     {
-      "question": "Which bright asteroid, visited by the Dawn probe, can sometimes be seen with the naked eye?",
+      "question": "Who composed the famous “Canon in D”?",
       "options": [
-        "Vesta",
-        "Eros",
-        "Bennu",
-        "Ida"
+        "Joseph Haydn",
+        "Johann Pachelbel",
+        "Henry Purcell",
+        "Antonio Vivaldi"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "It is a favourite piece for walking down the aisle at weddings.",
+      "ref": "general-1046"
+    },
+    {
+      "question": "Which emperor, dying in AD 395, was the last to rule the whole Roman Empire?",
+      "options": [
+        "Theodosius I",
+        "Constantine",
+        "Justinian",
+        "Diocletian"
       ],
       "correctIndex": 0,
       "odds": 3,
-      "category": "Space",
-      "funFact": "On a very dark night it can just be glimpsed without a telescope.",
-      "ref": "space-0366"
+      "category": "History",
+      "funFact": "It was then divided between his sons Arcadius and Honorius.",
+      "ref": "history-0985"
+    },
+    {
+      "question": "Six people each shake hands once with every other person. How many handshakes?",
+      "options": [
+        "12",
+        "36",
+        "15",
+        "30"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Each of 6 shakes 5 hands: 6 × 5 = 30, but that counts each handshake twice, so 15.",
+      "ref": "maths-0122"
     }
   ]
 }

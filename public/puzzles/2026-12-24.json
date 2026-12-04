@@ -3,116 +3,116 @@
   "number": 22,
   "questions": [
     {
-      "question": "What do we call a small pool of seawater left among the rocks when the tide goes out?",
+      "question": "What do we call a passage dug through a mountain for trains or cars?",
       "options": [
-        "A rock pool",
-        "A volcano",
-        "A glacier",
-        "A canal"
+        "A canyon",
+        "A pier",
+        "A crater",
+        "A tunnel"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Geography",
-      "funFact": "Crabs, shrimps and little fish often hide in rock pools.",
-      "ref": "geography-0720"
+      "funFact": "Some are many kilometres long.",
+      "ref": "geography-0813"
     },
     {
-      "question": "Wild budgerigars come from which country?",
+      "question": "Which animal is nicknamed the “ship of the desert”?",
       "options": [
-        "Kenya",
-        "India",
-        "Australia",
-        "Brazil"
+        "The ostrich",
+        "The horse",
+        "The camel",
+        "The llama"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Wild budgies live in big flocks in the dry outback.",
-      "ref": "nature-1000"
+      "funFact": "Camels can go for days without drinking water.",
+      "ref": "nature-0225"
     },
     {
-      "question": "Which family of instruments does the flute belong to?",
+      "question": "Which Pixar film stars a racing car called Lightning McQueen?",
       "options": [
-        "Brass",
-        "Percussion",
-        "Strings",
-        "Woodwind"
+        "Brave",
+        "Cars",
+        "Up",
+        "Coco"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "It is called woodwind even though most flutes are now metal.",
-      "ref": "general-0528"
+      "funFact": "His best friend is a rusty tow truck called Mater.",
+      "ref": "general-0933"
     },
     {
-      "question": "Who wrote “The Little Prince”?",
+      "question": "Which of these is the smallest?",
       "options": [
-        "Alexandre Dumas",
-        "Victor Hugo",
-        "Antoine de Saint-Exupéry",
-        "Jules Verne"
+        "0.3",
+        "0.38",
+        "0.045",
+        "0.4"
       ],
       "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "0.045 is under five hundredths; the others are 0.3 or more.",
+      "ref": "maths-0164"
+    },
+    {
+      "question": "What is the name of the Weasley family’s home in “Harry Potter”?",
+      "options": [
+        "The Den",
+        "The Nest",
+        "The Warren",
+        "The Burrow"
+      ],
+      "correctIndex": 3,
       "odds": 2,
       "category": "Words",
-      "funFact": "He was also a pilot.",
-      "ref": "words-0832"
+      "funFact": "It is tall, crooked and magical.",
+      "ref": "words-0830"
     },
     {
-      "question": "Whose U-2 spy plane was shot down over the Soviet Union in 1960?",
+      "question": "Whose lost ship Endurance was found in the Antarctic in 2022?",
       "options": [
-        "John Glenn",
-        "Alan Shepard",
-        "Gary Powers",
-        "Chuck Yeager"
+        "Robert Falcon Scott",
+        "James Cook",
+        "Roald Amundsen",
+        "Ernest Shackleton"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 2,
       "category": "History",
-      "funFact": "He was later swapped for a Soviet spy on a Berlin bridge.",
-      "ref": "history-1057"
+      "funFact": "The ship sank in 1915, and every one of Shackleton’s crew survived.",
+      "ref": "history-0216"
     },
     {
-      "question": "Which element has the symbol I?",
+      "question": "What is the change in a siren’s pitch as it passes you called?",
       "options": [
-        "Platinum",
-        "Silicon",
-        "Iodine",
-        "Nitrogen"
+        "The Coriolis effect",
+        "The greenhouse effect",
+        "The Doppler effect",
+        "The domino effect"
       ],
       "correctIndex": 2,
-      "odds": 2,
+      "odds": 3,
       "category": "Science",
-      "funFact": "I is the symbol for iodine.",
-      "ref": "elr-iodine"
+      "funFact": "Sound waves bunch up as the siren comes closer and stretch as it leaves.",
+      "ref": "science-0200"
     },
     {
-      "question": "Which Apollo 16 astronaut left a family photo on the Moon?",
+      "question": "What is the thin, pinkish layer of the Sun’s atmosphere just above its surface?",
       "options": [
-        "Charles Duke",
-        "Harrison Schmitt",
-        "John Young",
-        "Eugene Cernan"
+        "The chromosphere",
+        "The corona",
+        "The heliosphere",
+        "The core"
       ],
       "correctIndex": 0,
       "odds": 3,
       "category": "Space",
-      "funFact": "He sealed the photo in plastic and signed the back.",
-      "ref": "space-0870"
-    },
-    {
-      "question": "Which South American bird’s chicks have claws on their wings?",
-      "options": [
-        "Hoatzin",
-        "Toucan",
-        "Rhea",
-        "Macaw"
-      ],
-      "correctIndex": 0,
-      "odds": 3,
-      "category": "Nature",
-      "funFact": "The claws help the chicks clamber through branches.",
-      "ref": "nature-0749"
+      "funFact": "Its name comes from the Greek for “colour sphere”.",
+      "ref": "space-1088"
     }
   ]
 }

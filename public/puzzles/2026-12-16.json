@@ -3,116 +3,116 @@
   "number": 14,
   "questions": [
     {
-      "question": "When is the best time to see the stars?",
+      "question": "Which spacecraft can you spot crossing the night sky like a fast, bright star?",
       "options": [
-        "At midday",
-        "At night",
-        "At breakfast",
-        "At lunchtime"
+        "The ISS",
+        "A Mars rover",
+        "Voyager 1",
+        "The Moon lander"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Space",
-      "funFact": "Stars are there in the day too, but the bright Sun hides them.",
-      "ref": "space-0236"
+      "funFact": "Look soon after sunset or before sunrise.",
+      "ref": "space-0500"
     },
     {
-      "question": "Which spice is ground from the dried berries of a climbing vine?",
+      "question": "Which family of instruments does the flute belong to?",
       "options": [
-        "Black pepper",
-        "Paprika",
-        "Nutmeg",
-        "Ginger"
+        "Brass",
+        "Percussion",
+        "Strings",
+        "Woodwind"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "It sits next to the salt on many dining tables.",
-      "ref": "general-0534"
+      "funFact": "It is called woodwind even though most flutes are now metal.",
+      "ref": "general-0528"
     },
     {
-      "question": "Who wrote the “Diary of a Wimpy Kid” books?",
+      "question": "What is the plural of “knife”?",
       "options": [
-        "David Walliams",
-        "Jacqueline Wilson",
-        "Jeff Kinney",
-        "Rick Riordan"
+        "knifs",
+        "knifes",
+        "knivs",
+        "knives"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 1,
       "category": "Words",
-      "funFact": "Greg Heffley is his hero.",
-      "ref": "words-0388"
+      "funFact": "One knife, two knives.",
+      "ref": "plural-knife"
     },
     {
-      "question": "Which Indian city, formerly called Calcutta, lies on the Hooghly River?",
+      "question": "What is the capital of Peru?",
       "options": [
-        "Kolkata",
-        "Chennai",
-        "Bengaluru",
-        "Hyderabad"
+        "Trujillo",
+        "Cusco",
+        "Arequipa",
+        "Lima"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "odds": 2,
       "category": "Geography",
-      "funFact": "It is known for its yellow taxis and trams.",
-      "ref": "geography-0471"
+      "funFact": "Lima is the capital of Peru. Cusco is another city there.",
+      "ref": "cap-peru"
     },
     {
-      "question": "Who is generally regarded as Britain’s first Prime Minister?",
+      "question": "What do the four inside angles of any quadrilateral add up to?",
       "options": [
-        "Benjamin Disraeli",
-        "Robert Walpole",
-        "Duke of Wellington",
-        "William Pitt"
+        "400°",
+        "360°",
+        "180°",
+        "540°"
       ],
       "correctIndex": 1,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "A quadrilateral splits into two triangles: 2 × 180° = 360°.",
+      "ref": "maths-0041"
+    },
+    {
+      "question": "Whose U-2 spy plane was shot down over the Soviet Union in 1960?",
+      "options": [
+        "John Glenn",
+        "Alan Shepard",
+        "Gary Powers",
+        "Chuck Yeager"
+      ],
+      "correctIndex": 2,
       "odds": 2,
       "category": "History",
-      "funFact": "He led the government for over twenty years, from 1721.",
-      "ref": "history-0650"
+      "funFact": "He was later swapped for a Soviet spy on a Berlin bridge.",
+      "ref": "history-1057"
     },
     {
-      "question": "What is the splitting of a heavy atom’s nucleus called?",
+      "question": "How many oxygen atoms are in one molecule of ozone?",
       "options": [
-        "Nuclear fusion",
-        "Nuclear fission",
-        "Combustion",
-        "Evaporation"
+        "2",
+        "4",
+        "3",
+        "1"
       ],
-      "correctIndex": 1,
-      "odds": 2,
-      "category": "Science",
-      "funFact": "It releases a huge amount of energy.",
-      "ref": "science-0339"
-    },
-    {
-      "question": "What is a narwhal’s long tusk?",
-      "options": [
-        "A fin",
-        "A tooth",
-        "A nose",
-        "A horn"
-      ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 3,
-      "category": "Nature",
-      "funFact": "The spiral tusk is a tooth that can grow up to about 3 metres long.",
-      "ref": "nature-0187"
+      "category": "Science",
+      "funFact": "Ozone high in the sky shields us from the Sun’s ultraviolet rays.",
+      "ref": "science-0280"
     },
     {
-      "question": "What does a cooper make?",
+      "question": "Which British reptile gives birth to live young instead of laying eggs?",
       "options": [
-        "Barrels",
-        "Arrows",
-        "Candles",
-        "Saddles"
+        "The common lizard",
+        "The smooth newt",
+        "The sand lizard",
+        "The grass snake"
       ],
       "correctIndex": 0,
       "odds": 3,
-      "category": "General knowledge",
-      "funFact": "The word survives in surnames like Cooper.",
-      "ref": "general-0370"
+      "category": "Nature",
+      "funFact": "Being viviparous lets it live as far north as the Arctic.",
+      "ref": "nature-1036"
     }
   ]
 }

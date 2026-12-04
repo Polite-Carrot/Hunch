@@ -3,46 +3,46 @@
   "number": 45,
   "questions": [
     {
-      "question": "What does the Sun seem to do during the day?",
+      "question": "In Toy Story, what do the squeaky green aliens worship?",
       "options": [
-        "Move across the sky",
-        "Shrink to a dot",
-        "Turn bright blue",
-        "Stay in one spot"
+        "The Moon",
+        "The Claw",
+        "A rocket",
+        "Buzz"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 1,
       "category": "Space",
-      "funFact": "It isn’t really the Sun moving – it’s our planet turning.",
-      "ref": "space-1018"
+      "funFact": "“The Claw is our master!”",
+      "ref": "space-0595"
     },
     {
-      "question": "Which Scottish instrument has a bag and several pipes called drones?",
+      "question": "Which chocolate bar has the slogan “Have a break”?",
       "options": [
-        "Bugle",
-        "Banjo",
-        "Bagpipes",
-        "Harmonium"
+        "Bounty",
+        "Twix",
+        "KitKat",
+        "Mars"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "General knowledge",
-      "funFact": "The player squeezes the bag to keep the notes going.",
-      "ref": "general-0336"
+      "funFact": "Its four-finger shape snaps apart.",
+      "ref": "general-0332"
     },
     {
-      "question": "Who is usually credited with inventing the telephone?",
+      "question": "Which rock splits into thin sheets and is used for roof tiles?",
       "options": [
-        "John Logie Baird",
-        "Thomas Edison",
-        "Alexander Graham Bell",
-        "Guglielmo Marconi"
+        "Pumice",
+        "Chalk",
+        "Slate",
+        "Granite"
       ],
       "correctIndex": 2,
       "odds": 1,
       "category": "Science",
-      "funFact": "Bell was granted a patent for the telephone in 1876.",
-      "ref": "science-0158"
+      "funFact": "Many old roofs are covered in it.",
+      "ref": "science-0814"
     },
     {
       "question": "Which duke led the English army to victory at Blenheim in 1704?",
@@ -59,60 +59,60 @@
       "ref": "history-0762"
     },
     {
-      "question": "Abu Dhabi is the capital of which country?",
+      "question": "What is the longest river in Europe?",
       "options": [
-        "Nepal",
-        "The United Arab Emirates",
-        "South Korea",
-        "The Philippines"
+        "The Danube",
+        "The Dnieper",
+        "The Volga",
+        "The Rhine"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 2,
       "category": "Geography",
-      "funFact": "Abu Dhabi is the capital of the United Arab Emirates.",
-      "ref": "capr-united-arab-emirates"
+      "funFact": "The Volga flows through Russia and empties into the Caspian Sea.",
+      "ref": "geography-0166"
     },
     {
-      "question": "Where are a cricket’s ears?",
+      "question": "Which group of long-necked dinosaurs includes the biggest land animals ever?",
       "options": [
-        "On its head",
-        "On its front legs",
-        "On its back legs",
-        "On its antennae"
+        "Raptors",
+        "Sauropods",
+        "Ceratopsians",
+        "Theropods"
       ],
       "correctIndex": 1,
       "odds": 2,
       "category": "Nature",
-      "funFact": "Each front leg has a tiny eardrum.",
-      "ref": "nature-0735"
+      "funFact": "Sauropods walked on four pillar-like legs and ate plants.",
+      "ref": "nature-1019"
     },
     {
-      "question": "The word “disaster” literally means what, from “dis-” and “astro”?",
+      "question": "Who wrote the 1869 novel “Lorna Doone”?",
       "options": [
-        "Bad star",
-        "Broken land",
-        "Sudden storm",
-        "Great fall"
+        "R.D. Blackmore",
+        "Wilkie Collins",
+        "Thomas Hardy",
+        "Anthony Trollope"
       ],
       "correctIndex": 0,
       "odds": 3,
       "category": "Words",
-      "funFact": "People once believed the stars controlled events.",
-      "ref": "words-0535"
+      "funFact": "It is a romance set on Exmoor.",
+      "ref": "words-0961"
     },
     {
-      "question": "The rich woven fabric damask is named after which city?",
+      "question": "What is 17 × 17?",
       "options": [
-        "Damascus",
-        "Dresden",
-        "Delhi",
-        "Dubai"
+        "269",
+        "289",
+        "299",
+        "279"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 3,
-      "category": "General knowledge",
-      "funFact": "Its patterns come from the weave itself, not printing.",
-      "ref": "general-0563"
+      "category": "Maths",
+      "funFact": "17 × 17 = 289. A shortcut: 17 × 17 = 20 × 14 + 3 × 3 = 280 + 9.",
+      "ref": "maths-0016"
     }
   ]
 }

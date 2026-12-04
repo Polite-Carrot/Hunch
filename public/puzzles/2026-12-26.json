@@ -17,60 +17,60 @@
       "ref": "words-0677"
     },
     {
-      "question": "What does a ladybird’s bright red colour warn hungry birds?",
+      "question": "Which small mammal digs tunnels and has tiny eyes and velvety fur?",
       "options": [
-        "That it tastes bad",
-        "That it can sting",
-        "That it is ill",
-        "That it is very fast"
+        "A mole",
+        "A rabbit",
+        "A hedgehog",
+        "A squirrel"
       ],
       "correctIndex": 0,
       "odds": 1,
       "category": "Nature",
-      "funFact": "Bright colours often mean ‘Don’t eat me’.",
-      "ref": "nature-0801"
+      "funFact": "Moles leave behind little hills of soil called molehills.",
+      "ref": "nature-0316"
     },
     {
-      "question": "Which ship’s crew took over from Captain Bligh in 1789?",
+      "question": "What did the ancient Greeks call their independent city-states?",
       "options": [
-        "HMS Victory",
-        "HMS Beagle",
-        "The Endeavour",
-        "HMS Bounty"
+        "Legions",
+        "Poleis",
+        "Ziggurats",
+        "Provinces"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "odds": 1,
       "category": "History",
-      "funFact": "The mutiny happened in the Pacific, near Tonga.",
-      "ref": "history-0735"
+      "funFact": "Each had its own laws and army.",
+      "ref": "history-0747"
     },
     {
-      "question": "Which Japanese dish is made of seafood and vegetables deep-fried in light batter?",
+      "question": "What shape is a UK “give way” road sign?",
       "options": [
-        "Miso",
-        "Teriyaki",
-        "Sashimi",
-        "Tempura"
+        "A circle",
+        "A diamond",
+        "An upside-down triangle",
+        "A square"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "It is often dipped in a light sauce.",
-      "ref": "general-0853"
+      "funFact": "The red border and white middle make it easy to spot.",
+      "ref": "general-0555"
     },
     {
-      "question": "What was the first American satellite, launched in 1958?",
+      "question": "In August 2026, which mainland European country saw a total solar eclipse?",
       "options": [
-        "Explorer 1",
-        "Telstar",
-        "Echo",
-        "Vanguard 1"
+        "Italy",
+        "Spain",
+        "Germany",
+        "France"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "odds": 2,
       "category": "Space",
-      "funFact": "It found the Van Allen radiation belts.",
-      "ref": "space-0653"
+      "funFact": "The Moon’s shadow crossed Greenland, Iceland and Spain as the Sun hung low.",
+      "ref": "space-0956"
     },
     {
       "question": "Lack of which mineral in the blood can cause anaemia?",
@@ -87,32 +87,32 @@
       "ref": "science-0432"
     },
     {
-      "question": "Rabat is the capital of which country?",
+      "question": "Which strait separates Sri Lanka from India?",
       "options": [
-        "Morocco",
-        "Zimbabwe",
-        "Tanzania",
-        "Libya"
+        "The Sunda Strait",
+        "The Bab-el-Mandeb",
+        "The Palk Strait",
+        "The Strait of Malacca"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "It is shallow, with a chain of islets called Adam’s Bridge.",
+      "ref": "geography-0694"
+    },
+    {
+      "question": "Ann is 3 times as old as Ben. In 12 years she will be twice his age. How old is Ben now?",
+      "options": [
+        "12",
+        "24",
+        "6",
+        "8"
       ],
       "correctIndex": 0,
       "odds": 3,
-      "category": "Geography",
-      "funFact": "Rabat is the capital of Morocco.",
-      "ref": "capr-morocco"
-    },
-    {
-      "question": "Dimetrodon, with its tall sail, was more closely related to which group?",
-      "options": [
-        "Crocodiles",
-        "Dinosaurs",
-        "Lizards",
-        "Mammals"
-      ],
-      "correctIndex": 3,
-      "odds": 3,
-      "category": "Nature",
-      "funFact": "It was not a dinosaur and lived before them.",
-      "ref": "nature-0838"
+      "category": "Maths",
+      "funFact": "3b + 12 = 2(b + 12) gives b = 12. Check: 48 is twice 24.",
+      "ref": "maths-0178"
     }
   ]
 }
