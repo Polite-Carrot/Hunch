@@ -3,108 +3,116 @@
   "number": 10,
   "questions": [
     {
-      "question": "Which fictional detective lived at 221B Baker Street?",
+      "question": "What does a plaster cast do for a broken arm?",
       "options": [
-        "Miss Marple",
-        "Inspector Morse",
-        "Hercule Poirot",
-        "Sherlock Holmes"
+        "Cools it down",
+        "Stops it itching",
+        "Holds the bone still",
+        "Makes the bone grow"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "It keeps everything in place while it heals.",
+      "ref": "science-0781"
+    },
+    {
+      "question": "Which is England’s second-largest city by population?",
+      "options": [
+        "Liverpool",
+        "Leeds",
+        "Manchester",
+        "Birmingham"
       ],
       "correctIndex": 3,
       "odds": 1,
-      "category": "UK culture",
-      "funFact": "When Conan Doyle wrote the stories, Baker Street's numbers didn't go anywhere near as high as 221."
-    },
-    {
-      "question": "Which city does the River Seine flow through?",
-      "options": [
-        "Prague",
-        "Rome",
-        "Paris",
-        "Vienna"
-      ],
-      "correctIndex": 2,
-      "odds": 1,
       "category": "Geography",
-      "funFact": "Paris has 37 bridges across the Seine."
+      "funFact": "It lies in the West Midlands.",
+      "ref": "geography-0829"
     },
     {
-      "question": "Which country's flag is a red circle on a white background?",
+      "question": "On about which date is the shortest day of the year in the UK?",
       "options": [
-        "South Korea",
-        "Bangladesh",
-        "Japan",
-        "China"
-      ],
-      "correctIndex": 2,
-      "odds": 1,
-      "category": "Geography",
-      "funFact": "Bangladesh's flag looks similar, but its red disc sits on green."
-    },
-    {
-      "question": "Which part of a cell is known as its 'powerhouse'?",
-      "options": [
-        "Mitochondria",
-        "Ribosome",
-        "Nucleus",
-        "Golgi apparatus"
-      ],
-      "correctIndex": 0,
-      "odds": 2,
-      "category": "Science",
-      "funFact": "Mitochondria have their own DNA, and you inherit it only from your mother."
-    },
-    {
-      "question": "In which sport would you perform a 'Fosbury Flop'?",
-      "options": [
-        "Diving",
-        "Gymnastics",
-        "High jump",
-        "Pole vault"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "Sport",
-      "funFact": "Dick Fosbury won Olympic gold with his backwards technique at Mexico City in 1968. Almost every high jumper uses it now."
-    },
-    {
-      "question": "How many teeth does an adult usually have, including wisdom teeth?",
-      "options": [
-        "28",
-        "30",
-        "32",
-        "36"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "Science",
-      "funFact": "Plenty of people never grow all four wisdom teeth."
-    },
-    {
-      "question": "Which year is written MCMXC in Roman numerals?",
-      "options": [
-        "1890",
-        "1910",
-        "1940",
-        "1990"
+        "21 June",
+        "21 March",
+        "1 January",
+        "21 December"
       ],
       "correctIndex": 3,
-      "odds": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "After it, daylight hours slowly begin to grow.",
+      "ref": "space-0816"
+    },
+    {
+      "question": "Which lighthouse keeper’s daughter rowed out to rescue shipwreck survivors in 1838?",
+      "options": [
+        "Grace O’Malley",
+        "Ada Lovelace",
+        "Edith Cavell",
+        "Grace Darling"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "History",
+      "funFact": "The lighthouse stood on the Farne Islands, off Northumberland.",
+      "ref": "history-0659"
+    },
+    {
+      "question": "Which whale produces ambergris, once used in perfume?",
+      "options": [
+        "Blue whale",
+        "Humpback",
+        "Beluga",
+        "Sperm whale"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "It forms in the whale’s gut and can wash up on beaches.",
+      "ref": "nature-0518"
+    },
+    {
+      "question": "Which musical term tells a player to play loudly?",
+      "options": [
+        "Adagio",
+        "Largo",
+        "Piano",
+        "Forte"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
       "category": "General knowledge",
-      "funFact": "M = 1000, CM = 900 and XC = 90."
+      "funFact": "“Forte” is Italian for “strong”; “piano” means soft.",
+      "ref": "general-0201"
     },
     {
-      "question": "Which London theatre is a reconstruction of Shakespeare's original playhouse?",
+      "question": "What does “e.g.” stand for?",
       "options": [
-        "Shakespeare's Globe",
-        "The Lyceum",
-        "The Old Vic",
-        "The Palladium"
+        "Id est",
+        "Ergo gratia",
+        "Exempli gratia",
+        "Et cetera"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "“e.g.” is Latin “exempli gratia” — “for the sake of example”.",
+      "ref": "words-0117"
+    },
+    {
+      "question": "Which US state is nicknamed the “Land of 10,000 Lakes”?",
+      "options": [
+        "Minnesota",
+        "Michigan",
+        "Wisconsin",
+        "Maine"
       ],
       "correctIndex": 0,
       "odds": 3,
-      "category": "UK culture",
-      "funFact": "The modern Globe opened in 1997, a short walk from the original's site on Bankside."
+      "category": "Geography",
+      "funFact": "It really has more than 11,000 of them.",
+      "ref": "geography-0610"
     }
   ]
 }

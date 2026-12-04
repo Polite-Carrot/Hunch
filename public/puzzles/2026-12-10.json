@@ -3,108 +3,116 @@
   "number": 8,
   "questions": [
     {
-      "question": "What is the highest mountain in the world above sea level?",
+      "question": "What do we call a deep hole dug in the ground to reach water?",
       "options": [
-        "Kangchenjunga",
-        "Everest",
-        "K2",
-        "Kilimanjaro"
+        "A well",
+        "A dam",
+        "A harbour",
+        "A canal"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Geography",
-      "funFact": "A joint China–Nepal survey in 2020 measured Everest at 8,848.86 m."
+      "funFact": "People once hauled up buckets on a rope to use it.",
+      "ref": "geography-0808"
     },
     {
-      "question": "How many minutes are there in a day?",
+      "question": "What is the name for the start of the universe from a tiny, hot point?",
       "options": [
-        "1,200",
-        "1,440",
-        "1,640",
-        "2,400"
-      ],
-      "correctIndex": 1,
-      "odds": 1,
-      "category": "General knowledge",
-      "funFact": "That's 86,400 seconds."
-    },
-    {
-      "question": "What is the largest animal in the world?",
-      "options": [
-        "Sperm whale",
-        "Giraffe",
-        "African elephant",
-        "Blue whale"
+        "The Big Spin",
+        "The Big Crunch",
+        "The Big Freeze",
+        "The Big Bang"
       ],
       "correctIndex": 3,
       "odds": 1,
-      "category": "Nature",
-      "funFact": "A blue whale's heart alone can weigh around 180 kg."
+      "category": "Space",
+      "funFact": "The Big Bang theory says the universe began incredibly hot and dense, then expanded.",
+      "ref": "space-0189"
     },
     {
-      "question": "What is the name of the Doctor's time machine in Doctor Who?",
+      "question": "Which word completes “___ going to the park this afternoon”?",
       "options": [
-        "DeLorean",
-        "TARDIS",
-        "Millennium Falcon",
-        "Red Dwarf"
-      ],
-      "correctIndex": 1,
-      "odds": 2,
-      "category": "UK culture",
-      "funFact": "TARDIS stands for Time And Relative Dimension In Space. Doctor Who first aired on 23 November 1963."
-    },
-    {
-      "question": "Which vitamin does your skin make when it's exposed to sunlight?",
-      "options": [
-        "Vitamin A",
-        "Vitamin C",
-        "Vitamin D",
-        "Vitamin K"
+        "There",
+        "Their",
+        "They’re",
+        "Theyre"
       ],
       "correctIndex": 2,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "It is a short way of writing “they are”.",
+      "ref": "words-0596"
+    },
+    {
+      "question": "What is the chemical symbol for gold?",
+      "options": [
+        "Au",
+        "Ag",
+        "Go",
+        "Gd"
+      ],
+      "correctIndex": 0,
       "odds": 2,
       "category": "Science",
-      "funFact": "In the UK, sunlight isn't strong enough to make much vitamin D from October to March."
+      "funFact": "Au comes from “aurum”, the Latin word for gold. Ag is silver.",
+      "ref": "science-0001"
     },
     {
-      "question": "Which Welsh singer had a 1965 number one with 'It's Not Unusual'?",
+      "question": "What was the capital of the Byzantine Empire?",
       "options": [
-        "Duffy",
-        "Shirley Bassey",
-        "Bonnie Tyler",
-        "Tom Jones"
+        "Constantinople",
+        "Alexandria",
+        "Athens",
+        "Rome"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Today the city is called Istanbul.",
+      "ref": "history-0296"
+    },
+    {
+      "question": "What kind of animal is a newt?",
+      "options": [
+        "Bird",
+        "Fish",
+        "Mammal",
+        "Amphibian"
       ],
       "correctIndex": 3,
       "odds": 2,
-      "category": "UK culture",
-      "funFact": "It was Tom Jones's first UK number one."
+      "category": "Nature",
+      "funFact": "Newts are amphibians that spend part of their life in water and part on land.",
+      "ref": "kind-a-newt"
     },
     {
-      "question": "The famous 'Road Hole' is at which golf course?",
+      "question": "Which English composer wrote the “Pomp and Circumstance” marches?",
       "options": [
-        "Carnoustie",
-        "St Andrews",
-        "Muirfield",
-        "Royal Birkdale"
+        "Henry Purcell",
+        "Ralph Vaughan Williams",
+        "Edward Elgar",
+        "Benjamin Britten"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 3,
-      "category": "Sport",
-      "funFact": "It's the 17th on the Old Course. St Andrews has hosted The Open more often than any other course."
+      "category": "General knowledge",
+      "funFact": "The first march gave the tune for “Land of Hope and Glory”.",
+      "ref": "general-0796"
     },
     {
-      "question": "Lake Victoria does NOT touch which of these countries?",
+      "question": "Which spacecraft flew past Pluto in 2015?",
       "options": [
-        "Kenya",
-        "Uganda",
-        "Tanzania",
-        "Rwanda"
+        "Cassini",
+        "Pioneer 10",
+        "Voyager 2",
+        "New Horizons"
       ],
       "correctIndex": 3,
       "odds": 3,
-      "category": "Geography",
-      "funFact": "Lake Victoria is Africa's largest lake, shared by Uganda, Kenya and Tanzania."
+      "category": "Space",
+      "funFact": "New Horizons revealed a giant heart-shaped plain of ice on Pluto’s surface.",
+      "ref": "space-0220"
     }
   ]
 }

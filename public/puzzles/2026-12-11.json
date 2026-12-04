@@ -3,108 +3,116 @@
   "number": 9,
   "questions": [
     {
-      "question": "What is the largest planet in our solar system?",
+      "question": "The Great Sphinx of Giza has a lion’s body and whose head?",
       "options": [
-        "Jupiter",
-        "Neptune",
-        "Uranus",
-        "Saturn"
+        "A person’s",
+        "A bird’s",
+        "A cat’s",
+        "A dog’s"
       ],
       "correctIndex": 0,
       "odds": 1,
-      "category": "Science",
-      "funFact": "More than 1,300 Earths could fit inside Jupiter."
+      "category": "History",
+      "funFact": "The Sphinx has a lion’s body and a human head, probably a pharaoh’s.",
+      "ref": "history-0178"
     },
     {
-      "question": "How many rings are on the Olympic flag?",
+      "question": "Which astronomer presented the 1980 TV series “Cosmos”?",
       "options": [
-        "4",
+        "Carl Sagan",
+        "Stephen Hawking",
+        "Patrick Moore",
+        "Neil Armstrong"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "His series made space a hit with viewers around the world.",
+      "ref": "space-0328"
+    },
+    {
+      "question": "Which tiny, tough pony breed comes from islands north of Scotland?",
+      "options": [
+        "The Arab",
+        "The Shire",
+        "The Shetland pony",
+        "The Welsh pony"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Shetlands grow thick coats against the windy island weather.",
+      "ref": "nature-1001"
+    },
+    {
+      "question": "Which vitamin does your skin make in sunlight?",
+      "options": [
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin K",
+        "Vitamin D"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Vitamin D helps your body use calcium to build strong bones.",
+      "ref": "science-0189"
+    },
+    {
+      "question": "How many murder weapons are in a classic game of Cluedo?",
+      "options": [
         "5",
+        "9",
         "6",
         "7"
       ],
-      "correctIndex": 1,
-      "odds": 1,
-      "category": "Sport",
-      "funFact": "Pierre de Coubertin designed the flag in 1913. Every nation's flag contains at least one of its six colours (counting the white background)."
-    },
-    {
-      "question": "What is the name of the bear in The Jungle Book?",
-      "options": [
-        "Baloo",
-        "Kaa",
-        "Shere Khan",
-        "Bagheera"
-      ],
-      "correctIndex": 0,
-      "odds": 1,
-      "category": "Books",
-      "funFact": "Rudyard Kipling published The Jungle Book in 1894."
-    },
-    {
-      "question": "In the NATO phonetic alphabet, which word stands for Q?",
-      "options": [
-        "Quiet",
-        "Quebec",
-        "Queen",
-        "Quartz"
-      ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "odds": 2,
       "category": "General knowledge",
-      "funFact": "The NATO alphabet, from Alfa to Zulu, was adopted in 1956."
+      "funFact": "The set includes a dagger and a rope.",
+      "ref": "general-0560"
     },
     {
-      "question": "Which is the largest hot desert in the world?",
+      "question": "In which English county is the famous Iron Bridge over the River Severn?",
       "options": [
-        "Kalahari",
-        "Gobi",
-        "Arabian",
-        "Sahara"
+        "Norfolk",
+        "Dorset",
+        "Cumbria",
+        "Shropshire"
       ],
       "correctIndex": 3,
       "odds": 2,
       "category": "Geography",
-      "funFact": "The largest desert of all is Antarctica, because a desert is defined by how little rain falls, not by heat."
+      "funFact": "It was the world’s first major bridge made of cast iron.",
+      "ref": "geography-0757"
     },
     {
-      "question": "Which gas makes up most of Earth's atmosphere?",
+      "question": "What is the name of Doctor Dolittle’s parrot?",
       "options": [
-        "Carbon dioxide",
-        "Argon",
-        "Nitrogen",
-        "Oxygen"
+        "Jip",
+        "Gub-Gub",
+        "Dab-Dab",
+        "Polynesia"
       ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "Science",
-      "funFact": "The air is about 78% nitrogen and 21% oxygen."
-    },
-    {
-      "question": "Which of these was NOT one of Henry VIII's six wives?",
-      "options": [
-        "Catherine Parr",
-        "Anne of Cleves",
-        "Mary Boleyn",
-        "Jane Seymour"
-      ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "odds": 3,
-      "category": "UK culture",
-      "funFact": "Mary was Anne Boleyn's sister, and is said to have been Henry's mistress before he married Anne."
+      "category": "Words",
+      "funFact": "She teaches him animal languages.",
+      "ref": "words-0845"
     },
     {
-      "question": "How many players does each netball team have on court?",
+      "question": "Which ESA telescope, launched in 2023, studies dark matter and dark energy?",
       "options": [
-        "5",
-        "6",
-        "7",
-        "9"
+        "Cheops",
+        "Euclid",
+        "Gaia",
+        "Kepler"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 3,
-      "category": "Sport",
-      "funFact": "Each player's bib (GS, GA, C and so on) decides which areas of the court they're allowed in."
+      "category": "Space",
+      "funFact": "It will map billions of galaxies across a third of the sky.",
+      "ref": "space-0880"
     }
   ]
 }

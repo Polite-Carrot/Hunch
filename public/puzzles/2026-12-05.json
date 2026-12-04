@@ -3,108 +3,116 @@
   "number": 3,
   "questions": [
     {
-      "question": "Which planet is known as the Red Planet?",
+      "question": "What is a hill of sand in a desert called?",
       "options": [
-        "Mercury",
-        "Jupiter",
-        "Venus",
-        "Mars"
+        "A cave",
+        "A reef",
+        "A cliff",
+        "A sand dune"
       ],
       "correctIndex": 3,
       "odds": 1,
-      "category": "Science",
-      "funFact": "Mars gets its colour from iron oxide (rust) in its dust and rocks."
+      "category": "Geography",
+      "funFact": "The wind pushes sand dunes along, so they slowly move across the desert.",
+      "ref": "geography-0127"
     },
     {
-      "question": "Which city did The Beatles come from?",
+      "question": "Which queen of Sparta’s journey to Troy with Paris started the Trojan War, in legend?",
       "options": [
-        "Liverpool",
-        "Leeds",
-        "Manchester",
-        "Birmingham"
+        "Helen",
+        "Cassandra",
+        "Hera",
+        "Penelope"
       ],
       "correctIndex": 0,
       "odds": 1,
-      "category": "UK culture",
-      "funFact": "The Beatles played Liverpool's Cavern Club nearly 300 times before they found fame."
+      "category": "History",
+      "funFact": "Her beauty was said to have launched a thousand ships.",
+      "ref": "history-0922"
     },
     {
-      "question": "What is the largest organ of the human body?",
+      "question": "What is added to food to stop it going off?",
       "options": [
-        "Brain",
-        "Lungs",
-        "Skin",
-        "Liver"
+        "A preservative",
+        "A fuel",
+        "A conductor",
+        "A catalyst"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "odds": 1,
       "category": "Science",
-      "funFact": "Your skin is always renewing itself. You shed tens of thousands of skin cells every minute."
+      "funFact": "Salt and vinegar are old examples.",
+      "ref": "science-0824"
     },
     {
-      "question": "Which country won the first FIFA World Cup, in 1930?",
+      "question": "Which Greek column style is the most ornate, with leaf decoration?",
       "options": [
-        "Argentina",
-        "Italy",
-        "Uruguay",
-        "Brazil"
+        "Tuscan",
+        "Corinthian",
+        "Ionic",
+        "Doric"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "odds": 2,
-      "category": "Sport",
-      "funFact": "Uruguay hosted the tournament too, and beat their neighbours Argentina 4–2 in the final."
-    },
-    {
-      "question": "Mount Kilimanjaro is in which country?",
-      "options": [
-        "Kenya",
-        "Uganda",
-        "Ethiopia",
-        "Tanzania"
-      ],
-      "correctIndex": 3,
-      "odds": 2,
-      "category": "Geography",
-      "funFact": "At 5,895 m, Kilimanjaro is Africa's highest peak and the tallest free-standing mountain in the world."
-    },
-    {
-      "question": "Which seaside town is famous for its autumn 'Illuminations'?",
-      "options": [
-        "Scarborough",
-        "Skegness",
-        "Blackpool",
-        "Brighton"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "UK culture",
-      "funFact": "The first Illuminations, in 1879, were eight arc lamps that locals called 'artificial sunshine'."
-    },
-    {
-      "question": "Which letter does not appear in the name of any US state?",
-      "options": [
-        "Z",
-        "X",
-        "Q",
-        "J"
-      ],
-      "correctIndex": 2,
-      "odds": 3,
       "category": "General knowledge",
-      "funFact": "J only appears once, in New Jersey. X turns up in Texas and New Mexico, and Z in Arizona."
+      "funFact": "Its top is carved with acanthus leaves.",
+      "ref": "general-0440"
     },
     {
-      "question": "What is the capital of New Zealand?",
+      "question": "What is the Sun mostly made of?",
       "options": [
-        "Auckland",
-        "Dunedin",
-        "Christchurch",
-        "Wellington"
+        "Iron",
+        "Carbon",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The Sun is mostly hydrogen, which it fuses into helium to make light and heat.",
+      "ref": "space-0136"
+    },
+    {
+      "question": "Which Galápagos lizard dives into the sea to graze on seaweed?",
+      "options": [
+        "Gecko",
+        "Chameleon",
+        "Skink",
+        "Marine iguana"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "It sneezes out the extra salt it swallows.",
+      "ref": "nature-0520"
+    },
+    {
+      "question": "Who published “Tales of Mother Goose” in 1697?",
+      "options": [
+        "Jacob Grimm",
+        "Hans Christian Andersen",
+        "Jean de La Fontaine",
+        "Charles Perrault"
       ],
       "correctIndex": 3,
       "odds": 3,
-      "category": "Geography",
-      "funFact": "Wellington is the southernmost capital city of any country in the world."
+      "category": "Words",
+      "funFact": "The French collection includes “Bluebeard” and “Little Red Riding Hood”.",
+      "ref": "words-1053"
+    },
+    {
+      "question": "Which Roman general famously crossed the Rubicon?",
+      "options": [
+        "Mark Antony",
+        "Pompey",
+        "Julius Caesar",
+        "Augustus"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "History",
+      "funFact": "Caesar crossed the Rubicon river with his army in 49 BC, starting a civil war.",
+      "ref": "history-0164"
     }
   ]
 }

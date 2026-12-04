@@ -1,0 +1,1325 @@
+{
+  "note": "Hand-written daily puzzles replaced by Endless Puzzle bank questions on 2026-12-04, before they were played. Kept for reuse (e.g. a Sport or UK culture pack).",
+  "days": [
+    {
+      "date": "2026-12-05",
+      "number": 3,
+      "questions": [
+        {
+          "question": "Which planet is known as the Red Planet?",
+          "options": [
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Mars"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Mars gets its colour from iron oxide (rust) in its dust and rocks."
+        },
+        {
+          "question": "Which city did The Beatles come from?",
+          "options": [
+            "Liverpool",
+            "Leeds",
+            "Manchester",
+            "Birmingham"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "UK culture",
+          "funFact": "The Beatles played Liverpool's Cavern Club nearly 300 times before they found fame."
+        },
+        {
+          "question": "What is the largest organ of the human body?",
+          "options": [
+            "Brain",
+            "Lungs",
+            "Skin",
+            "Liver"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Your skin is always renewing itself. You shed tens of thousands of skin cells every minute."
+        },
+        {
+          "question": "Which country won the first FIFA World Cup, in 1930?",
+          "options": [
+            "Argentina",
+            "Italy",
+            "Uruguay",
+            "Brazil"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Sport",
+          "funFact": "Uruguay hosted the tournament too, and beat their neighbours Argentina 4–2 in the final."
+        },
+        {
+          "question": "Mount Kilimanjaro is in which country?",
+          "options": [
+            "Kenya",
+            "Uganda",
+            "Ethiopia",
+            "Tanzania"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "At 5,895 m, Kilimanjaro is Africa's highest peak and the tallest free-standing mountain in the world."
+        },
+        {
+          "question": "Which seaside town is famous for its autumn 'Illuminations'?",
+          "options": [
+            "Scarborough",
+            "Skegness",
+            "Blackpool",
+            "Brighton"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "UK culture",
+          "funFact": "The first Illuminations, in 1879, were eight arc lamps that locals called 'artificial sunshine'."
+        },
+        {
+          "question": "Which letter does not appear in the name of any US state?",
+          "options": [
+            "Z",
+            "X",
+            "Q",
+            "J"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "J only appears once, in New Jersey. X turns up in Texas and New Mexico, and Z in Arizona."
+        },
+        {
+          "question": "What is the capital of New Zealand?",
+          "options": [
+            "Auckland",
+            "Dunedin",
+            "Christchurch",
+            "Wellington"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Wellington is the southernmost capital city of any country in the world."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "number": 4,
+      "questions": [
+        {
+          "question": "Which is the largest ocean on Earth?",
+          "options": [
+            "Indian",
+            "Arctic",
+            "Atlantic",
+            "Pacific"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The Pacific covers about a third of the planet's surface. That's more than all the land put together."
+        },
+        {
+          "question": "How many sides does a hexagon have?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Bees build hexagonal cells because hexagons tile perfectly and use the least wax for the space they enclose."
+        },
+        {
+          "question": "How many players does each team have on the pitch in football?",
+          "options": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Sport",
+          "funFact": "A match can't carry on if either team drops below seven players."
+        },
+        {
+          "question": "What is the chemical symbol for gold?",
+          "options": [
+            "Go",
+            "Au",
+            "Ag",
+            "Gd"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "Au comes from the Latin 'aurum'. All the gold ever mined would fit in a cube about 22 metres along each side."
+        },
+        {
+          "question": "In which year was Queen Elizabeth II crowned?",
+          "options": [
+            "1947",
+            "1952",
+            "1953",
+            "1955"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "UK culture",
+          "funFact": "She became Queen in February 1952. The coronation came 16 months later and was the first ever shown on television."
+        },
+        {
+          "question": "Marrakech is a city in which country?",
+          "options": [
+            "Tunisia",
+            "Algeria",
+            "Morocco",
+            "Egypt"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Its main square, Jemaa el-Fnaa, is famous for its storytellers, musicians and food stalls. UNESCO recognises it as cultural heritage."
+        },
+        {
+          "question": "In darts, what is the highest score you can check out with three darts?",
+          "options": [
+            "160",
+            "167",
+            "170",
+            "180"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Sport",
+          "funFact": "Known as 'the Big Fish': treble 20, treble 20, bullseye."
+        },
+        {
+          "question": "Which planet spins the fastest, giving it the shortest day?",
+          "options": [
+            "Jupiter",
+            "Mars",
+            "Earth",
+            "Saturn"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Science",
+          "funFact": "Jupiter turns once in just under 10 hours, despite being the biggest planet."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "number": 5,
+      "questions": [
+        {
+          "question": "What is the closest star to Earth?",
+          "options": [
+            "The Sun",
+            "Proxima Centauri",
+            "Polaris",
+            "Sirius"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Sunlight takes about 8 minutes and 20 seconds to reach us."
+        },
+        {
+          "question": "Which country is famously shaped like a boot?",
+          "options": [
+            "Greece",
+            "Italy",
+            "Portugal",
+            "Croatia"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Italy completely surrounds two independent countries: San Marino and Vatican City."
+        },
+        {
+          "question": "What does a caterpillar turn into?",
+          "options": [
+            "A bee",
+            "A beetle",
+            "A butterfly or moth",
+            "A dragonfly"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "Inside the chrysalis, much of the caterpillar's body breaks down into a soup of cells before rebuilding as an adult."
+        },
+        {
+          "question": "What colour is the Central line on the London Underground map?",
+          "options": [
+            "Red",
+            "Yellow",
+            "Blue",
+            "Green"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "UK culture",
+          "funFact": "The Central line is the longest on the Tube, at about 46 miles."
+        },
+        {
+          "question": "How long is a marathon?",
+          "options": [
+            "24.8 miles",
+            "26.2 miles",
+            "28.1 miles",
+            "30 miles"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Sport",
+          "funFact": "The odd distance comes from the 1908 London Olympics, where the course ran from Windsor Castle to the royal box in the stadium."
+        },
+        {
+          "question": "The French Open tennis tournament is played on which surface?",
+          "options": [
+            "Carpet",
+            "Hard court",
+            "Grass",
+            "Clay"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Sport",
+          "funFact": "Rafael Nadal won the French Open a record 14 times."
+        },
+        {
+          "question": "What is a group of crows called?",
+          "options": [
+            "A clamour",
+            "A parliament",
+            "A charm",
+            "A murder"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "Owls get 'a parliament', rooks 'a clamour' and goldfinches 'a charm'."
+        },
+        {
+          "question": "How many bronze lions sit around Nelson's Column in Trafalgar Square?",
+          "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "UK culture",
+          "funFact": "The lions were sculpted by Sir Edwin Landseer and added in 1867."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "number": 6,
+      "questions": [
+        {
+          "question": "Which Hogwarts house is Harry Potter sorted into?",
+          "options": [
+            "Hufflepuff",
+            "Gryffindor",
+            "Ravenclaw",
+            "Slytherin"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "UK culture",
+          "funFact": "The Sorting Hat almost put Harry in Slytherin, until he asked it not to."
+        },
+        {
+          "question": "How many legs does a spider have?",
+          "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Spiders aren't insects, which have six legs. They're arachnids, like scorpions and ticks."
+        },
+        {
+          "question": "Egypt is mainly on which continent?",
+          "options": [
+            "Oceania",
+            "Europe",
+            "Africa",
+            "Asia"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Egypt's Sinai Peninsula is in Asia, so the country spans two continents."
+        },
+        {
+          "question": "What is the smallest country in the world by area?",
+          "options": [
+            "Monaco",
+            "Liechtenstein",
+            "Vatican City",
+            "San Marino"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Vatican City covers about 0.44 km², less than half a square kilometre."
+        },
+        {
+          "question": "How many pieces does each player start with in chess?",
+          "options": [
+            "12",
+            "14",
+            "16",
+            "18"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Games",
+          "funFact": "Eight pawns, two rooks, two knights, two bishops, a queen and a king."
+        },
+        {
+          "question": "What is normal human body temperature, roughly?",
+          "options": [
+            "35°C",
+            "37°C",
+            "39°C",
+            "41°C"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "Recent studies suggest the average is slightly lower today, nearer 36.6°C."
+        },
+        {
+          "question": "Which country has won the most men's Rugby World Cups?",
+          "options": [
+            "New Zealand",
+            "England",
+            "South Africa",
+            "Australia"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Sport",
+          "funFact": "South Africa have won four (1995, 2007, 2019 and 2023), including back-to-back titles in the last two."
+        },
+        {
+          "question": "Which English monarch reigned for just nine days?",
+          "options": [
+            "Edward V",
+            "Lady Jane Grey",
+            "Edward VI",
+            "Matilda"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "History",
+          "funFact": "She was proclaimed queen in July 1553 and was deposed by Mary I."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "number": 7,
+      "questions": [
+        {
+          "question": "At what temperature does water freeze, in Fahrenheit?",
+          "options": [
+            "0°F",
+            "32°F",
+            "100°F",
+            "212°F"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Water boils at 212°F at sea level, exactly 180 degrees above its freezing point."
+        },
+        {
+          "question": "Which band released 'Wonderwall' in 1995?",
+          "options": [
+            "Radiohead",
+            "Blur",
+            "Oasis",
+            "Pulp"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "UK culture",
+          "funFact": "It's on (What's the Story) Morning Glory?, one of the best-selling albums in UK history."
+        },
+        {
+          "question": "What colour are the stars on the US flag?",
+          "options": [
+            "Red",
+            "Gold",
+            "White",
+            "Blue"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "There are 50 stars, one per state. The 13 stripes stand for the original colonies."
+        },
+        {
+          "question": "How many balls are in a standard over in cricket?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Sport",
+          "funFact": "Australia used eight-ball overs until the late 1970s."
+        },
+        {
+          "question": "What is the capital of Canada?",
+          "options": [
+            "Ottawa",
+            "Vancouver",
+            "Toronto",
+            "Montreal"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Queen Victoria picked Ottawa as the capital in 1857, partly as a compromise between English- and French-speaking Canada."
+        },
+        {
+          "question": "Which country hosted the 2014 FIFA World Cup?",
+          "options": [
+            "South Africa",
+            "Brazil",
+            "Germany",
+            "Russia"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "Sport",
+          "funFact": "Germany won the tournament, beating the hosts Brazil 7–1 in the semi-final."
+        },
+        {
+          "question": "Roughly how long does moonlight take to reach Earth?",
+          "options": [
+            "0.1 seconds",
+            "1.3 seconds",
+            "13 seconds",
+            "8 minutes"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Science",
+          "funFact": "The Moon is about 384,400 km away on average. Sunlight takes around 8 minutes to make its longer trip."
+        },
+        {
+          "question": "What is the capital of Turkey?",
+          "options": [
+            "Izmir",
+            "Antalya",
+            "Istanbul",
+            "Ankara"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Ankara became the capital in 1923, when Atatürk founded the Turkish Republic."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "number": 8,
+      "questions": [
+        {
+          "question": "What is the highest mountain in the world above sea level?",
+          "options": [
+            "Kangchenjunga",
+            "Everest",
+            "K2",
+            "Kilimanjaro"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "A joint China–Nepal survey in 2020 measured Everest at 8,848.86 m."
+        },
+        {
+          "question": "How many minutes are there in a day?",
+          "options": [
+            "1,200",
+            "1,440",
+            "1,640",
+            "2,400"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "That's 86,400 seconds."
+        },
+        {
+          "question": "What is the largest animal in the world?",
+          "options": [
+            "Sperm whale",
+            "Giraffe",
+            "African elephant",
+            "Blue whale"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Nature",
+          "funFact": "A blue whale's heart alone can weigh around 180 kg."
+        },
+        {
+          "question": "What is the name of the Doctor's time machine in Doctor Who?",
+          "options": [
+            "DeLorean",
+            "TARDIS",
+            "Millennium Falcon",
+            "Red Dwarf"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "UK culture",
+          "funFact": "TARDIS stands for Time And Relative Dimension In Space. Doctor Who first aired on 23 November 1963."
+        },
+        {
+          "question": "Which vitamin does your skin make when it's exposed to sunlight?",
+          "options": [
+            "Vitamin A",
+            "Vitamin C",
+            "Vitamin D",
+            "Vitamin K"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "In the UK, sunlight isn't strong enough to make much vitamin D from October to March."
+        },
+        {
+          "question": "Which Welsh singer had a 1965 number one with 'It's Not Unusual'?",
+          "options": [
+            "Duffy",
+            "Shirley Bassey",
+            "Bonnie Tyler",
+            "Tom Jones"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "UK culture",
+          "funFact": "It was Tom Jones's first UK number one."
+        },
+        {
+          "question": "The famous 'Road Hole' is at which golf course?",
+          "options": [
+            "Carnoustie",
+            "St Andrews",
+            "Muirfield",
+            "Royal Birkdale"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Sport",
+          "funFact": "It's the 17th on the Old Course. St Andrews has hosted The Open more often than any other course."
+        },
+        {
+          "question": "Lake Victoria does NOT touch which of these countries?",
+          "options": [
+            "Kenya",
+            "Uganda",
+            "Tanzania",
+            "Rwanda"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Lake Victoria is Africa's largest lake, shared by Uganda, Kenya and Tanzania."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "number": 9,
+      "questions": [
+        {
+          "question": "What is the largest planet in our solar system?",
+          "options": [
+            "Jupiter",
+            "Neptune",
+            "Uranus",
+            "Saturn"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "More than 1,300 Earths could fit inside Jupiter."
+        },
+        {
+          "question": "How many rings are on the Olympic flag?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Sport",
+          "funFact": "Pierre de Coubertin designed the flag in 1913. Every nation's flag contains at least one of its six colours (counting the white background)."
+        },
+        {
+          "question": "What is the name of the bear in The Jungle Book?",
+          "options": [
+            "Baloo",
+            "Kaa",
+            "Shere Khan",
+            "Bagheera"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "Books",
+          "funFact": "Rudyard Kipling published The Jungle Book in 1894."
+        },
+        {
+          "question": "In the NATO phonetic alphabet, which word stands for Q?",
+          "options": [
+            "Quiet",
+            "Quebec",
+            "Queen",
+            "Quartz"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "The NATO alphabet, from Alfa to Zulu, was adopted in 1956."
+        },
+        {
+          "question": "Which is the largest hot desert in the world?",
+          "options": [
+            "Kalahari",
+            "Gobi",
+            "Arabian",
+            "Sahara"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "The largest desert of all is Antarctica, because a desert is defined by how little rain falls, not by heat."
+        },
+        {
+          "question": "Which gas makes up most of Earth's atmosphere?",
+          "options": [
+            "Carbon dioxide",
+            "Argon",
+            "Nitrogen",
+            "Oxygen"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "The air is about 78% nitrogen and 21% oxygen."
+        },
+        {
+          "question": "Which of these was NOT one of Henry VIII's six wives?",
+          "options": [
+            "Catherine Parr",
+            "Anne of Cleves",
+            "Mary Boleyn",
+            "Jane Seymour"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "UK culture",
+          "funFact": "Mary was Anne Boleyn's sister, and is said to have been Henry's mistress before he married Anne."
+        },
+        {
+          "question": "How many players does each netball team have on court?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "9"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Sport",
+          "funFact": "Each player's bib (GS, GA, C and so on) decides which areas of the court they're allowed in."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "number": 10,
+      "questions": [
+        {
+          "question": "Which fictional detective lived at 221B Baker Street?",
+          "options": [
+            "Miss Marple",
+            "Inspector Morse",
+            "Hercule Poirot",
+            "Sherlock Holmes"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "UK culture",
+          "funFact": "When Conan Doyle wrote the stories, Baker Street's numbers didn't go anywhere near as high as 221."
+        },
+        {
+          "question": "Which city does the River Seine flow through?",
+          "options": [
+            "Prague",
+            "Rome",
+            "Paris",
+            "Vienna"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Paris has 37 bridges across the Seine."
+        },
+        {
+          "question": "Which country's flag is a red circle on a white background?",
+          "options": [
+            "South Korea",
+            "Bangladesh",
+            "Japan",
+            "China"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Bangladesh's flag looks similar, but its red disc sits on green."
+        },
+        {
+          "question": "Which part of a cell is known as its 'powerhouse'?",
+          "options": [
+            "Mitochondria",
+            "Ribosome",
+            "Nucleus",
+            "Golgi apparatus"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "Mitochondria have their own DNA, and you inherit it only from your mother."
+        },
+        {
+          "question": "In which sport would you perform a 'Fosbury Flop'?",
+          "options": [
+            "Diving",
+            "Gymnastics",
+            "High jump",
+            "Pole vault"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Sport",
+          "funFact": "Dick Fosbury won Olympic gold with his backwards technique at Mexico City in 1968. Almost every high jumper uses it now."
+        },
+        {
+          "question": "How many teeth does an adult usually have, including wisdom teeth?",
+          "options": [
+            "28",
+            "30",
+            "32",
+            "36"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "Plenty of people never grow all four wisdom teeth."
+        },
+        {
+          "question": "Which year is written MCMXC in Roman numerals?",
+          "options": [
+            "1890",
+            "1910",
+            "1940",
+            "1990"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "M = 1000, CM = 900 and XC = 90."
+        },
+        {
+          "question": "Which London theatre is a reconstruction of Shakespeare's original playhouse?",
+          "options": [
+            "Shakespeare's Globe",
+            "The Lyceum",
+            "The Old Vic",
+            "The Palladium"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "UK culture",
+          "funFact": "The modern Globe opened in 1997, a short walk from the original's site on Bankside."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "number": 11,
+      "questions": [
+        {
+          "question": "How many strings does a standard guitar have?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Music",
+          "funFact": "Most bass guitars have four strings, tuned an octave below a guitar's lowest four."
+        },
+        {
+          "question": "At what temperature does water boil at sea level, in Celsius?",
+          "options": [
+            "90°C",
+            "100°C",
+            "110°C",
+            "120°C"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "On the summit of Everest the air pressure is so low that water boils at about 70°C."
+        },
+        {
+          "question": "How many hours are there in a week?",
+          "options": [
+            "148",
+            "158",
+            "168",
+            "178"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "That's 10,080 minutes."
+        },
+        {
+          "question": "Which country has the largest population in the world?",
+          "options": [
+            "Indonesia",
+            "China",
+            "India",
+            "USA"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "UN estimates show India overtook China as the most populous country in 2023."
+        },
+        {
+          "question": "What is the oldest university in the English-speaking world?",
+          "options": [
+            "Oxford",
+            "Cambridge",
+            "Edinburgh",
+            "St Andrews"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "UK culture",
+          "funFact": "There was teaching at Oxford by 1096. Cambridge was founded in 1209 by scholars who left Oxford."
+        },
+        {
+          "question": "Which is the largest US state by area?",
+          "options": [
+            "Alaska",
+            "California",
+            "Montana",
+            "Texas"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "Geography",
+          "funFact": "Alaska is more than twice the size of Texas."
+        },
+        {
+          "question": "Which horse won the Grand National three times?",
+          "options": [
+            "Desert Orchid",
+            "Red Rum",
+            "Shergar",
+            "Arkle"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Sport",
+          "funFact": "Red Rum won in 1973, 1974 and 1977, and finished second in the two years in between."
+        },
+        {
+          "question": "What is the smallest bone in the human body?",
+          "options": [
+            "Coccyx",
+            "Hyoid",
+            "Stapes",
+            "Incus"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Science",
+          "funFact": "The stapes is about 3 mm long, one of three tiny bones in the middle ear."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "number": 12,
+      "questions": [
+        {
+          "question": "What is the capital of Spain?",
+          "options": [
+            "Barcelona",
+            "Valencia",
+            "Madrid",
+            "Seville"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "Madrid is close to the middle of Spain. Road distances are measured from 'Kilómetro Cero' in its Puerta del Sol."
+        },
+        {
+          "question": "Which soap is set in the fictional borough of Walford?",
+          "options": [
+            "Coronation Street",
+            "EastEnders",
+            "Hollyoaks",
+            "Emmerdale"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "UK culture",
+          "funFact": "EastEnders first aired in February 1985."
+        },
+        {
+          "question": "In which sport do you score a 'try'?",
+          "options": [
+            "Hockey",
+            "Rugby",
+            "Cricket",
+            "Football"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Sport",
+          "funFact": "In early rugby, grounding the ball didn't score points. It just earned you a 'try' at kicking a goal."
+        },
+        {
+          "question": "What is the hardest natural substance?",
+          "options": [
+            "Quartz",
+            "Titanium",
+            "Graphite",
+            "Diamond"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "Diamond and graphite (pencil lead) are both pure carbon. The only difference is how the atoms are arranged."
+        },
+        {
+          "question": "Who painted 'The Starry Night'?",
+          "options": [
+            "Claude Monet",
+            "Paul Gauguin",
+            "Vincent van Gogh",
+            "Paul Cézanne"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Art",
+          "funFact": "He painted it in 1889, from his room at the asylum in Saint-Rémy-de-Provence."
+        },
+        {
+          "question": "Which planet is closest to the Sun?",
+          "options": [
+            "Earth",
+            "Mars",
+            "Mercury",
+            "Venus"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "Even so, Venus is hotter, because its thick carbon dioxide atmosphere traps heat."
+        },
+        {
+          "question": "Who was the first footballer to be knighted while still playing?",
+          "options": [
+            "Bobby Charlton",
+            "Geoff Hurst",
+            "Stanley Matthews",
+            "Bobby Moore"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Sport",
+          "funFact": "Sir Stanley played his last top-flight game for Stoke City in 1965, just after his 50th birthday."
+        },
+        {
+          "question": "Which of these capital cities is NOT on the River Danube?",
+          "options": [
+            "Prague",
+            "Bratislava",
+            "Vienna",
+            "Budapest"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Prague sits on the Vltava. The Danube flows through Vienna, Bratislava, Budapest and Belgrade."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "number": 13,
+      "questions": [
+        {
+          "question": "What do we call animals that eat only plants?",
+          "options": [
+            "Carnivores",
+            "Omnivores",
+            "Insectivores",
+            "Herbivores"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Elephants can spend up to 16 hours a day eating."
+        },
+        {
+          "question": "In which sport do you hit a shuttlecock?",
+          "options": [
+            "Squash",
+            "Table tennis",
+            "Tennis",
+            "Badminton"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Sport",
+          "funFact": "Badminton smashes have been clocked at over 500 km/h, faster than in any other racket sport."
+        },
+        {
+          "question": "What is the capital of Ireland?",
+          "options": [
+            "Belfast",
+            "Dublin",
+            "Galway",
+            "Cork"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The name comes from the Irish 'Dubh Linn', meaning 'black pool'."
+        },
+        {
+          "question": "Which Shakespeare play features Rosencrantz and Guildenstern?",
+          "options": [
+            "Hamlet",
+            "Macbeth",
+            "Othello",
+            "King Lear"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "UK culture",
+          "funFact": "Tom Stoppard's 1966 play Rosencrantz and Guildenstern Are Dead retells Hamlet through their eyes."
+        },
+        {
+          "question": "What is the most widely spoken language in Brazil?",
+          "options": [
+            "Spanish",
+            "French",
+            "Portuguese",
+            "English"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "Languages",
+          "funFact": "Brazil has about 20 times as many Portuguese speakers as Portugal does."
+        },
+        {
+          "question": "Traditionally, how many colours are there in a rainbow?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Isaac Newton settled on seven, partly to match the seven notes of a musical scale."
+        },
+        {
+          "question": "Counting its overseas territories, which country spans the most time zones?",
+          "options": [
+            "UK",
+            "Russia",
+            "France",
+            "USA"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Geography",
+          "funFact": "Thanks to territories from French Polynesia to Réunion, France covers 12 time zones."
+        },
+        {
+          "question": "In which year did Andy Murray first win Wimbledon?",
+          "options": [
+            "2012",
+            "2013",
+            "2015",
+            "2016"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "Sport",
+          "funFact": "He was the first British man to win the singles title since Fred Perry in 1936."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "number": 14,
+      "questions": [
+        {
+          "question": "How many months of the year have 28 days?",
+          "options": [
+            "1",
+            "2",
+            "6",
+            "12"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "Brain teaser",
+          "funFact": "All of them! February is just the only month with no more than that (29 in a leap year)."
+        },
+        {
+          "question": "What is the longest river in Africa?",
+          "options": [
+            "Niger",
+            "Nile",
+            "Congo",
+            "Zambezi"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Geography",
+          "funFact": "The Nile and its basin take in 11 countries."
+        },
+        {
+          "question": "How many planets are in our solar system?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "Science",
+          "funFact": "Pluto was reclassified as a dwarf planet in 2006."
+        },
+        {
+          "question": "What is the Sun mostly made of?",
+          "options": [
+            "Oxygen",
+            "Helium",
+            "Carbon",
+            "Hydrogen"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Science",
+          "funFact": "Every second, the Sun fuses around 600 million tonnes of hydrogen into helium."
+        },
+        {
+          "question": "Who scored a hat-trick in the 1966 World Cup final?",
+          "options": [
+            "Bobby Charlton",
+            "Martin Peters",
+            "Roger Hunt",
+            "Geoff Hurst"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "Sport",
+          "funFact": "Kylian Mbappé matched him in the 2022 final. Theirs are the only hat-tricks ever scored in a men's World Cup final."
+        },
+        {
+          "question": "The Angel of the North stands beside which town?",
+          "options": [
+            "Newcastle",
+            "Sunderland",
+            "Durham",
+            "Gateshead"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "UK culture",
+          "funFact": "Antony Gormley's steel sculpture is 20 m tall, with wings 54 m across. It was finished in 1998."
+        },
+        {
+          "question": "What is the national animal of Scotland?",
+          "options": [
+            "Red deer",
+            "Unicorn",
+            "Golden eagle",
+            "Highland cow"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "UK culture",
+          "funFact": "The unicorn has been a Scottish heraldic symbol since the 1300s. It appears on the royal coat of arms opposite England's lion."
+        },
+        {
+          "question": "Which is the only bird that can fly backwards?",
+          "options": [
+            "Swift",
+            "Kingfisher",
+            "Hummingbird",
+            "Sparrowhawk"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "Nature",
+          "funFact": "Hummingbirds can also hover in mid-air, beating their wings dozens of times a second."
+        }
+      ]
+    }
+  ]
+}

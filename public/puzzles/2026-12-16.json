@@ -3,108 +3,116 @@
   "number": 14,
   "questions": [
     {
-      "question": "How many months of the year have 28 days?",
+      "question": "When is the best time to see the stars?",
       "options": [
-        "1",
-        "2",
-        "6",
-        "12"
-      ],
-      "correctIndex": 3,
-      "odds": 1,
-      "category": "Brain teaser",
-      "funFact": "All of them! February is just the only month with no more than that (29 in a leap year)."
-    },
-    {
-      "question": "What is the longest river in Africa?",
-      "options": [
-        "Niger",
-        "Nile",
-        "Congo",
-        "Zambezi"
+        "At midday",
+        "At night",
+        "At breakfast",
+        "At lunchtime"
       ],
       "correctIndex": 1,
       "odds": 1,
-      "category": "Geography",
-      "funFact": "The Nile and its basin take in 11 countries."
+      "category": "Space",
+      "funFact": "Stars are there in the day too, but the bright Sun hides them.",
+      "ref": "space-0236"
     },
     {
-      "question": "How many planets are in our solar system?",
+      "question": "Which spice is ground from the dried berries of a climbing vine?",
       "options": [
-        "7",
-        "8",
-        "9",
-        "10"
+        "Black pepper",
+        "Paprika",
+        "Nutmeg",
+        "Ginger"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "odds": 1,
-      "category": "Science",
-      "funFact": "Pluto was reclassified as a dwarf planet in 2006."
+      "category": "General knowledge",
+      "funFact": "It sits next to the salt on many dining tables.",
+      "ref": "general-0534"
     },
     {
-      "question": "What is the Sun mostly made of?",
+      "question": "Who wrote the “Diary of a Wimpy Kid” books?",
       "options": [
-        "Oxygen",
-        "Helium",
-        "Carbon",
-        "Hydrogen"
-      ],
-      "correctIndex": 3,
-      "odds": 2,
-      "category": "Science",
-      "funFact": "Every second, the Sun fuses around 600 million tonnes of hydrogen into helium."
-    },
-    {
-      "question": "Who scored a hat-trick in the 1966 World Cup final?",
-      "options": [
-        "Bobby Charlton",
-        "Martin Peters",
-        "Roger Hunt",
-        "Geoff Hurst"
-      ],
-      "correctIndex": 3,
-      "odds": 2,
-      "category": "Sport",
-      "funFact": "Kylian Mbappé matched him in the 2022 final. Theirs are the only hat-tricks ever scored in a men's World Cup final."
-    },
-    {
-      "question": "The Angel of the North stands beside which town?",
-      "options": [
-        "Newcastle",
-        "Sunderland",
-        "Durham",
-        "Gateshead"
-      ],
-      "correctIndex": 3,
-      "odds": 2,
-      "category": "UK culture",
-      "funFact": "Antony Gormley's steel sculpture is 20 m tall, with wings 54 m across. It was finished in 1998."
-    },
-    {
-      "question": "What is the national animal of Scotland?",
-      "options": [
-        "Red deer",
-        "Unicorn",
-        "Golden eagle",
-        "Highland cow"
-      ],
-      "correctIndex": 1,
-      "odds": 3,
-      "category": "UK culture",
-      "funFact": "The unicorn has been a Scottish heraldic symbol since the 1300s. It appears on the royal coat of arms opposite England's lion."
-    },
-    {
-      "question": "Which is the only bird that can fly backwards?",
-      "options": [
-        "Swift",
-        "Kingfisher",
-        "Hummingbird",
-        "Sparrowhawk"
+        "David Walliams",
+        "Jacqueline Wilson",
+        "Jeff Kinney",
+        "Rick Riordan"
       ],
       "correctIndex": 2,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Greg Heffley is his hero.",
+      "ref": "words-0388"
+    },
+    {
+      "question": "Which Indian city, formerly called Calcutta, lies on the Hooghly River?",
+      "options": [
+        "Kolkata",
+        "Chennai",
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "It is known for its yellow taxis and trams.",
+      "ref": "geography-0471"
+    },
+    {
+      "question": "Who is generally regarded as Britain’s first Prime Minister?",
+      "options": [
+        "Benjamin Disraeli",
+        "Robert Walpole",
+        "Duke of Wellington",
+        "William Pitt"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "History",
+      "funFact": "He led the government for over twenty years, from 1721.",
+      "ref": "history-0650"
+    },
+    {
+      "question": "What is the splitting of a heavy atom’s nucleus called?",
+      "options": [
+        "Nuclear fusion",
+        "Nuclear fission",
+        "Combustion",
+        "Evaporation"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It releases a huge amount of energy.",
+      "ref": "science-0339"
+    },
+    {
+      "question": "What is a narwhal’s long tusk?",
+      "options": [
+        "A fin",
+        "A tooth",
+        "A nose",
+        "A horn"
+      ],
+      "correctIndex": 1,
       "odds": 3,
       "category": "Nature",
-      "funFact": "Hummingbirds can also hover in mid-air, beating their wings dozens of times a second."
+      "funFact": "The spiral tusk is a tooth that can grow up to about 3 metres long.",
+      "ref": "nature-0187"
+    },
+    {
+      "question": "What does a cooper make?",
+      "options": [
+        "Barrels",
+        "Arrows",
+        "Candles",
+        "Saddles"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "The word survives in surnames like Cooper.",
+      "ref": "general-0370"
     }
   ]
 }

@@ -3,108 +3,116 @@
   "number": 12,
   "questions": [
     {
-      "question": "What is the capital of Spain?",
+      "question": "What are the swirly patterns on your fingertips called?",
       "options": [
-        "Barcelona",
-        "Valencia",
-        "Madrid",
-        "Seville"
+        "Freckles",
+        "Wrinkles",
+        "Fingerprints",
+        "Dimples"
       ],
       "correctIndex": 2,
       "odds": 1,
-      "category": "Geography",
-      "funFact": "Madrid is close to the middle of Spain. Road distances are measured from 'Kilómetro Cero' in its Puerta del Sol."
-    },
-    {
-      "question": "Which soap is set in the fictional borough of Walford?",
-      "options": [
-        "Coronation Street",
-        "EastEnders",
-        "Hollyoaks",
-        "Emmerdale"
-      ],
-      "correctIndex": 1,
-      "odds": 1,
-      "category": "UK culture",
-      "funFact": "EastEnders first aired in February 1985."
-    },
-    {
-      "question": "In which sport do you score a 'try'?",
-      "options": [
-        "Hockey",
-        "Rugby",
-        "Cricket",
-        "Football"
-      ],
-      "correctIndex": 1,
-      "odds": 1,
-      "category": "Sport",
-      "funFact": "In early rugby, grounding the ball didn't score points. It just earned you a 'try' at kicking a goal."
-    },
-    {
-      "question": "What is the hardest natural substance?",
-      "options": [
-        "Quartz",
-        "Titanium",
-        "Graphite",
-        "Diamond"
-      ],
-      "correctIndex": 3,
-      "odds": 2,
       "category": "Science",
-      "funFact": "Diamond and graphite (pencil lead) are both pure carbon. The only difference is how the atoms are arranged."
+      "funFact": "No two people have the same ones, not even identical twins.",
+      "ref": "science-0373"
     },
     {
-      "question": "Who painted 'The Starry Night'?",
+      "question": "What does the prefix “bi-” mean, as in “bicycle”?",
       "options": [
-        "Claude Monet",
-        "Paul Gauguin",
-        "Vincent van Gogh",
-        "Paul Cézanne"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "Art",
-      "funFact": "He painted it in 1889, from his room at the asylum in Saint-Rémy-de-Provence."
-    },
-    {
-      "question": "Which planet is closest to the Sun?",
-      "options": [
-        "Earth",
-        "Mars",
-        "Mercury",
-        "Venus"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "Science",
-      "funFact": "Even so, Venus is hotter, because its thick carbon dioxide atmosphere traps heat."
-    },
-    {
-      "question": "Who was the first footballer to be knighted while still playing?",
-      "options": [
-        "Bobby Charlton",
-        "Geoff Hurst",
-        "Stanley Matthews",
-        "Bobby Moore"
-      ],
-      "correctIndex": 2,
-      "odds": 3,
-      "category": "Sport",
-      "funFact": "Sir Stanley played his last top-flight game for Stoke City in 1965, just after his 50th birthday."
-    },
-    {
-      "question": "Which of these capital cities is NOT on the River Danube?",
-      "options": [
-        "Prague",
-        "Bratislava",
-        "Vienna",
-        "Budapest"
+        "Two",
+        "Three",
+        "Half",
+        "One"
       ],
       "correctIndex": 0,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "It also begins the word “biped”.",
+      "ref": "words-0715"
+    },
+    {
+      "question": "Which 1965 novel by Frank Herbert is set on the desert planet Arrakis?",
+      "options": [
+        "Neuromancer",
+        "Foundation",
+        "Dune",
+        "Solaris"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Giant sandworms roam its dunes.",
+      "ref": "space-0742"
+    },
+    {
+      "question": "What is the line darts players stand behind called?",
+      "options": [
+        "The crease",
+        "The oche",
+        "The baseline",
+        "The hog line"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "The oche (said “ockey”) is 2.37 metres from the board.",
+      "ref": "general-0132"
+    },
+    {
+      "question": "Which lawyer became the leading figure of the French Revolution’s Reign of Terror?",
+      "options": [
+        "Jean-Paul Marat",
+        "Maximilien Robespierre",
+        "Georges Danton",
+        "Marquis de Lafayette"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "History",
+      "funFact": "He himself fell from power in July 1794.",
+      "ref": "history-0667"
+    },
+    {
+      "question": "What do sharks keep replacing throughout their lives?",
+      "options": [
+        "Their teeth",
+        "Their scales",
+        "Their eyes",
+        "Their fins"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Rows of spare teeth move forward like a conveyor belt.",
+      "ref": "nature-0830"
+    },
+    {
+      "question": "Which strait separates the islands of Corsica and Sardinia?",
+      "options": [
+        "The Strait of Dover",
+        "The Strait of Otranto",
+        "The Strait of Bonifacio",
+        "The Strait of Messina"
+      ],
+      "correctIndex": 2,
       "odds": 3,
       "category": "Geography",
-      "funFact": "Prague sits on the Vltava. The Danube flows through Vienna, Bratislava, Budapest and Belgrade."
+      "funFact": "Its waters are famous for treacherous winds.",
+      "ref": "geography-0695"
+    },
+    {
+      "question": "What is the left-hand page of an open book called?",
+      "options": [
+        "Colophon",
+        "Recto",
+        "Folio",
+        "Verso"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "Its opposite is the right-hand page.",
+      "ref": "words-0538"
     }
   ]
 }

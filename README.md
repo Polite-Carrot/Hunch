@@ -155,7 +155,7 @@ Alongside the daily puzzle there are **level packs**: Geography, Science, Space,
 
 ### Question bank and `npm run content`
 
-Level packs and daily puzzles from 17 December onwards are dealt from the **Endless Puzzle question bank** (about 7,400 fact-checked questions), copied into `content/endless-bank/`. The bank isn't shipped to players.
+Level packs and every daily puzzle from 5 December onwards are dealt from the **Endless Puzzle question bank** (about 7,400 fact-checked questions), copied into `content/endless-bank/`. The bank isn't shipped to players.
 
 ```bash
 npm run content
@@ -169,6 +169,8 @@ npm run content
 - **Settings:** to add a pack or grow one, edit `PACKS` in `scripts/build-content.mjs` and run the command again.
 
 The monthly refresh is now `npm run content`, then commit.
+
+The original hand-written puzzles for 5–16 December were replaced before anyone played them. They're kept in `content/handwritten/` (96 questions, including Sport and UK culture, which the bank doesn't cover) for a future pack. 3 and 4 December keep their hand-written questions because they'd already been played. The service worker's puzzle cache was bumped to `hunch-puzzles-v2` so devices drop the old December copy.
 
 ## SEO & sharing
 

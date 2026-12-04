@@ -3,108 +3,116 @@
   "number": 7,
   "questions": [
     {
-      "question": "At what temperature does water freeze, in Fahrenheit?",
+      "question": "What do we call a large, very dry area of land?",
       "options": [
-        "0°F",
-        "32°F",
-        "100°F",
-        "212°F"
+        "A swamp",
+        "A forest",
+        "A jungle",
+        "A desert"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "odds": 1,
-      "category": "Science",
-      "funFact": "Water boils at 212°F at sea level, exactly 180 degrees above its freezing point."
+      "category": "Geography",
+      "funFact": "Deserts get very little rain. Not all are hot — Antarctica is a desert too.",
+      "ref": "geography-0104"
     },
     {
-      "question": "Which band released 'Wonderwall' in 1995?",
+      "question": "Glass is hard but shatters easily. Which word describes this?",
       "options": [
-        "Radiohead",
-        "Blur",
-        "Oasis",
-        "Pulp"
-      ],
-      "correctIndex": 2,
-      "odds": 1,
-      "category": "UK culture",
-      "funFact": "It's on (What's the Story) Morning Glory?, one of the best-selling albums in UK history."
-    },
-    {
-      "question": "What colour are the stars on the US flag?",
-      "options": [
-        "Red",
-        "Gold",
-        "White",
-        "Blue"
-      ],
-      "correctIndex": 2,
-      "odds": 1,
-      "category": "General knowledge",
-      "funFact": "There are 50 stars, one per state. The 13 stripes stand for the original colonies."
-    },
-    {
-      "question": "How many balls are in a standard over in cricket?",
-      "options": [
-        "4",
-        "5",
-        "6",
-        "8"
-      ],
-      "correctIndex": 2,
-      "odds": 2,
-      "category": "Sport",
-      "funFact": "Australia used eight-ball overs until the late 1970s."
-    },
-    {
-      "question": "What is the capital of Canada?",
-      "options": [
-        "Ottawa",
-        "Vancouver",
-        "Toronto",
-        "Montreal"
+        "Brittle",
+        "Waterproof",
+        "Flexible",
+        "Elastic"
       ],
       "correctIndex": 0,
-      "odds": 2,
-      "category": "Geography",
-      "funFact": "Queen Victoria picked Ottawa as the capital in 1857, partly as a compromise between English- and French-speaking Canada."
-    },
-    {
-      "question": "Which country hosted the 2014 FIFA World Cup?",
-      "options": [
-        "South Africa",
-        "Brazil",
-        "Germany",
-        "Russia"
-      ],
-      "correctIndex": 1,
-      "odds": 2,
-      "category": "Sport",
-      "funFact": "Germany won the tournament, beating the hosts Brazil 7–1 in the semi-final."
-    },
-    {
-      "question": "Roughly how long does moonlight take to reach Earth?",
-      "options": [
-        "0.1 seconds",
-        "1.3 seconds",
-        "13 seconds",
-        "8 minutes"
-      ],
-      "correctIndex": 1,
-      "odds": 3,
+      "odds": 1,
       "category": "Science",
-      "funFact": "The Moon is about 384,400 km away on average. Sunlight takes around 8 minutes to make its longer trip."
+      "funFact": "Brittle things snap rather than bend.",
+      "ref": "science-0803"
     },
     {
-      "question": "What is the capital of Turkey?",
+      "question": "China’s Chang’e Moon missions are named after a legendary what?",
       "options": [
-        "Izmir",
-        "Antalya",
-        "Istanbul",
-        "Ankara"
+        "Sun king",
+        "Dragon",
+        "Star hunter",
+        "Moon goddess"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "In the old tale, Chang’e floated up to live on the Moon.",
+      "ref": "space-0921"
+    },
+    {
+      "question": "What is the name of Thor’s hammer in Norse myth?",
+      "options": [
+        "Draupnir",
+        "Mjölnir",
+        "Gram",
+        "Gungnir"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Gungnir is the spear of Thor’s father, Odin.",
+      "ref": "words-1023"
+    },
+    {
+      "question": "Eggshells are mostly made of which substance?",
+      "options": [
+        "Chitin",
+        "Calcium carbonate",
+        "Silica",
+        "Keratin"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "The same mineral makes up chalk and limestone.",
+      "ref": "nature-0824"
+    },
+    {
+      "question": "Which 1746 battle crushed the last Jacobite rising?",
+      "options": [
+        "Flodden",
+        "Culloden",
+        "Bannockburn",
+        "Stirling Bridge"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "History",
+      "funFact": "It was the last major battle fought on British soil.",
+      "ref": "history-0552"
+    },
+    {
+      "question": "What did Percy Shaw of Halifax invent in 1934 to light up roads at night?",
+      "options": [
+        "Zebra crossings",
+        "Traffic lights",
+        "Reflective jackets",
+        "Cat’s eyes"
       ],
       "correctIndex": 3,
       "odds": 3,
-      "category": "Geography",
-      "funFact": "Ankara became the capital in 1923, when Atatürk founded the Turkish Republic."
+      "category": "General knowledge",
+      "funFact": "They gleam when car headlights hit them.",
+      "ref": "general-0992"
+    },
+    {
+      "question": "What is the green coating that forms on old copper and brass called?",
+      "options": [
+        "Graphite",
+        "Tarnish",
+        "Limescale",
+        "Verdigris"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "It forms as copper slowly reacts with air and moisture.",
+      "ref": "science-1059"
     }
   ]
 }

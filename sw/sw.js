@@ -1,7 +1,8 @@
 /* Hunch service worker — generated at build (see vite.config.ts). */
 const VERSION = '__VERSION__';
 const SHELL = `hunch-shell-${VERSION}`;
-const PUZZLES = 'hunch-puzzles-v1';
+// Bump when already-published puzzle content is replaced, so devices drop the old copy.
+const PUZZLES = 'hunch-puzzles-v2';
 const BASE = __BASE__; // e.g. '/' or '/hunch/'
 const PRECACHE = __PRECACHE__;
 
@@ -13,7 +14,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('hunch-shell-') && k !== SHELL).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => (k.startsWith('hunch-shell-') && k !== SHELL) || (k.startsWith('hunch-puzzles-') && k !== PUZZLES)).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
