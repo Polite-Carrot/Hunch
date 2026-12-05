@@ -1,0 +1,68 @@
+{
+  "packs": [
+    {
+      "id": "geography",
+      "title": "Geography",
+      "icon": "🌍",
+      "colour": "#3b7bf7",
+      "blurb": "Capitals, rivers, flags and far-off places",
+      "levels": 10
+    },
+    {
+      "id": "science",
+      "title": "Science",
+      "icon": "🧪",
+      "colour": "#2fc15e",
+      "blurb": "Elements, inventions and how things work",
+      "levels": 10
+    },
+    {
+      "id": "space",
+      "title": "Space",
+      "icon": "🪐",
+      "colour": "#9a53ef",
+      "blurb": "Planets, stars and missions",
+      "levels": 10
+    },
+    {
+      "id": "nature",
+      "title": "Nature",
+      "icon": "🐾",
+      "colour": "#ff8700",
+      "blurb": "Animals, plants and the living world",
+      "levels": 10
+    },
+    {
+      "id": "history",
+      "title": "History",
+      "icon": "🏛️",
+      "colour": "#d8a35a",
+      "blurb": "Empires, inventions and turning points",
+      "levels": 10
+    },
+    {
+      "id": "words",
+      "title": "Words",
+      "icon": "📖",
+      "colour": "#ff5d8f",
+      "blurb": "Meanings, origins and wordplay",
+      "levels": 10
+    },
+    {
+      "id": "general",
+      "title": "General Knowledge",
+      "icon": "💡",
+      "colour": "#16c7c0",
+      "blurb": "A bit of everything",
+      "levels": 10
+    },
+    {
+      "id": "maths",
+      "title": "Maths",
+      "icon": "➗",
+      "colour": "#ffd028",
+      "blurb": "Primes, powers, ratios and trick sums",
+      "levels": 10
+    }
+  ]
+}

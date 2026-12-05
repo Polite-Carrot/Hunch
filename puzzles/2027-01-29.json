@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-29",
+  "number": 58,
+  "questions": [
+    {
+      "question": "In “The Hobbit”, what is the name of the dragon who guards the treasure?",
+      "options": [
+        "Norbert",
+        "Glaurung",
+        "Falkor",
+        "Smaug"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "He sleeps on a huge pile of gold under the Lonely Mountain.",
+      "ref": "words-0704"
+    },
+    {
+      "question": "What do we call the vast, grassy plains of central North America?",
+      "options": [
+        "The savanna",
+        "The pampas",
+        "The prairies",
+        "The tundra"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Today much of this land is used to grow wheat.",
+      "ref": "geography-0751"
+    },
+    {
+      "question": "Which Disney film follows a lion cub called Simba?",
+      "options": [
+        "Madagascar",
+        "Dumbo",
+        "Tarzan",
+        "The Lion King"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "It features the song “Circle of Life”.",
+      "ref": "general-0330"
+    },
+    {
+      "question": "Which vitamin does your skin make in sunlight?",
+      "options": [
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin K",
+        "Vitamin D"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Vitamin D helps your body use calcium to build strong bones.",
+      "ref": "science-0189"
+    },
+    {
+      "question": "What is 12 + 8 × 2?",
+      "options": [
+        "22",
+        "28",
+        "26",
+        "30"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 8 × 2 = 16, then add 12 to get 28.",
+      "ref": "g:order:50021"
+    },
+    {
+      "question": "Which way does a comet’s tail always point?",
+      "options": [
+        "Towards Jupiter",
+        "Towards Earth",
+        "Towards the Sun",
+        "Away from the Sun"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The Sun’s light and solar wind blow the tail away, so it can even lead the comet!",
+      "ref": "space-0212"
+    },
+    {
+      "question": "Which 1884–85 conference set rules for European countries carving up Africa?",
+      "options": [
+        "The Hague Conference",
+        "The Yalta Conference",
+        "The Congress of Vienna",
+        "The Berlin Conference"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "History",
+      "funFact": "No African leaders were invited to it.",
+      "ref": "history-0997"
+    },
+    {
+      "question": "Which tiny club-shaped organs help true flies balance in flight?",
+      "options": [
+        "Elytra",
+        "Halteres",
+        "Antennae",
+        "Spiracles"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "They are the flies’ reduced second pair of wings.",
+      "ref": "nature-0661"
+    }
+  ]
+}

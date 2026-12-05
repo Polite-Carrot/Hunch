@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-07",
+  "number": 36,
+  "questions": [
+    {
+      "question": "What does SLS stand for in NASA’s Moon rocket?",
+      "options": [
+        "Space Launch System",
+        "Solar Landing Ship",
+        "Star Lift Station",
+        "Saturn Lunar Series"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "At launch it is NASA’s most powerful rocket ever flown.",
+      "ref": "space-0747"
+    },
+    {
+      "question": "Which part of a plant is a carrot?",
+      "options": [
+        "The leaf",
+        "The stem",
+        "The root",
+        "The seed"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Swedes and parsnips are roots too.",
+      "ref": "nature-0484"
+    },
+    {
+      "question": "Why can you see your breath on a cold day?",
+      "options": [
+        "It becomes a gas",
+        "It freezes into snow",
+        "It cools into tiny droplets",
+        "It turns into smoke"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Warm, damp air from your lungs meets cold air.",
+      "ref": "science-0729"
+    },
+    {
+      "question": "What is 6 + 4 × 5?",
+      "options": [
+        "31",
+        "25",
+        "26",
+        "29"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 4 × 5 = 20, then add 6 to get 26.",
+      "ref": "g:order:50016"
+    },
+    {
+      "question": "What was the codename for Germany’s 1941 invasion of the Soviet Union?",
+      "options": [
+        "Operation Overlord",
+        "Operation Market Garden",
+        "Operation Sea Lion",
+        "Operation Barbarossa"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "History",
+      "funFact": "It was named after a medieval emperor.",
+      "ref": "history-0775"
+    },
+    {
+      "question": "What is the longest river in Europe?",
+      "options": [
+        "The Danube",
+        "The Dnieper",
+        "The Volga",
+        "The Rhine"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "The Volga flows through Russia and empties into the Caspian Sea.",
+      "ref": "geography-0166"
+    },
+    {
+      "question": "The rich woven fabric damask is named after which city?",
+      "options": [
+        "Damascus",
+        "Dresden",
+        "Delhi",
+        "Dubai"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "Its patterns come from the weave itself, not printing.",
+      "ref": "general-0563"
+    },
+    {
+      "question": "The word “disaster” literally means what, from “dis-” and “astro”?",
+      "options": [
+        "Bad star",
+        "Broken land",
+        "Sudden storm",
+        "Great fall"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "People once believed the stars controlled events.",
+      "ref": "words-0535"
+    }
+  ]
+}
