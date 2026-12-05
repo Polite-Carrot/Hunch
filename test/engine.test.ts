@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { clampStake, lockIn, minStake, newGame, quickStake, splitStake, tileFor } from '../src/game/engine.ts';
+import { clampStake, lockIn, minStake, newGame, quickStake, secondsLeft, splitStake, tileFor, timeOut } from '../src/game/engine.ts';
 import { CLASSIC } from '../src/game/rules.ts';
 import { shareText } from '../src/game/share.ts';
 import type { Puzzle } from '../src/game/types.ts';
@@ -89,4 +89,23 @@ test('hedge share is clamped and each side keeps at least one chip', () => {
   assert.equal(s.turns[0].hedge?.stake, 50);
   assert.equal(s.chips, 100);
   assert.equal(tileFor(s.turns[0], CLASSIC), 'safe'); // break-even hedge shows 🟡
+});
+
+test('running out of time with no answer forfeits the minimum stake', () => {
+  let s = newGame(puzzle, CLASSIC);
+  s = timeOut(s, puzzle, CLASSIC);
+  assert.equal(s.chips, 90);
+  assert.deepEqual([s.turns[0].pick, s.turns[0].timedOut, s.turns[0].correct], [-1, true, false]);
+  assert.equal(tileFor(s.turns[0], CLASSIC), 'loss');
+  // With fewer chips than the minimum, the clock can bust you.
+  s = { ...s, chips: 6 };
+  assert.equal(timeOut(s, puzzle, CLASSIC).status, 'bust');
+});
+
+test('the clock keeps running while you are away, but a resumed question gets at least 5s', () => {
+  const t0 = 1_000_000;
+  assert.equal(secondsLeft(t0, t0 + 4000, CLASSIC), 11);
+  assert.equal(secondsLeft(t0, t0 + 20000, CLASSIC), 0);
+  assert.equal(secondsLeft(t0, t0 + 60000, CLASSIC, true), 5);
+  assert.equal(secondsLeft(t0, t0 + 2000, CLASSIC, true), 13);
 });

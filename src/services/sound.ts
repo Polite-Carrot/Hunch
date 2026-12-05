@@ -103,6 +103,8 @@ function clink(at = 0, vol = 0.08) {
   hiss(at, 0.025, 5000, vol * 0.8);
 }
 
+/** The clock's last five seconds. */
+export const tick = () => tones([[1250, 0, 0.04, 0.045]], 'square');
 /** Answer picked. */
 export const tap = () => tones([[700, 0, 0.05, 0.05]], 'triangle');
 /** A chip moves between stack and pot (stake slider). */

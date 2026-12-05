@@ -67,6 +67,26 @@ export function lockIn(state: GameState, puzzle: Puzzle, rules: Rules, pick: num
   return { ...state, chips: after, turns, status };
 }
 
+/**
+ * The clock ran out with no answer picked: the minimum stake is forfeited, as if you'd
+ * bet it on nothing. (If an answer was picked, the game locks that bet in instead.)
+ */
+export function timeOut(state: GameState, puzzle: Puzzle, rules: Rules): GameState {
+  if (state.status !== 'playing') throw new Error('Game is over');
+  const stake = minStake(state.chips, rules);
+  const after = state.chips - stake;
+  const turn: Turn = { pick: -1, timedOut: true, stake, correct: false, before: state.chips, after };
+  const turns = [...state.turns, turn];
+  const status = after <= 0 ? 'bust' : turns.length >= Math.min(rules.questions, puzzle.questions.length) ? 'done' : 'playing';
+  return { ...state, chips: after, turns, status };
+}
+
+/** Seconds left on a question that started at `startedAt`; never less than `floor` if you've been away. */
+export function secondsLeft(startedAt: number, now: number, rules: Rules, resumed = false, floor = 5): number {
+  const left = rules.seconds - (now - startedAt) / 1000;
+  return resumed ? Math.max(floor, left) : Math.max(0, left);
+}
+
 /** Emoji tile — judged on the net result, so a hedge that loses chips is a loss. */
 export function tileFor(turn: Turn, rules: Rules): Tile {
   const big = turn.stake >= turn.before * rules.bigStakeRatio;

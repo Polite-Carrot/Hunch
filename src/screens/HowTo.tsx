@@ -6,7 +6,7 @@ const CARDS = [
   {
     n: '01',
     title: 'Pick your answer',
-    body: 'Eight questions a day, the same for everyone. Each has four options and one right answer. They start easy and get harder.',
+    body: 'Eight questions a day, the same for everyone. Each has four options and one right answer, and they get harder as you go. You have 15 seconds per question: if the clock runs out with nothing picked, you lose 10 chips.',
     demo: (
       <div class="demo-tiles">
         <span>Paris</span>

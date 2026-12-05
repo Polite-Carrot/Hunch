@@ -143,6 +143,20 @@ BASE_PATH=/Hunch/ npm run build && BASE_PATH=/Hunch/ npm run preview
 
 Pages serves files with a 10-minute cache. That's fine here, because the service worker controls caching for returning players.
 
+## The clock
+
+Each question has **15 seconds** (`seconds` in `src/game/rules.ts`; 0 turns it off). It applies to the daily and to levels.
+
+- **When it runs:** only while picking and staking. The arm push and the reveal aren't timed.
+- **Out of time with an answer picked:** that bet locks in exactly as set, hedge included.
+- **Out of time with nothing picked:** the minimum stake (10) is forfeited (`timeOut` in `src/game/engine.ts`, tested). That can bust you if you're down to your last chips.
+- **Running out:** the last five seconds go red, with a tick and a haptic each second.
+- **No pausing:** the start time is saved (`hunch:timer:*`), so leaving the app or reloading doesn't reset the clock and you can't look things up in another tab. A resumed question gets what's left, but at least 5 seconds. Restarting a level from scratch gives a fresh clock. The code is `src/components/useQuestionTimer.ts`.
+
+## Layout on tablets, laptops and landscape phones
+
+In landscape on anything 700 px or wider, the game is two columns: the question and answers on the left, the stake / reveal panel on the right. The panel never covers an answer, so hedging always works. Short phones in portrait shrink the stake panel to its last row while you're choosing a hedge answer, so all four answers are tappable.
+
 ## Sound and the dealer
 
 - **Sound:** `src/services/sound.ts` synthesises everything with Web Audio, so there are no audio files:

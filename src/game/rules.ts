@@ -10,6 +10,8 @@ export interface Rules {
   /** Stake ≥ this fraction of the stack counts as a "big" bet (🔥 / 💀). */
   bigStakeRatio: number;
   questions: number;
+  /** Seconds to pick and stake on each question; 0 = untimed. */
+  seconds: number;
   /** Hedge split limits: share of the stake on the second answer. */
   hedge: { min: number; max: number; step: number };
   /** Quick-stake buttons: a number = flat chips, a fraction (<1) = share of stack, 1 = all in. */
@@ -22,6 +24,7 @@ export const CLASSIC: Rules = {
   minStake: 10,
   bigStakeRatio: 0.5,
   questions: 8,
+  seconds: 15,
   hedge: { min: 0.1, max: 0.5, step: 0.1 },
   quickStakes: [
     { label: '10', value: 'min' },

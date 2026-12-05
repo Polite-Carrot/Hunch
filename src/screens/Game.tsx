@@ -1,7 +1,8 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import type { GameState, Puzzle } from '../game/types.ts';
 import type { Rules } from '../game/rules.ts';
-import { clampStake, lockIn, minStake, quickStake, settle, splitStake, tileFor } from '../game/engine.ts';
+import { clampStake, lockIn, minStake, quickStake, settle, splitStake, tileFor, timeOut } from '../game/engine.ts';
+import { useQuestionTimer } from '../components/useQuestionTimer.ts';
 import { Header, SoundToggle } from '../components/Header.tsx';
 import * as sound from '../services/sound.ts';
 import { ArrowRight, Check, Close } from '../components/Icons.tsx';
@@ -121,10 +122,35 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
     setStake(next);
   };
 
+  // The clock: runs only while picking. Out of time with an answer picked locks that bet in;
+  // with nothing picked, the minimum stake is lost.
+  const clock = useQuestionTimer(
+    phase === 'pick' && !over && rules.seconds > 0 ? `${state.mode}:${state.date}:${qIndex}` : null,
+    rules.seconds,
+    () => {
+      if (phase !== 'pick') return;
+      haptics.notify('ERROR');
+      if (pick !== null) return lock();
+      const next = timeOut(state, puzzle, rules);
+      onSave(next);
+      setState(next);
+      setPaid(false);
+      setPhase('reveal');
+    },
+  );
+  const hurry = phase === 'pick' && rules.seconds > 0 && clock.left <= 5;
+  useEffect(() => {
+    if (hurry && clock.left > 0) {
+      sound.tick();
+      haptics.tick();
+    }
+  }, [hurry && clock.left]);
+
   const lock = () => {
     if (pick === null || phase !== 'pick') return;
     const next = lockIn(state, puzzle, rules, pick, stake, hedge !== null ? { pick: hedge, share } : undefined);
-    potFrom.current = pot.current?.getBoundingClientRect() ?? null;
+    const potRect = pot.current?.getBoundingClientRect();
+    potFrom.current = potRect && potRect.width > 0 ? potRect : null; // hidden while choosing a hedge: no push
     haptics.impact();
     onSave(next);
     setState(next);
@@ -204,6 +230,11 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
       if (winner) sound.win(big);
     };
     if (!winner) (state.status === 'bust' ? sound.bust : sound.lose)();
+    if (pots.length === 0) {
+      setPaid(true); // timed out: nothing on the table, the forfeit is just taken
+      popCounter();
+      return;
+    }
 
     if (reducedMotion() || !document.body.animate) {
       losers.forEach((p) => (p.el.style.visibility = 'hidden'));
@@ -325,6 +356,26 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
             <span class={'odds odds-' + q.odds} title="Payout odds">
               {ODDS_LABEL[q.odds]}
             </span>
+            {rules.seconds > 0 && (
+              <span
+                class={'clock' + (hurry ? ' hurry' : '') + (phase === 'pick' ? '' : ' stopped')}
+                role="timer"
+                aria-label={`${clock.left} seconds left`}
+              >
+                <svg viewBox="0 0 36 36" aria-hidden="true">
+                  <circle class="clock-track" cx="18" cy="18" r="15.5" />
+                  <circle
+                    class="clock-fill"
+                    ref={clock.ring}
+                    cx="18"
+                    cy="18"
+                    r="15.5"
+                    style={{ strokeDasharray: clock.circumference }}
+                  />
+                </svg>
+                <b>{phase === 'pick' ? clock.left : ''}</b>
+              </span>
+            )}
           </div>
           <h2 class="question">{q.question}</h2>
           <div class="tiles" role="group" aria-label="Answers">
@@ -382,7 +433,7 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
         {phase === 'pick' && pick === null && <p class="hint">Pick an answer, then place your stake</p>}
 
         {phase === 'pick' && pick !== null && (
-          <section class="sheet stake" aria-label="Stake">
+          <section class={'sheet stake' + (hedging && hedge === null ? ' choosing' : '')} aria-label="Stake">
             <div class="stake-top">
               <div>
                 <span class="label">Stake</span>
@@ -488,6 +539,7 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
             </div>
             {turn.pick !== q.correctIndex && (
               <p class="answer-was">
+                {turn.timedOut && <>No answer picked: {fmt(turn.stake)} chips forfeited. </>}
                 It was <b>{q.options[q.correctIndex]}</b>
                 {turn.hedge?.pick === q.correctIndex &&
                   (net < 0 ? <> · your hedge saved you {fmt(turn.stake + net)}</> : <> · your hedge paid {signed(net)}</>)}
@@ -511,7 +563,12 @@ export function Game({ puzzle, rules, initial, onSave, onDone, onQuit }: Props) 
 
 const signed = (n: number) => (n > 0 ? '+' : n < 0 ? '−' : '±') + fmt(Math.abs(n));
 
-function revealLine(turn: { pick: number; stake: number; before: number; hedge?: { pick: number } }, correct: number, bust: boolean): string {
+function revealLine(
+  turn: { pick: number; stake: number; before: number; hedge?: { pick: number }; timedOut?: true },
+  correct: number,
+  bust: boolean,
+): string {
+  if (turn.timedOut) return bust ? 'Out of time — bust!' : 'Out of time';
   if (bust) return 'Bust!';
   if (turn.pick === correct) return turn.hedge ? 'Correct!' : pickLine(turn.stake, turn.before);
   if (turn.hedge?.pick === correct) return 'Saved by the hedge';

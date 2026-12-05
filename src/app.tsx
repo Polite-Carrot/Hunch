@@ -13,6 +13,7 @@ import { HowTo } from './screens/HowTo.tsx';
 import { Game } from './screens/Game.tsx';
 import { Results } from './screens/Results.tsx';
 import { Toast } from './components/Toast.tsx';
+import { clearTimers } from './components/useQuestionTimer.ts';
 import { PackLevels, PackList } from './screens/Levels.tsx';
 import { LevelDone } from './screens/LevelDone.tsx';
 import {
@@ -133,6 +134,7 @@ export function App() {
   const playLevel = (i: number, fresh = false) => {
     if (!pack) return;
     const saved = fresh ? null : resumable(pack, i);
+    if (!saved) clearTimers('level:'); // a fresh attempt gets a fresh clock
     if (fresh && run) {
       clearLevelRun();
       setRun(null);

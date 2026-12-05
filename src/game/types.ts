@@ -25,8 +25,10 @@ export interface Hedge {
 }
 
 export interface Turn {
-  /** Main answer. */
+  /** Main answer, or -1 if the clock ran out before one was picked. */
   pick: number;
+  /** The question's timer ran out with nothing picked: the minimum stake is lost. */
+  timedOut?: true;
   /** Total chips staked this turn (main + hedge). */
   stake: number;
   hedge?: Hedge;
