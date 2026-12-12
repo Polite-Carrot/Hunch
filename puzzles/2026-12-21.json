@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-21",
+  "number": 19,
+  "questions": [
+    {
+      "question": "In which city is Hollywood?",
+      "options": [
+        "Los Angeles",
+        "Chicago",
+        "New York",
+        "Miami"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Its famous hillside sign first went up in 1923!",
+      "ref": "geography-0219"
+    },
+    {
+      "question": "Which 1965 novel by Frank Herbert is set on the desert planet Arrakis?",
+      "options": [
+        "Neuromancer",
+        "Foundation",
+        "Dune",
+        "Solaris"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Giant sandworms roam its dunes.",
+      "ref": "space-0742"
+    },
+    {
+      "question": "What does “RAF” stand for?",
+      "options": [
+        "Royal Army Fleet",
+        "Royal Air Force",
+        "Royal Aero Force",
+        "Real Air Fighters"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Its pilots fly planes and jets.",
+      "ref": "words-0812"
+    },
+    {
+      "question": "Which symbol at the start of a stave shows the pitch of the notes?",
+      "options": [
+        "A rest",
+        "A bar line",
+        "A slur",
+        "A clef"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "The treble clef is also called the G clef.",
+      "ref": "general-1044"
+    },
+    {
+      "question": "What is a seedling’s first leaf, packed inside the seed, called?",
+      "options": [
+        "A petal",
+        "A stamen",
+        "A cotyledon",
+        "A sepal"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Beans and peas have two of them.",
+      "ref": "nature-0629"
+    },
+    {
+      "question": "Which element has the symbol Al?",
+      "options": [
+        "Carbon",
+        "Uranium",
+        "Aluminium",
+        "Argon"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Al is the symbol for aluminium.",
+      "ref": "elr-aluminium"
+    },
+    {
+      "question": "A train travels 150 miles in 2½ hours. What is its average speed?",
+      "options": [
+        "75 mph",
+        "60 mph",
+        "50 mph",
+        "65 mph"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Speed = distance ÷ time = 150 ÷ 2.5 = 60 mph.",
+      "ref": "maths-0124"
+    },
+    {
+      "question": "For what crime was highwayman Dick Turpin hanged at York in 1739?",
+      "options": [
+        "Treason",
+        "Horse theft",
+        "Piracy",
+        "Forgery"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "History",
+      "funFact": "His famous ride to York on Black Bess is just a legend.",
+      "ref": "history-1096"
+    }
+  ]
+}

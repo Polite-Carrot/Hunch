@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-13",
+  "number": 42,
+  "questions": [
+    {
+      "question": "Which North American animal has a black “mask” and a ringed tail?",
+      "options": [
+        "The otter",
+        "The skunk",
+        "The raccoon",
+        "The badger"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Raccoons often “wash” their food with their nimble paws.",
+      "ref": "nature-0229"
+    },
+    {
+      "question": "Which rocky planet has the thickest atmosphere?",
+      "options": [
+        "Venus",
+        "Earth",
+        "Mars",
+        "Mercury"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Standing there would feel like being deep under the sea.",
+      "ref": "space-0821"
+    },
+    {
+      "question": "What is the traditional Japanese robe with wide sleeves called?",
+      "options": [
+        "A sari",
+        "A kimono",
+        "A kilt",
+        "A poncho"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "It is tied with a sash called an obi.",
+      "ref": "general-0418"
+    },
+    {
+      "question": "Which spelling means “standing still”?",
+      "options": [
+        "Stationory",
+        "Stationairy",
+        "Stationary",
+        "Stationery"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Tip: stationEry is for Envelopes; stationAry is for standing.",
+      "ref": "words-1028"
+    },
+    {
+      "question": "What is the area of a triangle with a base of 10 cm and a height of 6 cm?",
+      "options": [
+        "60 cm²",
+        "16 cm²",
+        "32 cm²",
+        "30 cm²"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Area = ½ × base × height = ½ × 10 × 6 = 30 cm².",
+      "ref": "maths-0100"
+    },
+    {
+      "question": "Which British king was on the throne during the American Revolution?",
+      "options": [
+        "George III",
+        "William IV",
+        "George IV",
+        "George II"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "He reigned for sixty years, from 1760 to 1820.",
+      "ref": "history-0660"
+    },
+    {
+      "question": "Which strait separates the islands of Corsica and Sardinia?",
+      "options": [
+        "The Strait of Dover",
+        "The Strait of Otranto",
+        "The Strait of Bonifacio",
+        "The Strait of Messina"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "Its waters are famous for treacherous winds.",
+      "ref": "geography-0695"
+    },
+    {
+      "question": "Which element has the symbol W?",
+      "options": [
+        "Sulfur",
+        "Lithium",
+        "Silicon",
+        "Tungsten"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "W is the symbol for tungsten. It comes from “wolfram”, its old Latin name.",
+      "ref": "elr-tungsten"
+    }
+  ]
+}

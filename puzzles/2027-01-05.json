@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-05",
+  "number": 34,
+  "questions": [
+    {
+      "question": "Which festive item was first sold in Britain in 1843?",
+      "options": [
+        "Christmas cards",
+        "Crackers",
+        "Mince pies",
+        "Advent calendars"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "History",
+      "funFact": "Henry Cole’s first card showed a family raising a toast.",
+      "ref": "history-0443"
+    },
+    {
+      "question": "Which country’s flag, the Dannebrog, is red with a white Nordic cross?",
+      "options": [
+        "Finland",
+        "Sweden",
+        "Denmark",
+        "Norway"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "It is said to be one of the oldest national flags still in use.",
+      "ref": "geography-0458"
+    },
+    {
+      "question": "What is the main circuit board inside a computer called?",
+      "options": [
+        "The keyboard",
+        "The mousepad",
+        "The speaker",
+        "The motherboard"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Everything else plugs into it.",
+      "ref": "science-0808"
+    },
+    {
+      "question": "Which tropical tree’s milky latex is used to make natural rubber?",
+      "options": [
+        "The rubber tree",
+        "The teak",
+        "The ebony",
+        "The mahogany"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Workers collect the latex by tapping the bark.",
+      "ref": "nature-0521"
+    },
+    {
+      "question": "A flight takes off at 22:40 and lands at 01:15 the next day. How long is it?",
+      "options": [
+        "3 h 25 min",
+        "3 h 35 min",
+        "2 h 35 min",
+        "2 h 25 min"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "22:40 to midnight is 1 h 20 min; plus 1 h 15 min = 2 h 35 min.",
+      "ref": "maths-0162"
+    },
+    {
+      "question": "What type of star is the Sun?",
+      "options": [
+        "A white dwarf",
+        "A red giant",
+        "A yellow dwarf",
+        "A blue supergiant"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The Sun is a fairly ordinary middle-aged yellow dwarf star.",
+      "ref": "space-0210"
+    },
+    {
+      "question": "The word “companion” literally means someone you share what with?",
+      "options": [
+        "Wine",
+        "A home",
+        "Bread",
+        "A road"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "It comes from the Latin “com” (with) and “panis”.",
+      "ref": "words-0534"
+    },
+    {
+      "question": "What is a fear of the number 13 called?",
+      "options": [
+        "Acrophobia",
+        "Claustrophobia",
+        "Agoraphobia",
+        "Triskaidekaphobia"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "From the Greek for “three and ten”.",
+      "ref": "general-0152"
+    }
+  ]
+}

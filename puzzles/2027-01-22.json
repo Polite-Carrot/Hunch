@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-22",
+  "number": 51,
+  "questions": [
+    {
+      "question": "Which country’s flag is a white cross on a red square?",
+      "options": [
+        "Switzerland",
+        "Austria",
+        "Finland",
+        "Sweden"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Switzerland has one of only two square national flags.",
+      "ref": "geography-0286"
+    },
+    {
+      "question": "Which two things does iron need in order to rust?",
+      "options": [
+        "Light and salt",
+        "Heat and sand",
+        "Cold and wind",
+        "Oxygen and water"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Without both, an iron nail stays shiny.",
+      "ref": "science-0908"
+    },
+    {
+      "question": "Which big white owl hunts across the Arctic tundra?",
+      "options": [
+        "The tawny owl",
+        "The barn owl",
+        "The snowy owl",
+        "The eagle owl"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "It hunts lemmings and other small animals, even by day.",
+      "ref": "nature-0898"
+    },
+    {
+      "question": "How many sides does a heptagon have?",
+      "options": [
+        "8",
+        "6",
+        "9",
+        "7"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "A heptagon has 7 sides.",
+      "ref": "shape-heptagon"
+    },
+    {
+      "question": "Which Moroccan traveller spent about 30 years journeying through Africa and Asia in the 1300s?",
+      "options": [
+        "Mansa Musa",
+        "Zheng He",
+        "Ibn Battuta",
+        "Marco Polo"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "History",
+      "funFact": "He dictated his travel stories after returning home.",
+      "ref": "history-0557"
+    },
+    {
+      "question": "In which year did the uncrewed Artemis I fly around the Moon?",
+      "options": [
+        "2024",
+        "2020",
+        "2019",
+        "2022"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "It tested the Orion capsule before crews fly.",
+      "ref": "space-0767"
+    },
+    {
+      "question": "Who published “Tales of Mother Goose” in 1697?",
+      "options": [
+        "Jacob Grimm",
+        "Hans Christian Andersen",
+        "Jean de La Fontaine",
+        "Charles Perrault"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "The French collection includes “Bluebeard” and “Little Red Riding Hood”.",
+      "ref": "words-1053"
+    },
+    {
+      "question": "What does the French dessert name “crème brûlée” mean in English?",
+      "options": [
+        "Cooked egg",
+        "Sweet milk",
+        "Frozen cream",
+        "Burnt cream"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "A hard caramel crust covers the creamy custard.",
+      "ref": "general-0583"
+    }
+  ]
+}

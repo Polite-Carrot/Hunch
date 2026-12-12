@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-12",
+  "number": 41,
+  "questions": [
+    {
+      "question": "What is the currency of China?",
+      "options": [
+        "The yuan",
+        "The yen",
+        "The won",
+        "The baht"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "It is also called the renminbi, meaning “people’s money”.",
+      "ref": "geography-0549"
+    },
+    {
+      "question": "What are the tiny building blocks of all living things?",
+      "options": [
+        "Cells",
+        "Bubbles",
+        "Grains",
+        "Crystals"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Your body is made of trillions of cells.",
+      "ref": "science-0163"
+    },
+    {
+      "question": "In “Romeo and Juliet”, what is Juliet’s family name?",
+      "options": [
+        "Montague",
+        "Capulet",
+        "Verona",
+        "Tybalt"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Her family was bitter enemies with Romeo’s.",
+      "ref": "words-0706"
+    },
+    {
+      "question": "What is 10 + 8 × 6?",
+      "options": [
+        "56",
+        "63",
+        "58",
+        "59"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 8 × 6 = 48, then add 10 to get 58.",
+      "ref": "g:order:50017"
+    },
+    {
+      "question": "Which British snake is harmless, olive green and often found near ponds?",
+      "options": [
+        "The smooth snake",
+        "The adder",
+        "The coral snake",
+        "The grass snake"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "It swims well and feeds on frogs.",
+      "ref": "nature-0404"
+    },
+    {
+      "question": "Which planet is an “ice giant” along with Neptune?",
+      "options": [
+        "Saturn",
+        "Uranus",
+        "Mars",
+        "Jupiter"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Ice giants contain lots of water, ammonia and methane ices.",
+      "ref": "space-0283"
+    },
+    {
+      "question": "What was the failed 1961 US-backed invasion of Cuba known as?",
+      "options": [
+        "The Bay of Pigs",
+        "The Berlin Airlift",
+        "The Suez Crisis",
+        "The Tet Offensive"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "History",
+      "funFact": "Cuban forces defeated the invaders within about three days.",
+      "ref": "history-0980"
+    },
+    {
+      "question": "In old British slang, how much money was a “monkey”?",
+      "options": [
+        "£50",
+        "£500",
+        "£5",
+        "£25"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "A “pony” was a smaller sum.",
+      "ref": "general-0688"
+    }
+  ]
+}

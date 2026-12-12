@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-17",
+  "number": 15,
+  "questions": [
+    {
+      "question": "Which small Australian marsupial looks as though it is always smiling?",
+      "options": [
+        "The bilby",
+        "The numbat",
+        "The quokka",
+        "The wombat"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Its curved mouth makes it a popular selfie star.",
+      "ref": "nature-0887"
+    },
+    {
+      "question": "Which astronomer presented the 1980 TV series “Cosmos”?",
+      "options": [
+        "Carl Sagan",
+        "Stephen Hawking",
+        "Patrick Moore",
+        "Neil Armstrong"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "His series made space a hit with viewers around the world.",
+      "ref": "space-0328"
+    },
+    {
+      "question": "Who wrote the “Harry Potter” books?",
+      "options": [
+        "Jacqueline Wilson",
+        "J.K. Rowling",
+        "C.S. Lewis",
+        "Enid Blyton"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "The first book came out in 1997 – and the boy wizard became a worldwide hit.",
+      "ref": "words-0145"
+    },
+    {
+      "question": "Lack of which mineral in the blood can cause anaemia?",
+      "options": [
+        "Sodium",
+        "Zinc",
+        "Iron",
+        "Calcium"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Spinach and red meat can help.",
+      "ref": "science-0432"
+    },
+    {
+      "question": "What is the capital of Colombia?",
+      "options": [
+        "Cali",
+        "Cartagena",
+        "Medellín",
+        "Bogotá"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Bogotá is the capital of Colombia. Medellín is another city there.",
+      "ref": "cap-colombia"
+    },
+    {
+      "question": "Which Italian dish of thin raw beef slices is named after a Venetian painter?",
+      "options": [
+        "Ossobuco",
+        "Bresaola",
+        "Saltimbocca",
+        "Carpaccio"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "Its red colour reminded its inventor of the painter’s work.",
+      "ref": "general-0550"
+    },
+    {
+      "question": "Which Welsh prince led a major revolt against English rule from 1400?",
+      "options": [
+        "Owain Glyndŵr",
+        "Hywel Dda",
+        "Rhodri Mawr",
+        "Llywelyn the Great"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "History",
+      "funFact": "His supporters proclaimed him Prince of Wales.",
+      "ref": "history-0701"
+    },
+    {
+      "question": "Six people each shake hands once with every other person. How many handshakes?",
+      "options": [
+        "12",
+        "36",
+        "15",
+        "30"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Each of 6 shakes 5 hands: 6 × 5 = 30, but that counts each handshake twice, so 15.",
+      "ref": "maths-0122"
+    }
+  ]
+}
