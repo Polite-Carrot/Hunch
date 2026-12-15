@@ -199,6 +199,8 @@ export function App() {
   const play = async () => {
     if (result) return setRoute('results');
     if (!(await kv.get<boolean>(SEEN_HOWTO))) {
+      // Shown once, on the first visit, however it's left: it's always there under "How to play".
+      await kv.set(SEEN_HOWTO, true);
       setHowtoThenPlay(true);
       return setRoute('howto');
     }

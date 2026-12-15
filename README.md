@@ -145,7 +145,7 @@ Pages serves files with a 10-minute cache. That's fine here, because the service
 
 ## The clock
 
-Each question has **15 seconds** (`seconds` in `src/game/rules.ts`; 0 turns it off). It applies to the daily and to levels.
+Each question has **25 seconds** (`seconds` in `src/game/rules.ts`; 0 turns it off). It applies to the daily and to levels.
 
 - **When it runs:** only while picking and staking. The arm push and the reveal aren't timed.
 - **Out of time with an answer picked:** that bet locks in exactly as set, hedge included.

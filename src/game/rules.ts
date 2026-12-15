@@ -24,7 +24,7 @@ export const CLASSIC: Rules = {
   minStake: 10,
   bigStakeRatio: 0.5,
   questions: 8,
-  seconds: 15,
+  seconds: 25,
   hedge: { min: 0.1, max: 0.5, step: 0.1 },
   quickStakes: [
     { label: '10', value: 'min' },

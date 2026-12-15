@@ -104,8 +104,8 @@ test('running out of time with no answer forfeits the minimum stake', () => {
 
 test('the clock keeps running while you are away, but a resumed question gets at least 5s', () => {
   const t0 = 1_000_000;
-  assert.equal(secondsLeft(t0, t0 + 4000, CLASSIC), 11);
-  assert.equal(secondsLeft(t0, t0 + 20000, CLASSIC), 0);
-  assert.equal(secondsLeft(t0, t0 + 60000, CLASSIC, true), 5);
-  assert.equal(secondsLeft(t0, t0 + 2000, CLASSIC, true), 13);
+  assert.equal(secondsLeft(t0, t0 + 4000, CLASSIC), CLASSIC.seconds - 4);
+  assert.equal(secondsLeft(t0, t0 + (CLASSIC.seconds + 5) * 1000, CLASSIC), 0);
+  assert.equal(secondsLeft(t0, t0 + 120000, CLASSIC, true), 5);
+  assert.equal(secondsLeft(t0, t0 + 2000, CLASSIC, true), CLASSIC.seconds - 2);
 });
