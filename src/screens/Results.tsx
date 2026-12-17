@@ -5,7 +5,7 @@ import { TILE_EMOJI, tileFor } from '../game/engine.ts';
 import { shareText } from '../game/share.ts';
 import { BUCKETS, type ResultRecord, type Stats } from '../data/history.ts';
 import { SITE_URL } from '../config.ts';
-import { Header, ThemeToggle } from '../components/Header.tsx';
+import { Header } from '../components/Header.tsx';
 import { Check, Close, Flame, Share } from '../components/Icons.tsx';
 import { Countdown } from '../components/Countdown.tsx';
 import { ReminderCard } from '../components/ReminderCard.tsx';
@@ -62,7 +62,6 @@ export function Results({ result, puzzle, stats, prevBest, fresh, onHome, onToas
         left={<span class="bar-title">Hunch #{result.number}</span>}
         right={
           <>
-            <ThemeToggle />
             <button class="icon-btn" aria-label="Close" onClick={onHome}>
               <Close />
             </button>

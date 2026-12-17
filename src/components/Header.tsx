@@ -1,25 +1,7 @@
 import type { ComponentChildren } from 'preact';
-import { Logo, Moon, SoundOff, SoundOn, Sun } from './Icons.tsx';
+import { Logo, SoundOff, SoundOn } from './Icons.tsx';
 import { setSound, soundOn } from '../services/sound.ts';
 import { useState } from 'preact/hooks';
-import { getTheme, setTheme } from '../services/theme.ts';
-
-export function ThemeToggle() {
-  const [t, setT] = useState(getTheme);
-  const next = t === 'dark' ? 'light' : 'dark';
-  return (
-    <button
-      class="icon-btn"
-      aria-label={`Switch to ${next} mode`}
-      onClick={() => {
-        setTheme(next);
-        setT(next);
-      }}
-    >
-      {t === 'dark' ? <Sun /> : <Moon />}
-    </button>
-  );
-}
 
 export function SoundToggle() {
   const [on, setOn] = useState(soundOn);

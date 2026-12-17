@@ -170,6 +170,15 @@ In landscape on anything 700 px or wider, the game is two columns: the question 
 - **Mute:** the speaker button on Home, Levels and in-game. The choice is saved as `hunch:sound`. On iOS the ring/silent switch is respected, and the audio device is released after 2.5 s of quiet.
 - **Settling bets:** after the reveal, the dealer's arm rakes losing chips back off the table, then pushes any winnings up into your stack (`dealerSweep` in `src/components/dealerArm.ts`). The chip count in the header waits until the chips arrive. Tapping Next mid-animation cancels it cleanly. With reduced motion there's no arm, and the result appears at once.
 
+## Settings
+
+The gear on Home opens Settings (`src/screens/Settings.tsx`):
+
+- **Appearance:** Light, Dark or Auto. Auto follows the device's light/dark setting, including its automatic night switch, and updates live. Stored in `hunch:theme` (`light` / `dark` / `system`; dark if unset). An inline script in `index.html` applies it before first paint.
+- **Sound:** on/off (`hunch:sound`). The game screen and Levels keep a quick mute button too.
+- **Vibration:** on/off (`hunch:haptics`). Only shown where the device can vibrate: the native app, or Android browsers (iOS Safari has no vibration API).
+- The background falling chips (`src/components/fallingChips.ts`) are hidden automatically when the device asks for reduced motion.
+
 ## Levels
 
 Alongside the daily puzzle there are **level packs**: Geography, Science, Space, Nature, History, Words, General Knowledge and Maths, with 10 levels each. Maths uses only hard and extra-hard questions, so every Maths level pays 2/1 or 3/1.

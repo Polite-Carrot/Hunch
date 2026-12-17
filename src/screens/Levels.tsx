@@ -1,6 +1,6 @@
 import type { Pack, PackMeta, LevelProgress } from '../data/levels.ts';
 import { isUnlocked, packStars, starsFor, type Stars } from '../game/levels.ts';
-import { Header, SoundToggle, ThemeToggle } from '../components/Header.tsx';
+import { Header, SoundToggle } from '../components/Header.tsx';
 import { ArrowLeft, ArrowRight, Lock, Star } from '../components/Icons.tsx';
 
 export function StarRow({ n, size = 16, class: c = '' }: { n: Stars; size?: number; class?: string }) {
@@ -30,7 +30,7 @@ interface ListProps {
 export function PackList({ packs, progress, onPack, onBack }: ListProps) {
   return (
     <div class="screen levels">
-      <Header left={<Back onBack={onBack} label="Back to home" />} right={<><SoundToggle /><ThemeToggle /></>} />
+      <Header left={<Back onBack={onBack} label="Back to home" />} right={<SoundToggle />} />
       <main class="levels-main">
         <section class="levels-head">
           <p class="eyebrow">Levels</p>
@@ -89,7 +89,7 @@ export function PackLevels({ meta, pack, best, inProgress, onLevel, onBack }: Pa
   const next = inProgress ?? Array.from({ length: meta.levels }, (_, i) => i).find((i) => isUnlocked(best, i) && best[i] == null);
   return (
     <div class="screen levels" style={{ '--pack': meta.colour }}>
-      <Header left={<Back onBack={onBack} label="Back to packs" />} right={<><SoundToggle /><ThemeToggle /></>} />
+      <Header left={<Back onBack={onBack} label="Back to packs" />} right={<SoundToggle />} />
       <main class="levels-main">
         <section class="levels-head">
           <p class="eyebrow">

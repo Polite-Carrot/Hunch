@@ -3,8 +3,8 @@ import type { ResultRecord, Stats } from '../data/history.ts';
 import { CLASSIC } from '../game/rules.ts';
 import { emojiRow } from '../game/share.ts';
 import { fromKey } from '../data/date.ts';
-import { Header, SoundToggle, ThemeToggle } from '../components/Header.tsx';
-import { ArrowRight, Chip, Flame, Help, Star } from '../components/Icons.tsx';
+import { Header } from '../components/Header.tsx';
+import { ArrowRight, Chip, Flame, Help, Star, Gear } from '../components/Icons.tsx';
 import { Countdown } from '../components/Countdown.tsx';
 
 interface Props {
@@ -17,6 +17,7 @@ interface Props {
   onPlay(): void;
   onHowTo(): void;
   onResults(): void;
+  onSettings(): void;
   onRollover(): void;
   levels: { packs: number; levels: number; stars: number } | null;
   onLevels(): void;
@@ -32,8 +33,9 @@ export function Home(p: Props) {
             <button class="icon-btn" aria-label="How to play" onClick={p.onHowTo}>
               <Help />
             </button>
-            <SoundToggle />
-            <ThemeToggle />
+            <button class="icon-btn" aria-label="Settings" onClick={p.onSettings}>
+              <Gear />
+            </button>
           </>
         }
       />

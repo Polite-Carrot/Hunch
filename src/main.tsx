@@ -2,9 +2,11 @@ import { render } from 'preact';
 import { App } from './app.tsx';
 import './styles.css';
 import { mountFallingChips } from './components/fallingChips.ts';
+import { watchSystemTheme } from './services/theme.ts';
 
 // Swap the static, crawlable page (index.html #seo) for the app.
 document.getElementById('seo')?.remove();
+watchSystemTheme();
 render(<App />, document.getElementById('app')!);
 
 // Ambient falling chips, added after first paint so they never delay it.

@@ -12,6 +12,7 @@ import { Home } from './screens/Home.tsx';
 import { HowTo } from './screens/HowTo.tsx';
 import { Game } from './screens/Game.tsx';
 import { Results } from './screens/Results.tsx';
+import { Settings } from './screens/Settings.tsx';
 import { Toast } from './components/Toast.tsx';
 import { clearTimers } from './components/useQuestionTimer.ts';
 import { PackLevels, PackList } from './screens/Levels.tsx';
@@ -34,7 +35,7 @@ import { LEVEL_RULES, packStars } from './game/levels.ts';
 import { syncReminders } from './services/reminders.ts';
 import { maybeAskForReview } from './services/review.ts';
 
-type Route = 'home' | 'howto' | 'game' | 'results' | 'packs' | 'pack' | 'level' | 'leveldone';
+type Route = 'home' | 'howto' | 'game' | 'results' | 'packs' | 'pack' | 'level' | 'leveldone' | 'settings';
 const history = createHistory(kv);
 const SEEN_HOWTO = 'seenHowTo';
 
@@ -285,6 +286,8 @@ export function App() {
         onBack={() => setRoute('pack')}
       />
     );
+  } else if (route === 'settings') {
+    view = <Settings onBack={() => setRoute('home')} onHowTo={() => setRoute('howto')} />;
   } else if (route === 'howto') {
     view = (
       <HowTo
@@ -335,6 +338,7 @@ export function App() {
         stats={stats}
         onPlay={play}
         onHowTo={() => setRoute('howto')}
+        onSettings={() => setRoute('settings')}
         onResults={() => setRoute('results')}
         levels={packs ? { packs: packs.length, levels: packs.reduce((n, p) => n + p.levels, 0), stars: packs.reduce((n, p) => n + packStars(levelProgress[p.id] ?? []), 0) } : null}
         onLevels={() => setRoute('packs')}
