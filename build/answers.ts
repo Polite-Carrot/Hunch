@@ -67,7 +67,7 @@ function page(o: { title: string; description: string; canonical: string; base: 
 ${o.canonical ? `<link rel="canonical" href="${o.canonical}">` : ''}
 <meta property="og:type" content="article"><meta property="og:title" content="${esc(o.title)}"><meta property="og:description" content="${esc(o.description)}">
 ${o.canonical ? `<meta property="og:url" content="${o.canonical}">` : ''}
-<link rel="icon" href="${o.base}icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="${o.base}favicon.ico" sizes="48x48"><link rel="icon" href="${o.base}icons/icon.svg" type="image/svg+xml"><link rel="icon" href="${o.base}icons/favicon-96.png" type="image/png" sizes="96x96">
 <script type="application/ld+json">${JSON.stringify(o.jsonLd).replace(/</g, '\\u003c')}</script>
 <style>${CSS.trim()}</style>
 </head>

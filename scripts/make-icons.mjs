@@ -12,6 +12,10 @@ const targets = [
   ['icon-512.png', 512, svg, 0],
   ['apple-touch-icon.png', 180, square, 0],
   ['icon-maskable-512.png', 512, square, 0.12],
+  ['favicon-16.png', 16, svg, 0],
+  ['favicon-32.png', 32, svg, 0],
+  ['favicon-48.png', 48, svg, 0],
+  ['favicon-96.png', 96, svg, 0],
 ];
 const browser = await chromium.launch();
 const page = await browser.newPage();
@@ -26,4 +30,12 @@ for (const [name, size, src, pad] of targets) {
   await page.screenshot({ path: `public/icons/${name}`, omitBackground: pad === 0 && src === svg });
 }
 await browser.close();
+// favicon.ico (16/32/48) for browsers and crawlers that ask for /favicon.ico.
+import { execFileSync } from 'node:child_process';
+execFileSync('python3', ['-c', `
+from PIL import Image
+imgs=[Image.open('public/icons/favicon-%d.png'%n).convert('RGBA') for n in (16,32,48)]
+imgs[2].save('public/favicon.ico', sizes=[(16,16),(32,32),(48,48)], append_images=imgs[:2])
+`]);
+for (const n of [16, 48]) (await import('node:fs')).rmSync(`public/icons/favicon-${n}.png`);
 console.log('icons written');
