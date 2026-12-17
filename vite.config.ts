@@ -33,7 +33,7 @@ function serviceWorker(): Plugin {
       for (const p of walk('public')) {
         const rel = relative('public', p).replaceAll('\\', '/');
         if (rel.startsWith('puzzles/')) continue; // runtime-cached per month
-        if (rel === 'og.jpg') continue; // only fetched by link-preview crawlers
+        if (rel === 'og.jpg' || rel === 'CNAME') continue; // link-preview image / Pages config, not app files
         urls.add(base + rel);
         hash.update(readFileSync(p));
       }

@@ -32,10 +32,9 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
-      # Project sites are served from /<repo>/ (path is case-sensitive).
+      # Served from the root of the custom domain (public/CNAME), so no BASE_PATH.
+      # The old https://polite-carrot.github.io/Hunch/ addresses 301 to it, path and query kept.
       - run: npm run build
-        env:
-          BASE_PATH: /${{ github.event.repository.name }}/
       - name: Publish dist/ to gh-pages
         run: |
           cd dist

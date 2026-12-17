@@ -135,7 +135,11 @@ One-time setup: **Settings → Pages → Build and deployment → Source: Deploy
 
 Don't point Pages at `main`. That branch holds the un-built source, which browsers can't run, so you get a blank page.
 
-The site is served from `https://<owner>.github.io/<Repo>/` (the path is case-sensitive). The workflow passes that sub-path to the build as `BASE_PATH`, so asset, puzzle, manifest and service-worker URLs all work under it. With a custom domain, set `BASE_PATH: /` in the workflow. To build for a sub-path locally:
+The site is served at **https://hunch.politecarrot.com/**, a custom domain set in Settings → Pages.
+
+- **`public/CNAME`:** holds the domain, and the build copies it into `gh-pages`. Don't delete it. Each deploy replaces the whole branch, so without it the custom domain would be removed.
+- **Old addresses:** GitHub sends a 301 from every old `https://polite-carrot.github.io/Hunch/…` address to the same path on the new domain, query string included. Old share links, challenge links (`?c=…`) and answer pages all keep working.
+- **Site root:** the site is at the domain root, so the build uses no `BASE_PATH`. It still supports one, for hosting under a sub-path. To try a sub-path build locally:
 
 ```bash
 BASE_PATH=/Hunch/ npm run build && BASE_PATH=/Hunch/ npm run preview
@@ -212,7 +216,7 @@ The original hand-written puzzles for 5–16 December were replaced before anyon
 - **Links in:** Home and the crawlable `index.html` block both link to `/answers/`.
 - **Lighthouse:** SEO 100 on the app and on answer pages.
 - **Google Search Console:** to get indexed, add the site as a URL-prefix property, verify it (HTML-tag method: add the `<meta name="google-site-verification">` tag to `index.html`), then submit `sitemap.xml`.
-- **GitHub Pages limitation:** crawlers only read `robots.txt` at the domain root, which a project site at `/Hunch/` doesn't control. A custom domain fixes this and is better for SEO generally.
+- **Own domain:** `robots.txt` and `sitemap.xml` are at the domain root, where crawlers look. In Google Search Console, add `https://hunch.politecarrot.com/` (a Domain property for `politecarrot.com` also works) and submit the sitemap.
 
 ## Wrap with Capacitor (iOS & Android)
 
@@ -231,7 +235,7 @@ The original hand-written puzzles for 5–16 December were replaced before anyon
 2. Point the app at your hosted puzzles, so new days arrive without an app-store update. Create a `.env.production.local` file containing:
 
    ```
-   VITE_PUZZLE_BASE=https://polite-carrot.github.io/Hunch/puzzles/
+   VITE_PUZZLE_BASE=https://hunch.politecarrot.com/puzzles/
    ```
 
    The host must send CORS headers that allow `capacitor://localhost` (iOS) and `https://localhost` (Android).
