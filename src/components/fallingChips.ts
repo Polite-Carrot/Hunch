@@ -14,7 +14,7 @@ function rand(seed: number) {
 export function mountFallingChips() {
   if (document.querySelector('.fall-chips')) return;
   const r = rand(20261217);
-  const count = innerWidth < 600 ? 9 : 14;
+  const count = innerWidth < 600 ? 18 : 28;
   const root = document.createElement('div');
   root.className = 'fall-chips';
   root.setAttribute('aria-hidden', 'true');
