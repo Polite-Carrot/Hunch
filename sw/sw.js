@@ -48,7 +48,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Answer pages and other static HTML: straight to the network.
-  if (url.pathname.startsWith(BASE + 'answers/')) return;
+  if (url.pathname.startsWith(BASE + 'answers/') || url.pathname.startsWith(BASE + 'd/')) return;
 
   // App shell: navigations are served index.html from cache (instant, offline);
   // a new deploy installs a new worker and is picked up on the next launch.

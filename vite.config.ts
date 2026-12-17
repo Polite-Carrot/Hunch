@@ -2,7 +2,7 @@ import { defineConfig, loadEnv, type Plugin } from 'vite';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { answerPages, publishedDays } from './build/answers.ts';
+import { allDays, answerPages, publishedDays, sharePages } from './build/answers.ts';
 
 /**
  * Generates /sw.js at build time from sw/sw.js, injecting the precache list
@@ -21,7 +21,7 @@ function serviceWorker(): Plugin {
       const hash = createHash('sha256');
       const urls = new Set<string>([base]);
       for (const [file, chunk] of Object.entries(bundle)) {
-        if (file.endsWith('.map') || file.startsWith('puzzles/') || file.startsWith('answers/') || file === 'robots.txt' || file === 'sitemap.xml') continue;
+        if (file.endsWith('.map') || file.startsWith('puzzles/') || file.startsWith('answers/') || file.startsWith('d/') || file === 'robots.txt' || file === 'sitemap.xml') continue;
         urls.add(base + file);
         hash.update(chunk.type === 'chunk' ? chunk.code : chunk.source);
       }
@@ -33,7 +33,7 @@ function serviceWorker(): Plugin {
       for (const p of walk('public')) {
         const rel = relative('public', p).replaceAll('\\', '/');
         if (rel.startsWith('puzzles/')) continue; // runtime-cached per month
-        if (rel === 'og.jpg' || rel === 'CNAME') continue; // link-preview image / Pages config, not app files
+        if (rel === 'og.jpg' || rel.startsWith('og/') || rel === 'CNAME') continue; // link-preview image / Pages config, not app files
         urls.add(base + rel);
         hash.update(readFileSync(p));
       }
@@ -94,6 +94,7 @@ function seoFiles(siteUrl: string): Plugin {
     generateBundle() {
       const days = publishedDays();
       for (const [fileName, source] of answerPages(days, base, siteUrl)) this.emitFile({ type: 'asset', fileName, source });
+      for (const [fileName, source] of sharePages(allDays(), base, siteUrl)) this.emitFile({ type: 'asset', fileName, source });
       if (!siteUrl) return this.warn('VITE_SITE_URL not set: skipping robots.txt / sitemap.xml');
       const today = new Date().toISOString().slice(0, 10);
       const url = (loc: string, lastmod: string, freq: string, pri: string) =>
@@ -105,6 +106,7 @@ function seoFiles(siteUrl: string): Plugin {
         source:
           `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
           url('', today, 'daily', '1.0') +
+          url('answers/today/', today, 'daily', '0.9') +
           url('answers/', today, 'daily', '0.8') +
           days.map((d) => url(`answers/${d.date}/`, d.date, 'yearly', '0.6')).join('') +
           `</urlset>\n`,

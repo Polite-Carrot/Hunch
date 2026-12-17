@@ -1347,6 +1347,15 @@ p {
   white-space: nowrap;
 }
 
+.recap-more {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--accent-text);
+  font-weight: 750;
+  font-size: 15px;
+  text-decoration: none;
+}
+
 /* ───────────────────────── Falling chips (background) ───────────────────────── */
 .fall-chips {
   position: fixed;

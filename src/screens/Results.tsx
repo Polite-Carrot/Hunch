@@ -13,6 +13,8 @@ import { useCountUp } from '../components/useCountUp.ts';
 import { animate } from '../services/motion.ts';
 import { shareResult } from '../services/share.ts';
 
+const native = !!(globalThis as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.();
+
 interface Props {
   result: ResultRecord;
   puzzle: Puzzle | null;
@@ -48,7 +50,7 @@ export function Results({ result, puzzle, stats, prevBest, fresh, onHome, onToas
   }, []);
 
   const share = async () => {
-    const text = shareText(result, CLASSIC, SITE_URL);
+    const text = shareText(result, CLASSIC, `${SITE_URL}d/${result.number}/`);
     const out = await shareResult(text);
     if (out === 'copied') onToast('Copied to clipboard');
     else if (out === 'failed') onToast('Couldn’t share — try again');
@@ -164,6 +166,11 @@ export function Results({ result, puzzle, stats, prevBest, fresh, onHome, onToas
                 );
               })}
             </ol>
+            {!native && (
+              <a class="recap-more" href={`${SITE_URL}answers/today/`}>
+                Every answer with its fun fact →
+              </a>
+            )}
           </section>
         )}
       </main>

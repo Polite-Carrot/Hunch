@@ -205,7 +205,9 @@ The original hand-written puzzles for 5–16 December were replaced before anyon
 ## SEO & sharing
 
 - **Site URL:** set `VITE_SITE_URL` in `.env` (currently the GitHub Pages URL). It's used for the share link, the canonical URL, social preview tags, `robots.txt` and `sitemap.xml`. Change it if you move to a custom domain.
-- **Share text:** ends with a challenge and a link: `Think you can beat me? 👉 <site>` (or `Think you can do better?` after a bust).
+- **Share text:** ends with a challenge and a link to that day's share page: `Think you can beat me? 👉 <site>d/15/` (or `Think you can do better?` after a bust).
+- **Share pages and day images:** `/d/<number>/` exists only for its link preview. It shows that day's image (`public/og/YYYY-MM-DD.jpg`: "Hunch #15 · Thursday 17 December · Can you beat my score?") and redirects straight to the game. It is `noindex` and contains no answers, so every day is built ahead.
+  - After `npm run content` adds days, run `NODE_PATH=$(npm root -g) node scripts/make-og.mjs` to render the new day images (existing ones are kept; `--all` redoes them). A day without an image falls back to `og.jpg`.
 - **Crawlable content:** `index.html` contains a static, server-visible version of the home screen hero plus a "How to play" section. The app replaces it on boot without any layout shift.
 - **Metadata:** title, description, Open Graph and Twitter cards, the `og.jpg` preview image (1200×630, regenerate with `node scripts/make-og.mjs`), and `WebApplication` structured data.
 - **Answer pages (the main source of search traffic):** every past day gets a static page at `/answers/YYYY-MM-DD/`, titled e.g. "Hunch #12 answers – Monday 14 December 2026". It lists the questions, options, answer and fun fact, with `Quiz` structured data and prev/next links. The archive at `/answers/` lists them all, and the sitemap includes every page.
@@ -213,7 +215,9 @@ The original hand-written puzzles for 5–16 December were replaced before anyon
   - **Nightly publishing:** the Pages workflow rebuilds every day at 12:20 UTC to publish the newest day.
   - **Code:** the generator is `build/answers.ts`. Set `ANSWERS_NOW=YYYY-MM-DD` to preview future pages locally.
   - **Not cached:** answer pages are plain HTML and the service worker leaves them to the network.
-- **Links in:** Home and the crawlable `index.html` block both link to `/answers/`.
+- **Today's answers (`/answers/today/`):** one stable URL for "hunch answers today". Search engines see the latest published day. A player who has finished today's puzzle on that device also sees today's answers, read from their own history in localStorage, marked with what they got right. The web Results screen links to it ("Every answer with its fun fact →").
+- **Structured data:** answer pages carry `Quiz` plus `BreadcrumbList`, an Open Graph image (that day's image) and a large Twitter card.
+- **Links in:** Home and the crawlable `index.html` block both link to `/answers/`, and both `index.html` and every answer page link to `/answers/today/`.
 - **Lighthouse:** SEO 100 on the app and on answer pages.
 - **Google Search Console:** to get indexed, add the site as a URL-prefix property, verify it (HTML-tag method: add the `<meta name="google-site-verification">` tag to `index.html`), then submit `sitemap.xml`.
 - **Own domain:** `robots.txt` and `sitemap.xml` are at the domain root, where crawlers look. In Google Search Console, add `https://hunch.politecarrot.com/` (a Domain property for `politecarrot.com` also works) and submit the sitemap.
