@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-12",
+  "number": 10,
+  "questions": [
+    {
+      "question": "How does the Sun’s heat reach us across empty space?",
+      "options": [
+        "Convection",
+        "Conduction",
+        "Radiation",
+        "Evaporation"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "It travels as invisible waves, needing nothing to carry it.",
+      "ref": "science-0502"
+    },
+    {
+      "question": "What do we call the place where a river begins?",
+      "options": [
+        "Its source",
+        "Its mouth",
+        "Its delta",
+        "Its estuary"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Many rivers start as tiny springs high in the hills!",
+      "ref": "geography-0224"
+    },
+    {
+      "question": "What does the Moon’s gravity cause in Earth’s seas?",
+      "options": [
+        "Icebergs",
+        "Hurricanes",
+        "Whirlpools",
+        "Tides"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "The Moon tugs on the oceans, making the sea rise and fall twice a day.",
+      "ref": "space-0178"
+    },
+    {
+      "question": "Which Elizabethan courtier sponsored the “lost colony” of Roanoke?",
+      "options": [
+        "Sir Francis Walsingham",
+        "Sir John Hawkins",
+        "Sir Philip Sidney",
+        "Sir Walter Raleigh"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Its settlers vanished, leaving only the word “Croatoan” carved on a post.",
+      "ref": "history-0666"
+    },
+    {
+      "question": "Which tiny ocean drifters form the base of most marine food webs?",
+      "options": [
+        "Phytoplankton",
+        "Barnacles",
+        "Jellyfish",
+        "Sponges"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "They also make much of the oxygen we breathe.",
+      "ref": "nature-0415"
+    },
+    {
+      "question": "What is the currency of Switzerland?",
+      "options": [
+        "The krone",
+        "The euro",
+        "The pound",
+        "The Swiss franc"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "Switzerland kept its own franc instead of joining the euro.",
+      "ref": "general-0203"
+    },
+    {
+      "question": "What is (12 + 8) × 6 − 2?",
+      "options": [
+        "118",
+        "117",
+        "80",
+        "116"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Brackets first: 12 + 8 = 20, × 6 = 120, − 2 = 118.",
+      "ref": "g:brackets:50016"
+    },
+    {
+      "question": "Who wrote “Don Quixote”?",
+      "options": [
+        "Miguel de Cervantes",
+        "Lope de Vega",
+        "Gabriel García Márquez",
+        "Dante Alighieri"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "Don Quixote famously charges at windmills he thinks are giants.",
+      "ref": "words-0198"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-10",
+  "number": 8,
+  "questions": [
+    {
+      "question": "What is a tropical storm called in the Indian Ocean and near Australia?",
+      "options": [
+        "A typhoon",
+        "A cyclone",
+        "A monsoon",
+        "A blizzard"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Hurricanes, typhoons and cyclones are all the same kind of storm.",
+      "ref": "geography-0941"
+    },
+    {
+      "question": "Which can be seen from more places on Earth?",
+      "options": [
+        "They’re exactly equal",
+        "A solar eclipse",
+        "A lunar eclipse",
+        "Neither can be seen"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Anyone on Earth’s night side can see the Moon darken.",
+      "ref": "space-1041"
+    },
+    {
+      "question": "In “Rumpelstiltskin”, what is the little man asked to spin straw into?",
+      "options": [
+        "Rope",
+        "Silk",
+        "Wool",
+        "Gold"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "The miller boasted that his daughter could do this.",
+      "ref": "words-0713"
+    },
+    {
+      "question": "What is the chemical symbol for platinum?",
+      "options": [
+        "Pa",
+        "P",
+        "Pt",
+        "Pl"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "The symbol for platinum is Pt.",
+      "ref": "el-platinum"
+    },
+    {
+      "question": "Whose U-2 spy plane was shot down over the Soviet Union in 1960?",
+      "options": [
+        "John Glenn",
+        "Alan Shepard",
+        "Gary Powers",
+        "Chuck Yeager"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "History",
+      "funFact": "He was later swapped for a Soviet spy on a Berlin bridge.",
+      "ref": "history-1057"
+    },
+    {
+      "question": "Which insects are thought to be put off by a zebra’s stripes?",
+      "options": [
+        "Ants",
+        "Biting flies",
+        "Butterflies",
+        "Beetles"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "The stripes seem to confuse them as they try to land.",
+      "ref": "nature-0620"
+    },
+    {
+      "question": "What is the median of 3, 9, 4, 12?",
+      "options": [
+        "7",
+        "6.5",
+        "4",
+        "9"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "In order: 3, 4, 9, 12. Middle two: (4 + 9) ÷ 2 = 6.5.",
+      "ref": "maths-0066"
+    },
+    {
+      "question": "Which word game did American architect Alfred Butts invent in the 1930s?",
+      "options": [
+        "Boggle",
+        "Monopoly",
+        "Cluedo",
+        "Scrabble"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "It was first called Lexiko, then Criss-Crosswords.",
+      "ref": "general-0889"
+    }
+  ]
+}

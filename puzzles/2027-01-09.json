@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-09",
+  "number": 38,
+  "questions": [
+    {
+      "question": "Which round, pink Nintendo hero can inhale enemies?",
+      "options": [
+        "Pikachu",
+        "Sonic",
+        "Yoshi",
+        "Kirby"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "He first appeared in a 1992 game.",
+      "ref": "general-0837"
+    },
+    {
+      "question": "Which punctuation mark joins the parts of a word like “well-known”?",
+      "options": [
+        "A colon",
+        "An apostrophe",
+        "A comma",
+        "A hyphen"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "It is shorter than a dash.",
+      "ref": "words-0478"
+    },
+    {
+      "question": "What causes the Northern Lights?",
+      "options": [
+        "Distant stars twinkling",
+        "Particles from the Sun",
+        "Fires on Earth’s surface",
+        "Light bouncing off the Moon"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Sun particles hit gases high in our air and make them glow.",
+      "ref": "space-0331"
+    },
+    {
+      "question": "Who developed the first successful polio vaccine in the 1950s?",
+      "options": [
+        "Edward Jenner",
+        "Florence Nightingale",
+        "Robert Koch",
+        "Jonas Salk"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It protected millions of children.",
+      "ref": "science-0437"
+    },
+    {
+      "question": "Which duke led the English army to victory at Blenheim in 1704?",
+      "options": [
+        "Duke of Marlborough",
+        "Duke of Monmouth",
+        "Duke of Wellington",
+        "Duke of Cumberland"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Queen Anne rewarded him with Blenheim Palace.",
+      "ref": "history-0762"
+    },
+    {
+      "question": "Brasília is the capital of which country?",
+      "options": [
+        "Paraguay",
+        "Cuba",
+        "Brazil",
+        "Uruguay"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Brasília is the capital of Brazil.",
+      "ref": "capr-brazil"
+    },
+    {
+      "question": "Which is the tallest flying bird in the world?",
+      "options": [
+        "The sarus crane",
+        "The grey heron",
+        "The bustard",
+        "The stork"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "It can stand about as tall as an adult man.",
+      "ref": "nature-1059"
+    },
+    {
+      "question": "How many faces does a regular icosahedron have?",
+      "options": [
+        "20",
+        "24",
+        "30",
+        "12"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "An icosahedron has 20 triangular faces, 30 edges and 12 vertices.",
+      "ref": "maths-0054"
+    }
+  ]
+}

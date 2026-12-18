@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-08",
+  "number": 37,
+  "questions": [
+    {
+      "question": "Which country is the martial art judo from?",
+      "options": [
+        "China",
+        "Thailand",
+        "Japan",
+        "Korea"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "The name means “gentle way”.",
+      "ref": "general-0825"
+    },
+    {
+      "question": "Which tool, with a spring inside, measures force or weight?",
+      "options": [
+        "A hygrometer",
+        "A newton meter",
+        "A voltmeter",
+        "A barometer"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "The more it is pulled, the more the spring stretches.",
+      "ref": "science-0712"
+    },
+    {
+      "question": "What thick layer of fat keeps whales and seals warm?",
+      "options": [
+        "Gristle",
+        "Blubber",
+        "Lard",
+        "Tallow"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Blubber can be many centimetres thick.",
+      "ref": "nature-0803"
+    },
+    {
+      "question": "Which Mexican priest began the 1810 call for independence from Spain?",
+      "options": [
+        "Emiliano Zapata",
+        "Benito Juárez",
+        "Miguel Hidalgo",
+        "Simón Bolívar"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "History",
+      "funFact": "His call is remembered as the “Cry of Dolores”.",
+      "ref": "history-0972"
+    },
+    {
+      "question": "Abu Dhabi is the capital of which country?",
+      "options": [
+        "Nepal",
+        "The United Arab Emirates",
+        "South Korea",
+        "The Philippines"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Abu Dhabi is the capital of the United Arab Emirates.",
+      "ref": "capr-united-arab-emirates"
+    },
+    {
+      "question": "What is a triangle with no equal sides called?",
+      "options": [
+        "Scalene",
+        "Isosceles",
+        "Equilateral",
+        "Obtuse"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Scalene triangles have three different side lengths.",
+      "ref": "maths-0043"
+    },
+    {
+      "question": "Who wrote the 1869 novel “Lorna Doone”?",
+      "options": [
+        "R.D. Blackmore",
+        "Wilkie Collins",
+        "Thomas Hardy",
+        "Anthony Trollope"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "It is a romance set on Exmoor.",
+      "ref": "words-0961"
+    },
+    {
+      "question": "Who commanded Apollo 12?",
+      "options": [
+        "Alan Shepard",
+        "Jim Lovell",
+        "Pete Conrad",
+        "Gene Cernan"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Space",
+      "funFact": "He was the third person to walk on the Moon.",
+      "ref": "space-0775"
+    }
+  ]
+}

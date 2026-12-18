@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-20",
+  "number": 49,
+  "questions": [
+    {
+      "question": "Which English county is known as the “Garden of England”?",
+      "options": [
+        "Essex",
+        "Surrey",
+        "Kent",
+        "Norfolk"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Kent is famous for its orchards and hop gardens.",
+      "ref": "geography-0940"
+    },
+    {
+      "question": "Which direction does a compass needle point?",
+      "options": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "The needle is a tiny magnet that lines up with Earth’s magnetic field.",
+      "ref": "science-0156"
+    },
+    {
+      "question": "What are Saturn’s rings mostly made of?",
+      "options": [
+        "Ice and rock",
+        "Glowing gas",
+        "Solid metal",
+        "Liquid water"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Saturn’s rings are billions of chunks of ice and rock, from specks to house-sized.",
+      "ref": "space-0191"
+    },
+    {
+      "question": "A £80 coat has 25% off, then a further £10 off. What is the final price?",
+      "options": [
+        "£45",
+        "£50",
+        "£55",
+        "£70"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "25% of £80 = £20, so £60; then £10 off = £50.",
+      "ref": "maths-0157"
+    },
+    {
+      "question": "Which amphibian do volunteers help across roads on spring nights?",
+      "options": [
+        "The grass snake",
+        "The common toad",
+        "The hedgehog",
+        "The slow-worm"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Toads walk back to the pond where they were born.",
+      "ref": "nature-0635"
+    },
+    {
+      "question": "Who became the first president of modern Turkey in 1923?",
+      "options": [
+        "İsmet İnönü",
+        "Enver Pasha",
+        "Suleiman",
+        "Mustafa Kemal Atatürk"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "History",
+      "funFact": "His surname, given in 1934, means “Father of the Turks”.",
+      "ref": "history-0872"
+    },
+    {
+      "question": "In darts, how many points is the outer bull worth?",
+      "options": [
+        "50",
+        "10",
+        "25",
+        "20"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "The outer bull scores 25; the bullseye in the middle scores 50.",
+      "ref": "general-0223"
+    },
+    {
+      "question": "“Mortgage” comes from Old French words meaning “dead” and what?",
+      "options": [
+        "Wage",
+        "Home",
+        "Pledge",
+        "Debt"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "The pledge is “dead” once the loan is repaid.",
+      "ref": "words-0958"
+    }
+  ]
+}

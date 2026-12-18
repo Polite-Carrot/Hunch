@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-19",
+  "number": 48,
+  "questions": [
+    {
+      "question": "Which type of power station uses falling water to make electricity?",
+      "options": [
+        "Solar",
+        "Hydroelectric",
+        "Geothermal",
+        "Nuclear"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Many are built into huge dams.",
+      "ref": "science-0495"
+    },
+    {
+      "question": "What did Little Miss Muffet sit on?",
+      "options": [
+        "A rock",
+        "A tuffet",
+        "A stool",
+        "A cushion"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "A tuffet is a low seat or small grassy mound.",
+      "ref": "words-0582"
+    },
+    {
+      "question": "What is the currency of Canada?",
+      "options": [
+        "The Canadian dollar",
+        "The rand",
+        "The pound",
+        "The peso"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Its one-dollar coin is nicknamed the “loonie”.",
+      "ref": "geography-0653"
+    },
+    {
+      "question": "Who was the first person to walk on the Moon?",
+      "options": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Neil Armstrong stepped onto the Moon in 1969. Buzz Aldrin followed him minutes later.",
+      "ref": "history-0002"
+    },
+    {
+      "question": "What gently lowered the Curiosity rover onto Mars on cables in 2012?",
+      "options": [
+        "Landing legs",
+        "A giant balloon",
+        "A rocket-powered sky crane",
+        "Airbags"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The crane set the rover down, then flew away and crashed safely far off.",
+      "ref": "space-0942"
+    },
+    {
+      "question": "Which Galápagos lizard dives into the sea to graze on seaweed?",
+      "options": [
+        "Gecko",
+        "Chameleon",
+        "Skink",
+        "Marine iguana"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "It sneezes out the extra salt it swallows.",
+      "ref": "nature-0520"
+    },
+    {
+      "question": "What is a chesterfield?",
+      "options": [
+        "A folding table",
+        "A deep-buttoned leather sofa",
+        "A tall chest of drawers",
+        "A bedside lamp"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "Its arms and back are the same height.",
+      "ref": "general-0577"
+    },
+    {
+      "question": "What is the next prime number after 30?",
+      "options": [
+        "31",
+        "51",
+        "49",
+        "33"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "The next number with no factors except 1 and itself is 31.",
+      "ref": "g:prime:50021"
+    }
+  ]
+}

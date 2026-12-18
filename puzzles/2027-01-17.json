@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-17",
+  "number": 46,
+  "questions": [
+    {
+      "question": "Which Canadian city is home to the tall CN Tower?",
+      "options": [
+        "Vancouver",
+        "Calgary",
+        "Toronto",
+        "Montreal"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The CN Tower was the world’s tallest free-standing tower for over 30 years.",
+      "ref": "geography-0303"
+    },
+    {
+      "question": "What do two north poles of magnets do when pushed together?",
+      "options": [
+        "Push each other away",
+        "Lose their magnetism",
+        "Get hot",
+        "Stick together"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Like poles repel, while opposite poles attract.",
+      "ref": "science-0238"
+    },
+    {
+      "question": "Which planet is third from the Sun?",
+      "options": [
+        "Jupiter",
+        "Mercury",
+        "Venus",
+        "Earth"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "In order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+      "ref": "planet-3"
+    },
+    {
+      "question": "Which Antarctic seal hunts penguins?",
+      "options": [
+        "The leopard seal",
+        "The harp seal",
+        "The elephant seal",
+        "The crabeater seal"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Its spotted coat gives it its name.",
+      "ref": "nature-0933"
+    },
+    {
+      "question": "Who showed in 1628 that blood circulates around the body?",
+      "options": [
+        "William Harvey",
+        "Andreas Vesalius",
+        "Galen",
+        "Hippocrates"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "His book on the heart’s pumping upset many old ideas.",
+      "ref": "history-0374"
+    },
+    {
+      "question": "Which Dickens character trains child pickpockets?",
+      "options": [
+        "Mr Bumble",
+        "Magwitch",
+        "Fagin",
+        "Bill Sikes"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "He lives in a den in London and keeps a gang of boys.",
+      "ref": "words-0618"
+    },
+    {
+      "question": "What is the order of rotational symmetry of a regular hexagon?",
+      "options": [
+        "2",
+        "12",
+        "3",
+        "6"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "A regular hexagon looks the same 6 times in a full turn, once every 60°.",
+      "ref": "maths-0125"
+    },
+    {
+      "question": "How many players does a baseball team have on the field when fielding?",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "8"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "Nine fielders cover the diamond, including the pitcher and catcher.",
+      "ref": "general-0229"
+    }
+  ]
+}
