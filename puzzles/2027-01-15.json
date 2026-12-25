@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-15",
+  "number": 44,
+  "questions": [
+    {
+      "question": "What is the centre of an atom called?",
+      "options": [
+        "The electron",
+        "The orbit",
+        "The nucleus",
+        "The membrane"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "The nucleus holds protons and neutrons, with electrons whizzing round it.",
+      "ref": "science-0117"
+    },
+    {
+      "question": "Which sea lies to the north of Turkey?",
+      "options": [
+        "The Irish Sea",
+        "The Dead Sea",
+        "The Black Sea",
+        "The Red Sea"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Its name is a colour, but the water is not black.",
+      "ref": "geography-0382"
+    },
+    {
+      "question": "Easter’s date depends on the Moon and which other event?",
+      "options": [
+        "A solar eclipse",
+        "The winter solstice",
+        "The spring equinox",
+        "The summer solstice"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Easter follows the first full moon after it.",
+      "ref": "space-0741"
+    },
+    {
+      "question": "Which British surgeon pioneered using carbolic acid to keep operations germ-free?",
+      "options": [
+        "James Simpson",
+        "Humphry Davy",
+        "Joseph Lister",
+        "Edward Jenner"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "History",
+      "funFact": "His spray cut deaths from infection after surgery.",
+      "ref": "history-0368"
+    },
+    {
+      "question": "In tenpin bowling, what is knocking down all ten pins with one ball called?",
+      "options": [
+        "A spare",
+        "A strike",
+        "A gutter",
+        "A split"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "Three strikes in a row is nicknamed a “turkey”.",
+      "ref": "general-0200"
+    },
+    {
+      "question": "In the NATO phonetic alphabet, which word stands for “T”?",
+      "options": [
+        "Romeo",
+        "Victor",
+        "Sierra",
+        "Tango"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Pilots and radio operators use it to spell clearly.",
+      "ref": "words-0336"
+    },
+    {
+      "question": "What is 2 to the power of 9?",
+      "options": [
+        "514",
+        "512",
+        "511",
+        "256"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Doubling 2 again and again, 9 twos multiplied together make 512.",
+      "ref": "g:power2:50020"
+    },
+    {
+      "question": "Which dinosaur had a tall sail on its back?",
+      "options": [
+        "Diplodocus",
+        "Spinosaurus",
+        "Iguanodon",
+        "Allosaurus"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "Spinosaurus probably spent much of its time hunting fish.",
+      "ref": "nature-0274"
+    }
+  ]
+}

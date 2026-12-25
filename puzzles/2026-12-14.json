@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-14",
+  "number": 12,
+  "questions": [
+    {
+      "question": "A playground swing going back and forth works like which object?",
+      "options": [
+        "A spring",
+        "A lever",
+        "A pendulum",
+        "A pulley"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "A pendulum is a weight swinging to and fro from a fixed point.",
+      "ref": "science-1003"
+    },
+    {
+      "question": "Who wrote “Alice’s Adventures in Wonderland”?",
+      "options": [
+        "Lewis Carroll",
+        "Edward Lear",
+        "A.A. Milne",
+        "Kenneth Grahame"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Lewis Carroll was a pen name – his real name was Charles Dodgson.",
+      "ref": "words-0148"
+    },
+    {
+      "question": "China’s Chang’e Moon missions are named after a legendary what?",
+      "options": [
+        "Sun king",
+        "Dragon",
+        "Star hunter",
+        "Moon goddess"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "In the old tale, Chang’e floated up to live on the Moon.",
+      "ref": "space-0921"
+    },
+    {
+      "question": "What is 11 + 5 × 2?",
+      "options": [
+        "32",
+        "20",
+        "21",
+        "31"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 5 × 2 = 10, then add 11 to get 21.",
+      "ref": "g:order:50011"
+    },
+    {
+      "question": "In rugby union, what is the tight huddle where forwards push against each other?",
+      "options": [
+        "A lineout",
+        "A scrum",
+        "A maul",
+        "A ruck"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "It is used to restart play after a minor mistake.",
+      "ref": "general-0547"
+    },
+    {
+      "question": "Whose lost ship Endurance was found in the Antarctic in 2022?",
+      "options": [
+        "Robert Falcon Scott",
+        "James Cook",
+        "Roald Amundsen",
+        "Ernest Shackleton"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "History",
+      "funFact": "The ship sank in 1915, and every one of Shackleton’s crew survived.",
+      "ref": "history-0216"
+    },
+    {
+      "question": "Which British reptile gives birth to live young instead of laying eggs?",
+      "options": [
+        "The common lizard",
+        "The smooth newt",
+        "The sand lizard",
+        "The grass snake"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "Being viviparous lets it live as far north as the Arctic.",
+      "ref": "nature-1036"
+    },
+    {
+      "question": "What is the capital of Tanzania?",
+      "options": [
+        "Arusha",
+        "Zanzibar City",
+        "Dodoma",
+        "Dar es Salaam"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "Dodoma is the capital of Tanzania. Dar es Salaam is another city there.",
+      "ref": "cap-tanzania"
+    }
+  ]
+}

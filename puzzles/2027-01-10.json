@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-10",
+  "number": 39,
+  "questions": [
+    {
+      "question": "What is a planet that orbits a star other than the Sun called?",
+      "options": [
+        "A dwarf planet",
+        "An asteroid",
+        "A moon",
+        "An exoplanet"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Astronomers have found thousands of exoplanets circling faraway stars.",
+      "ref": "space-0186"
+    },
+    {
+      "question": "Coal, oil and natural gas are known as what?",
+      "options": [
+        "Renewable fuels",
+        "Fossil fuels",
+        "Solar fuels",
+        "Magnetic fuels"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "They formed over millions of years from long-dead living things.",
+      "ref": "science-0398"
+    },
+    {
+      "question": "What does Charlie find inside a chocolate bar to win a factory tour?",
+      "options": [
+        "A secret map",
+        "A Golden Ticket",
+        "A magic bean",
+        "A silver coin"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Only five children found one.",
+      "ref": "words-0807"
+    },
+    {
+      "question": "What is the line darts players stand behind called?",
+      "options": [
+        "The crease",
+        "The oche",
+        "The baseline",
+        "The hog line"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "The oche (said “ockey”) is 2.37 metres from the board.",
+      "ref": "general-0132"
+    },
+    {
+      "question": "Which group of long-necked dinosaurs includes the biggest land animals ever?",
+      "options": [
+        "Raptors",
+        "Sauropods",
+        "Ceratopsians",
+        "Theropods"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Sauropods walked on four pillar-like legs and ate plants.",
+      "ref": "nature-1019"
+    },
+    {
+      "question": "Which Norman king was killed by an arrow while hunting in the New Forest in 1100?",
+      "options": [
+        "William II",
+        "Henry I",
+        "Stephen",
+        "William I"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "He was nicknamed Rufus, probably for his red face.",
+      "ref": "history-0663"
+    },
+    {
+      "question": "If 5 machines make 5 widgets in 5 minutes, how long do 100 machines take for 100?",
+      "options": [
+        "20 minutes",
+        "1 minute",
+        "5 minutes",
+        "100 minutes"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Each machine makes one widget in 5 minutes, so 100 machines make 100 in 5.",
+      "ref": "maths-0063"
+    },
+    {
+      "question": "Which US state is nicknamed the “Land of 10,000 Lakes”?",
+      "options": [
+        "Minnesota",
+        "Michigan",
+        "Wisconsin",
+        "Maine"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "It really has more than 11,000 of them.",
+      "ref": "geography-0610"
+    }
+  ]
+}

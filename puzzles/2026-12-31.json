@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-31",
+  "number": 29,
+  "questions": [
+    {
+      "question": "What is a comet mostly made of?",
+      "options": [
+        "Pure fire",
+        "Molten lava",
+        "Ice and dust",
+        "Solid gold"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Comets are “dirty snowballs”. Near the Sun the ice turns to gas and makes a glowing tail.",
+      "ref": "space-0120"
+    },
+    {
+      "question": "What do we call the tube-and-plunger tool used to give an injection?",
+      "options": [
+        "A syringe",
+        "A pipette stand",
+        "A thermometer",
+        "A funnel"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Pushing the plunger forces the medicine out through the needle.",
+      "ref": "science-0728"
+    },
+    {
+      "question": "Which English folk dance uses bells, sticks and handkerchiefs?",
+      "options": [
+        "Ballet",
+        "Morris dancing",
+        "Flamenco",
+        "Line dancing"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "Morris dancers often perform outside pubs and at May Day fairs.",
+      "ref": "general-1025"
+    },
+    {
+      "question": "Which bird stores food by spiking insects and mice on thorns?",
+      "options": [
+        "The shrike",
+        "The starling",
+        "The sparrow",
+        "The swift"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Its habit earned it the nickname “butcher bird”.",
+      "ref": "nature-1033"
+    },
+    {
+      "question": "Who reached the top of Everest with Tenzing Norgay in 1953?",
+      "options": [
+        "Ernest Shackleton",
+        "Edmund Hillary",
+        "George Mallory",
+        "Reinhold Messner"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Edmund Hillary and Tenzing Norgay were the first known to reach the summit.",
+      "ref": "history-0137"
+    },
+    {
+      "question": "What is a four-sided shape with exactly one pair of parallel sides called?",
+      "options": [
+        "A trapezium",
+        "A rhombus",
+        "A parallelogram",
+        "A kite"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Parallelograms and rhombuses have two parallel pairs; a kite has none.",
+      "ref": "maths-0048"
+    },
+    {
+      "question": "Who coined the word “cyberspace” in a 1982 short story?",
+      "options": [
+        "William Gibson",
+        "Philip K. Dick",
+        "Arthur C. Clarke",
+        "Isaac Asimov"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "The story was “Burning Chrome”; his novel “Neuromancer” spread the word.",
+      "ref": "words-1040"
+    },
+    {
+      "question": "Which river forms much of the border between the USA and Mexico?",
+      "options": [
+        "The Brazos",
+        "The Pecos",
+        "The Rio Grande",
+        "The Colorado"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "In Mexico the same river is called the Río Bravo.",
+      "ref": "geography-0171"
+    }
+  ]
+}

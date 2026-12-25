@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-03",
+  "number": 32,
+  "questions": [
+    {
+      "question": "The Falkland Islands lie in which ocean?",
+      "options": [
+        "The Indian",
+        "The Arctic",
+        "The Pacific",
+        "The Atlantic"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "They are a British Overseas Territory off Argentina.",
+      "ref": "geography-0833"
+    },
+    {
+      "question": "What are the white streaks left behind high-flying jets called?",
+      "options": [
+        "Rainbows",
+        "Shadows",
+        "Vapour trails",
+        "Echoes"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Engine exhaust turns to ice crystals in the cold air.",
+      "ref": "science-0815"
+    },
+    {
+      "question": "Which country did William Wallace fight to defend against England?",
+      "options": [
+        "France",
+        "Scotland",
+        "Ireland",
+        "Wales"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "History",
+      "funFact": "He won the Battle of Stirling Bridge in 1297.",
+      "ref": "history-0345"
+    },
+    {
+      "question": "Which red supergiant star marks Orion’s shoulder?",
+      "options": [
+        "Rigel",
+        "Betelgeuse",
+        "Vega",
+        "Sirius"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Betelgeuse is so big it would swallow the orbit of Mars.",
+      "ref": "space-0281"
+    },
+    {
+      "question": "How many murder weapons are in a classic game of Cluedo?",
+      "options": [
+        "5",
+        "9",
+        "6",
+        "7"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "The set includes a dagger and a rope.",
+      "ref": "general-0560"
+    },
+    {
+      "question": "What is 2 + 5 × 9?",
+      "options": [
+        "47",
+        "57",
+        "52",
+        "37"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 5 × 9 = 45, then add 2 to get 47.",
+      "ref": "g:order:50015"
+    },
+    {
+      "question": "Which small, colourful sea creature strikes with a spring-loaded club?",
+      "options": [
+        "The mantis shrimp",
+        "The seahorse",
+        "The barnacle",
+        "The sea slug"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "The strike is among the fastest movements in the animal world.",
+      "ref": "nature-0943"
+    },
+    {
+      "question": "What is it called when conjunctions are left out, as in “I came, I saw, I conquered”?",
+      "options": [
+        "Anaphora",
+        "Alliteration",
+        "Litotes",
+        "Asyndeton"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "The missing “and”s give the line a quick, punchy beat.",
+      "ref": "words-0943"
+    }
+  ]
+}

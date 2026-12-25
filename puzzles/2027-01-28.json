@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-28",
+  "number": 57,
+  "questions": [
+    {
+      "question": "What do we call a place where bees are kept?",
+      "options": [
+        "A kennel",
+        "An aviary",
+        "An apiary",
+        "An aquarium"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "It may hold dozens of hives.",
+      "ref": "nature-0380"
+    },
+    {
+      "question": "What do GPS satellites help you to do?",
+      "options": [
+        "Find where you are",
+        "Spot asteroids",
+        "Track the Moon",
+        "Predict eclipses"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Your phone listens to signals from several of them.",
+      "ref": "space-0343"
+    },
+    {
+      "question": "What do we call a mixture where one thing dissolves evenly in another?",
+      "options": [
+        "A solution",
+        "A crystal",
+        "A powder",
+        "A gas"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Salt water is a solution of salt in water.",
+      "ref": "science-0313"
+    },
+    {
+      "question": "What is the currency of Nigeria?",
+      "options": [
+        "The shilling",
+        "The cedi",
+        "The rand",
+        "The naira"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Its symbol is ₦.",
+      "ref": "geography-0669"
+    },
+    {
+      "question": "What is the name of Thor’s hammer in Norse myth?",
+      "options": [
+        "Draupnir",
+        "Mjölnir",
+        "Gram",
+        "Gungnir"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Gungnir is the spear of Thor’s father, Odin.",
+      "ref": "words-1023"
+    },
+    {
+      "question": "Which city’s battle of 1942–43 turned the tide on the Eastern Front in World War II?",
+      "options": [
+        "Stalingrad",
+        "Kyiv",
+        "Berlin",
+        "Leningrad"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "It is now called Volgograd.",
+      "ref": "history-0960"
+    },
+    {
+      "question": "Which mathematician helped crack the Enigma code at Bletchley Park?",
+      "options": [
+        "Isaac Newton",
+        "Ada Lovelace",
+        "Alan Turing",
+        "Charles Babbage"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Alan Turing designed the Bombe, a machine that helped break the German Enigma code in World War II.",
+      "ref": "maths-0059"
+    },
+    {
+      "question": "Which Hungarian composer and pianist wrote the “Hungarian Rhapsodies”?",
+      "options": [
+        "Antonín Dvořák",
+        "Béla Bartók",
+        "Zoltán Kodály",
+        "Franz Liszt"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "He was a dazzling piano showman of the 1800s.",
+      "ref": "general-0982"
+    }
+  ]
+}

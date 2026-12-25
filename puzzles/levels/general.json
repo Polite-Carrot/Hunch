@@ -1,0 +1,1169 @@
+{
+  "id": "general",
+  "title": "General Knowledge",
+  "icon": "💡",
+  "colour": "#16c7c0",
+  "blurb": "A bit of everything",
+  "levels": [
+    {
+      "questions": [
+        {
+          "question": "How many players are on court in a game of tennis doubles?",
+          "options": [
+            "8",
+            "4",
+            "6",
+            "2"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Two players on each side of the net.",
+          "ref": "general-0256"
+        },
+        {
+          "question": "In which Pixar film do Mike and Sulley work at a scream factory?",
+          "options": [
+            "Cars",
+            "Coco",
+            "Brave",
+            "Monsters, Inc."
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "The monsters collect children’s screams as a source of power.",
+          "ref": "general-0742"
+        },
+        {
+          "question": "Which board game includes the properties Mayfair and Park Lane?",
+          "options": [
+            "Cluedo",
+            "Risk",
+            "Monopoly",
+            "Scrabble"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Mayfair and Park Lane are the priciest squares on the UK board.",
+          "ref": "general-0179"
+        },
+        {
+          "question": "Which card game for one player is also known as Patience?",
+          "options": [
+            "Snap",
+            "Solitaire",
+            "Rummy",
+            "Poker"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Patience is the British name; Americans usually call it Solitaire.",
+          "ref": "general-0184"
+        },
+        {
+          "question": "Which German city holds the world’s biggest beer festival, Oktoberfest?",
+          "options": [
+            "Hamburg",
+            "Munich",
+            "Cologne",
+            "Berlin"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Millions of visitors go every autumn.",
+          "ref": "general-0523"
+        },
+        {
+          "question": "Antonio Stradivari was famous for making which instruments?",
+          "options": [
+            "Pianos",
+            "Violins",
+            "Trumpets",
+            "Flutes"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Hundreds of his instruments survive and the best sell for millions.",
+          "ref": "general-0646"
+        },
+        {
+          "question": "What is the triangular gable above the columns of a Greek temple called?",
+          "options": [
+            "A cornice",
+            "A frieze",
+            "A pediment",
+            "A plinth"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Sculptures often filled the space inside it.",
+          "ref": "general-0552"
+        },
+        {
+          "question": "Which spice comes from the red covering around a nutmeg seed?",
+          "options": [
+            "Clove",
+            "Mace",
+            "Star anise",
+            "Cardamom"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "It is sold as dried “blades” or ground.",
+          "ref": "general-0562"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which cat with a wide grin fades away in “Alice’s Adventures in Wonderland”?",
+          "options": [
+            "Felix",
+            "The Cheshire Cat",
+            "Puss in Boots",
+            "Tigger"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Only its smile is left at the end.",
+          "ref": "general-0416"
+        },
+        {
+          "question": "Which crisp, sugary dessert is made by whisking egg whites and sugar?",
+          "options": [
+            "Meringue",
+            "Custard",
+            "Trifle",
+            "Flapjack"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "It is baked slowly until it is light and crunchy.",
+          "ref": "general-0515"
+        },
+        {
+          "question": "In which sport do you score a “try”?",
+          "options": [
+            "Tennis",
+            "Rugby",
+            "Cricket",
+            "Football"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "A try, worth five points in rugby union, is scored by grounding the ball over the line.",
+          "ref": "general-0113"
+        },
+        {
+          "question": "Who directed the film “E.T. the Extra-Terrestrial”?",
+          "options": [
+            "Ridley Scott",
+            "Tim Burton",
+            "George Lucas",
+            "Steven Spielberg"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Elliott and E.T. cycle across the moon in its most famous scene.",
+          "ref": "general-0938"
+        },
+        {
+          "question": "What do you call a one-storey house with no upstairs?",
+          "options": [
+            "A mansion",
+            "A terrace",
+            "A bungalow",
+            "A cottage"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "The word comes from a Hindi word meaning “of Bengal”.",
+          "ref": "general-0422"
+        },
+        {
+          "question": "Which fish is split, salted and smoked to make a kipper?",
+          "options": [
+            "Tuna",
+            "Mackerel",
+            "Herring",
+            "Cod"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Kippers are a traditional British breakfast.",
+          "ref": "general-0956"
+        },
+        {
+          "question": "In cricket, how many balls are there in an over?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "An over is six balls bowled by the same bowler.",
+          "ref": "general-0125"
+        },
+        {
+          "question": "How many small squares are on one face of a standard Rubik’s Cube?",
+          "options": [
+            "6",
+            "9",
+            "4",
+            "16"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "A standard Rubik’s Cube is 3 × 3 on every face.",
+          "ref": "general-0141"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Bramley is a famous variety of which cooking fruit?",
+          "options": [
+            "Plum",
+            "Apple",
+            "Cherry",
+            "Pear"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "It turns soft and fluffy when cooked.",
+          "ref": "general-0835"
+        },
+        {
+          "question": "How many sides does a UK 50p coin have?",
+          "options": [
+            "7",
+            "6",
+            "9",
+            "8"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "The 50p is a seven-sided shape that still rolls smoothly.",
+          "ref": "general-0116"
+        },
+        {
+          "question": "Which musical features the song “Do-Re-Mi”?",
+          "options": [
+            "Grease",
+            "Oliver!",
+            "Cats",
+            "The Sound of Music"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Maria teaches the von Trapp children to sing with it.",
+          "ref": "general-0744"
+        },
+        {
+          "question": "In which sport do you shoot arrows at a target with a bow?",
+          "options": [
+            "Fencing",
+            "Javelin",
+            "Darts",
+            "Archery"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "The centre of an archery target is gold.",
+          "ref": "general-0259"
+        },
+        {
+          "question": "How many seconds are there in an hour?",
+          "options": [
+            "3,600",
+            "6,000",
+            "360",
+            "600"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "60 seconds × 60 minutes = 3,600 seconds.",
+          "ref": "measure-seconds-are-there-in-an-hour"
+        },
+        {
+          "question": "How many millilitres are there in a litre?",
+          "options": [
+            "500",
+            "1,000",
+            "100",
+            "10"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "“Milli” means a thousandth, so 1,000 millilitres make a litre.",
+          "ref": "measure-millilitres-are-there-in-a-litre"
+        },
+        {
+          "question": "Which nickname is the Bank of England known by?",
+          "options": [
+            "The Iron Duchess",
+            "The Grand Dame",
+            "The Old Lady",
+            "The Silver Vault"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "It comes from a 1797 cartoon and from Threadneedle Street, where the Bank stands.",
+          "ref": "general-0574"
+        },
+        {
+          "question": "Which Greek column style has capitals decorated with scroll-shaped volutes?",
+          "options": [
+            "Tuscan",
+            "Ionic",
+            "Composite",
+            "Doric"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "The scrolls look like a ram’s horns.",
+          "ref": "general-0694"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which Mexican food is a large flour tortilla rolled around rice, beans and meat?",
+          "options": [
+            "A crumpet",
+            "A burrito",
+            "A taco",
+            "A pretzel"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Burrito is Spanish for “little donkey”.",
+          "ref": "general-0745"
+        },
+        {
+          "question": "Which company makes the Xbox games console?",
+          "options": [
+            "Samsung",
+            "Sony",
+            "Microsoft",
+            "Apple"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "The first Xbox arrived in 2001.",
+          "ref": "general-0741"
+        },
+        {
+          "question": "What are the stiff ballet shoes called that let dancers stand on their toes?",
+          "options": [
+            "Plimsolls",
+            "Pointe shoes",
+            "Brogues",
+            "Clogs"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Ballerinas often sew ribbons onto them.",
+          "ref": "general-0341"
+        },
+        {
+          "question": "In which game do you use tweezers to remove a patient’s pieces without touching the sides?",
+          "options": [
+            "Buckaroo",
+            "Operation",
+            "KerPlunk",
+            "Jenga"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Touch the metal edge and the patient’s nose lights up and buzzes!",
+          "ref": "general-1039"
+        },
+        {
+          "question": "In which Disney film does a teapot called Mrs Potts appear?",
+          "options": [
+            "Cinderella",
+            "Pinocchio",
+            "Aladdin",
+            "Beauty and the Beast"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Her son is a little teacup called Chip.",
+          "ref": "general-0447"
+        },
+        {
+          "question": "In cricket, what is a batter’s score of zero called?",
+          "options": [
+            "A duck",
+            "An egg",
+            "A goose",
+            "A blank"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "The “0” on the scoreboard was thought to look like a duck’s egg.",
+          "ref": "general-0205"
+        },
+        {
+          "question": "What did Mary Anderson patent in 1903?",
+          "options": [
+            "The windscreen wiper",
+            "The car heater",
+            "The indicator",
+            "The rear-view mirror"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "She got the idea on a snowy tram ride.",
+          "ref": "general-0460"
+        },
+        {
+          "question": "What was Spain’s currency before the euro?",
+          "options": [
+            "The drachma",
+            "The peseta",
+            "The lira",
+            "The escudo"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "Spain adopted the euro in 2002.",
+          "ref": "general-0993"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "How many grams are there in a kilogram?",
+          "options": [
+            "100",
+            "1,000",
+            "10",
+            "500"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "“Kilo” means a thousand, so a kilogram is 1,000 grams.",
+          "ref": "measure-grams-are-there-in-a-kilogram"
+        },
+        {
+          "question": "What is a puzzle where you fill words into a grid, across and down, called?",
+          "options": [
+            "A jigsaw",
+            "A maze",
+            "A sudoku",
+            "A crossword"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Crosswords give clues for words that fit across and down the grid.",
+          "ref": "general-0119"
+        },
+        {
+          "question": "What is the Japanese sport of heavyweight wrestling called?",
+          "options": [
+            "Karate",
+            "Aikido",
+            "Sumo",
+            "Kendo"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Wrestlers try to push each other out of a ring.",
+          "ref": "general-0937"
+        },
+        {
+          "question": "Who is Barbie’s boyfriend?",
+          "options": [
+            "Ted",
+            "Ben",
+            "Ken",
+            "Max"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Both dolls were named after their creator’s children.",
+          "ref": "general-0432"
+        },
+        {
+          "question": "In which athletics event did Dick Fosbury revolutionise technique with his “flop”?",
+          "options": [
+            "High jump",
+            "Discus",
+            "Pole vault",
+            "Long jump"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "He went over the bar backwards at the 1968 Olympics.",
+          "ref": "general-0649"
+        },
+        {
+          "question": "Which sitcom stars John Cleese as a rude hotel owner?",
+          "options": [
+            "Porridge",
+            "Fawlty Towers",
+            "Blackadder",
+            "Dad’s Army"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Basil Fawlty runs a seaside hotel in Torquay.",
+          "ref": "general-0767"
+        },
+        {
+          "question": "How many square metres are there in one hectare?",
+          "options": [
+            "10,000",
+            "100",
+            "100,000",
+            "1,000"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "A hectare is a square of 100 metres by 100 metres.",
+          "ref": "general-1089"
+        },
+        {
+          "question": "Which wedding anniversary is the sapphire one?",
+          "options": [
+            "45th",
+            "65th",
+            "35th",
+            "55th"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "Sapphire marks 45 years of marriage.",
+          "ref": "general-0135"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which family of instruments does the trumpet belong to?",
+          "options": [
+            "Woodwind",
+            "Percussion",
+            "Strings",
+            "Brass"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "You play brass instruments by buzzing your lips.",
+          "ref": "general-0264"
+        },
+        {
+          "question": "Which Nintendo series stars a hero called Link?",
+          "options": [
+            "Sonic Adventures",
+            "Kirby’s Quest",
+            "Donkey Kong",
+            "The Legend of Zelda"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Link wears a green tunic and carries a sword and shield.",
+          "ref": "general-0533"
+        },
+        {
+          "question": "Which athletics event is also known as the “hop, step and jump”?",
+          "options": [
+            "The long jump",
+            "The hurdles",
+            "The high jump",
+            "The triple jump"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Athletes hop, take a step, then jump into a sandpit.",
+          "ref": "general-1028"
+        },
+        {
+          "question": "Who created the Moomins, the white trolls of Moominvalley?",
+          "options": [
+            "Enid Blyton",
+            "Astrid Lindgren",
+            "Beatrix Potter",
+            "Tove Jansson"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "She was a Finnish writer and artist.",
+          "ref": "general-0349"
+        },
+        {
+          "question": "In which card game do players use a pegboard to keep score?",
+          "options": [
+            "Bridge",
+            "Rummy",
+            "Cribbage",
+            "Whist"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "It is played with a board of 121 holes.",
+          "ref": "general-0355"
+        },
+        {
+          "question": "Which cheese is Wallace’s favourite in “Wallace and Gromit”?",
+          "options": [
+            "Wensleydale",
+            "Cheddar",
+            "Gouda",
+            "Brie"
+          ],
+          "correctIndex": 0,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Wensleydale is a crumbly cheese from North Yorkshire.",
+          "ref": "general-0768"
+        },
+        {
+          "question": "Which Italian dessert’s name means “pick me up”?",
+          "options": [
+            "Cannoli",
+            "Tiramisu",
+            "Gelato",
+            "Panna cotta"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "Its coffee and cocoa are meant to give you a lift.",
+          "ref": "general-0292"
+        },
+        {
+          "question": "Earle Dickson invented what at Johnson & Johnson in 1920?",
+          "options": [
+            "The cotton bud",
+            "The thermometer",
+            "The Band-Aid",
+            "The paperclip"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "He first made one for his clumsy wife.",
+          "ref": "general-0461"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "In Pokémon, what type is Charmander?",
+          "options": [
+            "Electric",
+            "Grass",
+            "Water",
+            "Fire"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "A flame burns on the tip of Charmander’s tail.",
+          "ref": "general-1040"
+        },
+        {
+          "question": "What is the long stick used to hit the balls in snooker called?",
+          "options": [
+            "A cue",
+            "A bat",
+            "A mallet",
+            "A club"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Players chalk the tip of their cue so it doesn’t slip on the ball.",
+          "ref": "general-0191"
+        },
+        {
+          "question": "Which family of instruments does the flute belong to?",
+          "options": [
+            "Brass",
+            "Percussion",
+            "Strings",
+            "Woodwind"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "It is called woodwind even though most flutes are now metal.",
+          "ref": "general-0528"
+        },
+        {
+          "question": "Which cheese from Cyprus “squeaks” and can be grilled without melting?",
+          "options": [
+            "Brie",
+            "Paneer",
+            "Ricotta",
+            "Halloumi"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "It is traditionally made from sheep’s and goat’s milk, often mixed with cow’s milk.",
+          "ref": "general-0538"
+        },
+        {
+          "question": "Which famous steeplechase is held every year at Aintree?",
+          "options": [
+            "The Derby",
+            "The Grand National",
+            "The Gold Cup",
+            "The Oaks"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Horses jump 30 fences over two laps.",
+          "ref": "general-0457"
+        },
+        {
+          "question": "How many ounces are there in a pound?",
+          "options": [
+            "20",
+            "16",
+            "12",
+            "14"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "A pound is about 454 grams.",
+          "ref": "general-1054"
+        },
+        {
+          "question": "Which London Underground line is coloured brown on the map?",
+          "options": [
+            "Bakerloo",
+            "Central",
+            "Jubilee",
+            "Northern"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "Its name is short for Baker Street and Waterloo.",
+          "ref": "general-0377"
+        },
+        {
+          "question": "In ballet, what is a “jeté”?",
+          "options": [
+            "A bow",
+            "A leap",
+            "A spin",
+            "A tiptoe walk"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "The French word means “thrown”.",
+          "ref": "general-0984"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which Pixar film stars a racing car called Lightning McQueen?",
+          "options": [
+            "Brave",
+            "Cars",
+            "Up",
+            "Coco"
+          ],
+          "correctIndex": 1,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "His best friend is a rusty tow truck called Mater.",
+          "ref": "general-0933"
+        },
+        {
+          "question": "What is the highest-value Bank of England note in everyday use?",
+          "options": [
+            "£5",
+            "£20",
+            "£100",
+            "£50"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "The £50 note is the biggest note you are likely to see in a shop.",
+          "ref": "general-0522"
+        },
+        {
+          "question": "Which dance from Argentina is performed by couples in a close hold?",
+          "options": [
+            "The tango",
+            "The jig",
+            "The conga",
+            "The polka"
+          ],
+          "correctIndex": 0,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "It began in Buenos Aires.",
+          "ref": "general-0429"
+        },
+        {
+          "question": "Who created the puppet series “Thunderbirds”?",
+          "options": [
+            "Nick Park",
+            "Oliver Postgate",
+            "Jim Henson",
+            "Gerry Anderson"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Its puppets were filmed in “Supermarionation”.",
+          "ref": "general-0363"
+        },
+        {
+          "question": "Which artist made the huge steel sculpture “Angel of the North”?",
+          "options": [
+            "Henry Moore",
+            "Antony Gormley",
+            "Anish Kapoor",
+            "Barbara Hepworth"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "It stands beside the A1 at Gateshead and was put up in 1998.",
+          "ref": "general-1049"
+        },
+        {
+          "question": "Which Polish composer is famous for piano nocturnes and polonaises?",
+          "options": [
+            "Johannes Brahms",
+            "Franz Liszt",
+            "Frédéric Chopin",
+            "Robert Schumann"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "He spent much of his life in Paris.",
+          "ref": "general-0954"
+        },
+        {
+          "question": "In which sport do nations compete for the Davis Cup?",
+          "options": [
+            "Golf",
+            "Sailing",
+            "Cricket",
+            "Tennis"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "The Davis Cup is the big men’s team tennis competition.",
+          "ref": "general-0294"
+        },
+        {
+          "question": "Which Austrian composer wrote the oratorio “The Creation”?",
+          "options": [
+            "Anton Bruckner",
+            "Gustav Mahler",
+            "Franz Schubert",
+            "Joseph Haydn"
+          ],
+          "correctIndex": 3,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "The musicians he led nicknamed him “Papa”.",
+          "ref": "general-0997"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which triangular chocolate bar from Switzerland has honey and almond nougat?",
+          "options": [
+            "Twirl",
+            "Wispa",
+            "Mars",
+            "Toblerone"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "Its peaks are shaped like a mountain range.",
+          "ref": "general-0928"
+        },
+        {
+          "question": "In which sport do racers weave between pairs of flags down a snowy slope in a slalom?",
+          "options": [
+            "Swimming",
+            "Cycling",
+            "Rowing",
+            "Skiing"
+          ],
+          "correctIndex": 3,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "The skier must pass between each pair of gates.",
+          "ref": "general-0824"
+        },
+        {
+          "question": "Which dish is the star of a traditional Burns Night supper?",
+          "options": [
+            "Black pudding",
+            "Haggis",
+            "Shepherd’s pie",
+            "Cullen skink"
+          ],
+          "correctIndex": 1,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "It is served with neeps and tatties.",
+          "ref": "general-0360"
+        },
+        {
+          "question": "Who composed “Eine kleine Nachtmusik”?",
+          "options": [
+            "Johann Sebastian Bach",
+            "Ludwig van Beethoven",
+            "Franz Schubert",
+            "Wolfgang Amadeus Mozart"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "The title means “a little night music”.",
+          "ref": "general-1045"
+        },
+        {
+          "question": "Which wedding anniversary is the golden one?",
+          "options": [
+            "25th",
+            "60th",
+            "50th",
+            "40th"
+          ],
+          "correctIndex": 2,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Silver is 25 years, ruby 40, golden 50 and diamond 60.",
+          "ref": "general-0127"
+        },
+        {
+          "question": "What is the semicircular end of a church, usually behind the altar, called?",
+          "options": [
+            "An apse",
+            "A crypt",
+            "A transept",
+            "A nave"
+          ],
+          "correctIndex": 0,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "Many apses have a domed ceiling.",
+          "ref": "general-1080"
+        },
+        {
+          "question": "What does the French cooking term “sous vide” mean?",
+          "options": [
+            "Lightly salted",
+            "Under vacuum",
+            "Deep fried",
+            "Slow baked"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "Food is sealed in a bag and cooked in gently heated water.",
+          "ref": "general-0584"
+        },
+        {
+          "question": "Which is the only letter not in any US state’s name?",
+          "options": [
+            "X",
+            "Q",
+            "J",
+            "Z"
+          ],
+          "correctIndex": 1,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "X is in Texas, Z in Arizona and J in New Jersey — but no state has a Q.",
+          "ref": "general-0147"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which grumpy green character stole Christmas in a Dr Seuss book?",
+          "options": [
+            "Kermit",
+            "The Hulk",
+            "The Grinch",
+            "Yoda"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "His heart was “two sizes too small”.",
+          "ref": "general-0430"
+        },
+        {
+          "question": "Which Scottish instrument has a bag and several pipes called drones?",
+          "options": [
+            "Bugle",
+            "Banjo",
+            "Bagpipes",
+            "Harmonium"
+          ],
+          "correctIndex": 2,
+          "odds": 1,
+          "category": "General knowledge",
+          "funFact": "The player squeezes the bag to keep the notes going.",
+          "ref": "general-0336"
+        },
+        {
+          "question": "In basketball, how many points is a shot from beyond the arc worth?",
+          "options": [
+            "5",
+            "2",
+            "4",
+            "3"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "The arc is called the three-point line.",
+          "ref": "general-0283"
+        },
+        {
+          "question": "How many strings does a concert harp usually have?",
+          "options": [
+            "52",
+            "36",
+            "24",
+            "47"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "It also has seven pedals.",
+          "ref": "general-0353"
+        },
+        {
+          "question": "Which high-kicking dance is famously performed at the Moulin Rouge in Paris?",
+          "options": [
+            "The foxtrot",
+            "The polka",
+            "The waltz",
+            "The can-can"
+          ],
+          "correctIndex": 3,
+          "odds": 2,
+          "category": "General knowledge",
+          "funFact": "Dancers flick up their frilly skirts in a line.",
+          "ref": "general-0955"
+        },
+        {
+          "question": "What does the word “ukulele” roughly mean in Hawaiian?",
+          "options": [
+            "Happy string",
+            "Sweet wood",
+            "Jumping flea",
+            "Little song"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "It is said to be named after how fingers hop about.",
+          "ref": "general-0367"
+        },
+        {
+          "question": "In ballet, what is a “plié”?",
+          "options": [
+            "A tiptoe stand",
+            "A spin",
+            "A bending of the knees",
+            "A high leap"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "The word is French for “bent”.",
+          "ref": "general-0470"
+        },
+        {
+          "question": "How many lines does a sonnet have?",
+          "options": [
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          "correctIndex": 2,
+          "odds": 3,
+          "category": "General knowledge",
+          "funFact": "A sonnet is a 14-line poem — Shakespeare wrote 154 of them.",
+          "ref": "general-0151"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-27",
+  "number": 56,
+  "questions": [
+    {
+      "question": "Which planet have the rovers Curiosity and Perseverance explored?",
+      "options": [
+        "Mercury",
+        "Mars",
+        "Jupiter",
+        "Venus"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Both car-sized rovers have trundled across the Martian surface.",
+      "ref": "space-0263"
+    },
+    {
+      "question": "What is the main job of your immune system?",
+      "options": [
+        "Making you sleepy",
+        "Digesting food",
+        "Moving your limbs",
+        "Defending you against germs"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Tiny patrol cells in your blood do much of the work.",
+      "ref": "science-0620"
+    },
+    {
+      "question": "What is the cold, treeless Arctic landscape called?",
+      "options": [
+        "Jungle",
+        "Tundra",
+        "Steppe",
+        "Savanna"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The ground below the surface stays frozen all year.",
+      "ref": "geography-0447"
+    },
+    {
+      "question": "What is 4 + 2 × 8?",
+      "options": [
+        "19",
+        "20",
+        "18",
+        "21"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 2 × 8 = 16, then add 4 to get 20.",
+      "ref": "g:order:50020"
+    },
+    {
+      "question": "Which nonsense poem begins “’Twas brillig, and the slithy toves”?",
+      "options": [
+        "Jabberwocky",
+        "The Owl and the Pussy-cat",
+        "The Walrus and the Carpenter",
+        "The Hunting of the Snark"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "It is found in “Through the Looking-Glass”.",
+      "ref": "words-0927"
+    },
+    {
+      "question": "What kind of animal is a newt?",
+      "options": [
+        "Bird",
+        "Fish",
+        "Mammal",
+        "Amphibian"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Newts are amphibians that spend part of their life in water and part on land.",
+      "ref": "kind-a-newt"
+    },
+    {
+      "question": "At which 1954 battle did Vietnamese forces defeat the French?",
+      "options": [
+        "Hanoi",
+        "Dien Bien Phu",
+        "Saigon",
+        "Hue"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "History",
+      "funFact": "It ended France’s rule in Indochina.",
+      "ref": "history-0794"
+    },
+    {
+      "question": "What does a horologist make and repair?",
+      "options": [
+        "Clocks and watches",
+        "Violins",
+        "Telescopes",
+        "Maps"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "Its name comes from the Greek for “hour”.",
+      "ref": "general-0477"
+    }
+  ]
+}

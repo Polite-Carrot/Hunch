@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-21",
+  "number": 50,
+  "questions": [
+    {
+      "question": "Brussels is the capital of which country?",
+      "options": [
+        "Russia",
+        "Estonia",
+        "Malta",
+        "Belgium"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Brussels is the capital of Belgium.",
+      "ref": "capr-belgium"
+    },
+    {
+      "question": "Which scale from 0 to 14 shows how acidic or alkaline something is?",
+      "options": [
+        "The Beaufort scale",
+        "The Richter scale",
+        "The Mohs scale",
+        "The pH scale"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Lemon juice sits low on it and soapy water sits high.",
+      "ref": "science-0715"
+    },
+    {
+      "question": "If a task is “a piece of cake”, what is it?",
+      "options": [
+        "Very easy",
+        "Very tasty",
+        "Very small",
+        "Very messy"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Something that’s a piece of cake is as easy as eating one!",
+      "ref": "words-0152"
+    },
+    {
+      "question": "Which tree’s wood is used to make cricket bats?",
+      "options": [
+        "Beech",
+        "Ash",
+        "Willow",
+        "Oak"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Special cricket bat willows grow quickly and have light, springy wood.",
+      "ref": "nature-0356"
+    },
+    {
+      "question": "What are the biggest tides, at new and full moon, called?",
+      "options": [
+        "Spring tides",
+        "Tidal waves",
+        "Summer tides",
+        "Neap tides"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The Sun and Moon line up and pull together.",
+      "ref": "space-0355"
+    },
+    {
+      "question": "In which unit is a horse’s height traditionally measured?",
+      "options": [
+        "Stones",
+        "Hands",
+        "Furlongs",
+        "Cubits"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "One is about four inches.",
+      "ref": "general-0669"
+    },
+    {
+      "question": "Which Norwegian explorer let his ship Fram freeze into the Arctic ice in 1893?",
+      "options": [
+        "Fridtjof Nansen",
+        "Carsten Borchgrevink",
+        "Otto Sverdrup",
+        "Thor Heyerdahl"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "History",
+      "funFact": "He hoped the drifting ice would carry him towards the North Pole.",
+      "ref": "history-0700"
+    },
+    {
+      "question": "£60 is shared in the ratio 2 : 3 : 7. How much is the biggest share?",
+      "options": [
+        "£25",
+        "£30",
+        "£42",
+        "£35"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "2 + 3 + 7 = 12 parts; £60 ÷ 12 = £5; 7 × £5 = £35.",
+      "ref": "maths-0175"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-20",
+  "number": 18,
+  "questions": [
+    {
+      "question": "Which spice is ground from the dried berries of a climbing vine?",
+      "options": [
+        "Black pepper",
+        "Paprika",
+        "Nutmeg",
+        "Ginger"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "It sits next to the salt on many dining tables.",
+      "ref": "general-0534"
+    },
+    {
+      "question": "What do Americans call a British “torch”?",
+      "options": [
+        "A spotlight",
+        "A candle",
+        "A lantern",
+        "A flashlight"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Used to find your way in the dark.",
+      "ref": "words-0398"
+    },
+    {
+      "question": "Koalas are not bears. What kind of mammals are they?",
+      "options": [
+        "Marsupials",
+        "Monotremes",
+        "Primates",
+        "Rodents"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Baby koalas finish growing in their mother’s pouch.",
+      "ref": "nature-0491"
+    },
+    {
+      "question": "What is the lowest common multiple of 6 and 8?",
+      "options": [
+        "24",
+        "48",
+        "12",
+        "2"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "6: 6,12,18,24… 8: 8,16,24… First shared is 24.",
+      "ref": "maths-0167"
+    },
+    {
+      "question": "Which side of the body does the left half of your brain mainly control?",
+      "options": [
+        "The right side",
+        "The left side",
+        "Only the face",
+        "Only the legs"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "The signals cross over on their way down.",
+      "ref": "science-0930"
+    },
+    {
+      "question": "Which US plan from 1948 gave billions of dollars to help rebuild Western Europe?",
+      "options": [
+        "The Monroe Doctrine",
+        "The Truman Doctrine",
+        "The Fair Deal",
+        "The Marshall Plan"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "History",
+      "funFact": "It was named after the US Secretary of State.",
+      "ref": "history-0870"
+    },
+    {
+      "question": "Which strait separates Sri Lanka from India?",
+      "options": [
+        "The Sunda Strait",
+        "The Bab-el-Mandeb",
+        "The Palk Strait",
+        "The Strait of Malacca"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "It is shallow, with a chain of islets called Adam’s Bridge.",
+      "ref": "geography-0694"
+    },
+    {
+      "question": "Which Apollo 16 astronaut left a family photo on the Moon?",
+      "options": [
+        "Charles Duke",
+        "Harrison Schmitt",
+        "John Young",
+        "Eugene Cernan"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Space",
+      "funFact": "He sealed the photo in plastic and signed the back.",
+      "ref": "space-0870"
+    }
+  ]
+}
