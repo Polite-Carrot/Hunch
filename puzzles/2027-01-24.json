@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-24",
+  "number": 53,
+  "questions": [
+    {
+      "question": "What is Uluru in Australia also known as?",
+      "options": [
+        "Sydney Rock",
+        "Flinders Rock",
+        "Darwin Rock",
+        "Ayers Rock"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The giant rock seems to glow red at sunset!",
+      "ref": "geography-0217"
+    },
+    {
+      "question": "Which flower is famous for turning to face the Sun?",
+      "options": [
+        "The tulip",
+        "The daisy",
+        "The sunflower",
+        "The rose"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Young sunflowers follow the Sun across the sky during the day.",
+      "ref": "nature-0149"
+    },
+    {
+      "question": "What does “PS” mean at the end of a letter?",
+      "options": [
+        "Public service",
+        "Postscript",
+        "Please send",
+        "Part sentence"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "It means “written after”.",
+      "ref": "words-0395"
+    },
+    {
+      "question": "Which science studies how living things and their surroundings affect each other?",
+      "options": [
+        "Ecology",
+        "Anatomy",
+        "Astronomy",
+        "Geology"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "Ecologists study food webs, habitats and how nature fits together.",
+      "ref": "science-0365"
+    },
+    {
+      "question": "In 2012, which spacecraft became the first private one to reach the ISS?",
+      "options": [
+        "Dream Chaser",
+        "Orbital Cygnus",
+        "SpaceX Dragon",
+        "New Shepard"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "The uncrewed capsule delivered supplies and returned with science samples.",
+      "ref": "space-0957"
+    },
+    {
+      "question": "Which Andean city was the capital of the Inca Empire?",
+      "options": [
+        "Cusco",
+        "Machu Picchu",
+        "Lima",
+        "Quito"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Its name is said to mean “navel” of the Inca world.",
+      "ref": "history-0373"
+    },
+    {
+      "question": "What is (15 + 2) × 6 − 9?",
+      "options": [
+        "91",
+        "103",
+        "92",
+        "93"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "Brackets first: 15 + 2 = 17, × 6 = 102, − 9 = 93.",
+      "ref": "g:brackets:50022"
+    },
+    {
+      "question": "Songkran, a festival of water fights, marks the traditional New Year in which country?",
+      "options": [
+        "Brazil",
+        "Thailand",
+        "Mexico",
+        "Japan"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "People soak each other in the streets with buckets and hoses.",
+      "ref": "general-0572"
+    }
+  ]
+}

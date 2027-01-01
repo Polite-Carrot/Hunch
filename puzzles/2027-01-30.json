@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-30",
+  "number": 59,
+  "questions": [
+    {
+      "question": "Near which corral in Tombstone, Arizona, was a famous 1881 gunfight?",
+      "options": [
+        "The O.K. Corral",
+        "The Lone Star Corral",
+        "The Red Corral",
+        "The Big Corral"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "History",
+      "funFact": "The shoot-out lasted only about half a minute.",
+      "ref": "history-0734"
+    },
+    {
+      "question": "Which squirrel is a native species in Britain?",
+      "options": [
+        "The fox squirrel",
+        "The grey squirrel",
+        "The flying squirrel",
+        "The red squirrel"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Grey squirrels were brought over from North America.",
+      "ref": "nature-0792"
+    },
+    {
+      "question": "Which panther is Mowgli’s protector in “The Jungle Book”?",
+      "options": [
+        "Akela",
+        "Kaa",
+        "Shere Khan",
+        "Bagheera"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "He is sleek, black and wise.",
+      "ref": "words-0585"
+    },
+    {
+      "question": "What is 4 + 5 × 6?",
+      "options": [
+        "36",
+        "41",
+        "34",
+        "44"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 5 × 6 = 30, then add 4 to get 34.",
+      "ref": "g:order:50022"
+    },
+    {
+      "question": "Which probe was the first to fly past Jupiter, in 1973?",
+      "options": [
+        "Pioneer 11",
+        "Galileo",
+        "Voyager 1",
+        "Pioneer 10"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "It carried a plaque for any aliens who might find it.",
+      "ref": "space-0546"
+    },
+    {
+      "question": "What is the splitting of a heavy atom’s nucleus called?",
+      "options": [
+        "Nuclear fusion",
+        "Nuclear fission",
+        "Combustion",
+        "Evaporation"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It releases a huge amount of energy.",
+      "ref": "science-0339"
+    },
+    {
+      "question": "Which Caribbean country’s flag features a purple parrot?",
+      "options": [
+        "Trinidad and Tobago",
+        "Barbados",
+        "Jamaica",
+        "Dominica"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "The parrot is the rare sisserou, Dominica’s national bird.",
+      "ref": "geography-0323"
+    },
+    {
+      "question": "What did Percy Shaw of Halifax invent in 1934 to light up roads at night?",
+      "options": [
+        "Zebra crossings",
+        "Traffic lights",
+        "Reflective jackets",
+        "Cat’s eyes"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "They gleam when car headlights hit them.",
+      "ref": "general-0992"
+    }
+  ]
+}

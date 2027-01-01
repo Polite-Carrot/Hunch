@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-04",
+  "number": 33,
+  "questions": [
+    {
+      "question": "What do we call the fan of land where a river splits up as it meets the sea?",
+      "options": [
+        "A gorge",
+        "A meander",
+        "A source",
+        "A delta"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "It’s named after the triangle-shaped Greek letter delta, Δ!",
+      "ref": "geography-0216"
+    },
+    {
+      "question": "Glass is hard but shatters easily. Which word describes this?",
+      "options": [
+        "Brittle",
+        "Waterproof",
+        "Flexible",
+        "Elastic"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Brittle things snap rather than bend.",
+      "ref": "science-0803"
+    },
+    {
+      "question": "In French, “mardi” is named after Mars. Which day is it?",
+      "options": [
+        "Monday",
+        "Friday",
+        "Sunday",
+        "Tuesday"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Most French weekdays honour the Moon and planets.",
+      "ref": "space-0817"
+    },
+    {
+      "question": "Where are a cricket’s ears?",
+      "options": [
+        "On its head",
+        "On its front legs",
+        "On its back legs",
+        "On its antennae"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Each front leg has a tiny eardrum.",
+      "ref": "nature-0735"
+    },
+    {
+      "question": "Which country fought the USA in a war from 1846 to 1848?",
+      "options": [
+        "Canada",
+        "Mexico",
+        "Britain",
+        "Spain"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "History",
+      "funFact": "The USA gained California and much of the Southwest.",
+      "ref": "history-1059"
+    },
+    {
+      "question": "Who is the arch-enemy of the detective Sherlock Holmes?",
+      "options": [
+        "Colonel Moran",
+        "Irene Adler",
+        "Professor Moriarty",
+        "Mycroft Holmes"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "They tumble together into the Reichenbach Falls.",
+      "ref": "words-0509"
+    },
+    {
+      "question": "Which painter pioneered pointillism with “A Sunday Afternoon on the Island of La Grande Jatte”?",
+      "options": [
+        "Camille Pissarro",
+        "Paul Signac",
+        "Paul Cézanne",
+        "Georges Seurat"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "He built the picture from thousands of tiny dots of colour.",
+      "ref": "general-0778"
+    },
+    {
+      "question": "What is 10 cubed?",
+      "options": [
+        "1,000",
+        "1,010",
+        "990",
+        "1,002"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "10 cubed is 10 × 10 × 10 = 1,000.",
+      "ref": "g:cube:50019"
+    }
+  ]
+}

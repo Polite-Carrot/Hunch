@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-28",
+  "number": 26,
+  "questions": [
+    {
+      "question": "What big iron stove heated a Victorian kitchen and cooked the meals?",
+      "options": [
+        "A microwave",
+        "A range",
+        "An Aga",
+        "A kiln"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "History",
+      "funFact": "Coal burned inside, with ovens and a hot plate on top.",
+      "ref": "history-1035"
+    },
+    {
+      "question": "Which fast food chain sells the Big Mac?",
+      "options": [
+        "Burger King",
+        "McDonald’s",
+        "Subway",
+        "KFC"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "The Big Mac has two beef patties and a special sauce.",
+      "ref": "general-0269"
+    },
+    {
+      "question": "Which red-haired ape lives in the rainforests of Borneo and Sumatra?",
+      "options": [
+        "Gibbon",
+        "Gorilla",
+        "Chimpanzee",
+        "Orangutan"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "It spends most of its life high in the trees.",
+      "ref": "nature-0487"
+    },
+    {
+      "question": "What is the standard unit of energy?",
+      "options": [
+        "The joule",
+        "The newton",
+        "The pascal",
+        "The ampere"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It’s named after English brewer and physicist James Prescott Joule.",
+      "ref": "science-0264"
+    },
+    {
+      "question": "Which river carved out the Grand Canyon?",
+      "options": [
+        "The Mississippi",
+        "The Rio Grande",
+        "The Colorado",
+        "The Columbia"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "The Colorado River took millions of years to cut the canyon over a mile deep.",
+      "ref": "geography-0155"
+    },
+    {
+      "question": "Which star cluster is also called the Seven Sisters?",
+      "options": [
+        "The Southern Cross",
+        "The Pleiades",
+        "The Plough",
+        "The Hyades"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "In Greek myth the Pleiades were seven sisters, daughters of Atlas.",
+      "ref": "space-0282"
+    },
+    {
+      "question": "The leotard is named after a Frenchman who was what?",
+      "options": [
+        "A gymnastics coach",
+        "A fashion designer",
+        "A ballet dancer",
+        "A trapeze artist"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "Jules Léotard inspired the song “The Daring Young Man on the Flying Trapeze”.",
+      "ref": "words-1041"
+    },
+    {
+      "question": "What is 25 × 19?",
+      "options": [
+        "479",
+        "475",
+        "456",
+        "500"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "25 × 19 = 475.",
+      "ref": "g:times2d:50018"
+    }
+  ]
+}

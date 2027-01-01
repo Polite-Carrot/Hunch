@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-18",
+  "number": 47,
+  "questions": [
+    {
+      "question": "Complete the proverb: “When the cat’s away, the mice will ___”.",
+      "options": [
+        "Sleep",
+        "Hide",
+        "Squeak",
+        "Play"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Without the boss around, people relax.",
+      "ref": "words-0906"
+    },
+    {
+      "question": "How many pence are there in one British pound?",
+      "options": [
+        "1,000",
+        "50",
+        "10",
+        "100"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "Since 1971, one pound has been worth 100 pence.",
+      "ref": "general-0186"
+    },
+    {
+      "question": "Which country’s flag is white with a blue cross?",
+      "options": [
+        "Finland",
+        "Greece",
+        "Norway",
+        "Iceland"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The colours are often linked to Finland’s snow and its many lakes.",
+      "ref": "geography-0746"
+    },
+    {
+      "question": "In physics, what do you get by multiplying mass by velocity?",
+      "options": [
+        "Pressure",
+        "Density",
+        "Power",
+        "Momentum"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "A heavy lorry moving fast has huge momentum.",
+      "ref": "science-1041"
+    },
+    {
+      "question": "What is 9 + 3 × 6?",
+      "options": [
+        "36",
+        "37",
+        "27",
+        "25"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 3 × 6 = 18, then add 9 to get 27.",
+      "ref": "g:order:50018"
+    },
+    {
+      "question": "Which giant extinct shark’s name means “big tooth”?",
+      "options": [
+        "Dunkleosteus",
+        "Basilosaurus",
+        "Helicoprion",
+        "Megalodon"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Its fossil teeth are larger than a human hand.",
+      "ref": "nature-0419"
+    },
+    {
+      "question": "Which ancient people invented cuneiform writing?",
+      "options": [
+        "The Minoans",
+        "The Hittites",
+        "The Sumerians",
+        "The Phoenicians"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "History",
+      "funFact": "Cuneiform was pressed into wet clay with a reed, making wedge shapes.",
+      "ref": "history-0232"
+    },
+    {
+      "question": "What has been found in the shadowed craters at Mercury’s poles?",
+      "options": [
+        "Water ice",
+        "Frozen methane",
+        "Liquid water",
+        "Ancient seas"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Space",
+      "funFact": "Sunlight never reaches the bottom of those craters.",
+      "ref": "space-0794"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-22",
+  "number": 20,
+  "questions": [
+    {
+      "question": "Who was the British Prime Minister for most of World War II?",
+      "options": [
+        "Clement Attlee",
+        "Margaret Thatcher",
+        "Neville Chamberlain",
+        "Winston Churchill"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "History",
+      "funFact": "Winston Churchill led Britain from 1940 to 1945.",
+      "ref": "history-0132"
+    },
+    {
+      "question": "What does the suffix “-er” often show, as in “teacher”?",
+      "options": [
+        "The past",
+        "A question",
+        "A person who does it",
+        "More than one"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "A baker bakes and a singer sings.",
+      "ref": "words-0910"
+    },
+    {
+      "question": "The Space Race was between the USA and which country?",
+      "options": [
+        "China",
+        "France",
+        "Britain",
+        "The Soviet Union"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "The two rivals raced each other to be first in space and on the Moon.",
+      "ref": "space-0258"
+    },
+    {
+      "question": "Which UK supermarket uses the slogan “Every little helps”?",
+      "options": [
+        "Sainsbury’s",
+        "Asda",
+        "Tesco",
+        "Morrisons"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "Its name mixes a tea seller’s initials with a surname.",
+      "ref": "general-0455"
+    },
+    {
+      "question": "The Achilles tendon joins your calf muscles to which part of the body?",
+      "options": [
+        "Your toes",
+        "Your heel",
+        "Your knee",
+        "Your hip"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "It is named after a Greek hero.",
+      "ref": "science-0836"
+    },
+    {
+      "question": "On a compass, which direction does a bearing of 090° point?",
+      "options": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Bearings are measured clockwise from north, so 090° is a quarter turn.",
+      "ref": "geography-0971"
+    },
+    {
+      "question": "What year is MDCCXXIV in Roman numerals?",
+      "options": [
+        "1723",
+        "1734",
+        "1724",
+        "1624"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Maths",
+      "funFact": "MDCCXXIV is 1724.",
+      "ref": "g:roman3:50017"
+    },
+    {
+      "question": "Wireworms, pests of crops, are the larvae of which beetles?",
+      "options": [
+        "Click beetles",
+        "Ground beetles",
+        "Ladybirds",
+        "Weevils"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "The adults can flip themselves over with a loud click.",
+      "ref": "nature-0842"
+    }
+  ]
+}

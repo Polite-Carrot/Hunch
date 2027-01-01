@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-19",
+  "number": 17,
+  "questions": [
+    {
+      "question": "Which UK country is second-largest by area, after England?",
+      "options": [
+        "Ireland",
+        "Northern Ireland",
+        "Scotland",
+        "Wales"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "It covers roughly a third of the UK’s land.",
+      "ref": "geography-0844"
+    },
+    {
+      "question": "What do red blood cells carry around the body?",
+      "options": [
+        "Salt",
+        "Oxygen",
+        "Sugar",
+        "Fat"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Red blood cells contain haemoglobin, which grabs oxygen in the lungs.",
+      "ref": "science-0167"
+    },
+    {
+      "question": "On about which date is the shortest day of the year in the UK?",
+      "options": [
+        "21 June",
+        "21 March",
+        "1 January",
+        "21 December"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "After it, daylight hours slowly begin to grow.",
+      "ref": "space-0816"
+    },
+    {
+      "question": "Lily is twice as old as Tom. Together their ages add up to 27. How old is Lily?",
+      "options": [
+        "14",
+        "12",
+        "18",
+        "9"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Tom is 1 part, Lily 2 parts: 3 parts = 27, so 1 part = 9 and Lily is 18.",
+      "ref": "maths-0107"
+    },
+    {
+      "question": "Which crop’s failure caused the Great Famine in Ireland from 1845?",
+      "options": [
+        "Barley",
+        "Oats",
+        "Potatoes",
+        "Wheat"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "History",
+      "funFact": "A blight rotted the plants in the fields year after year.",
+      "ref": "history-0860"
+    },
+    {
+      "question": "What shape is a UK “give way” road sign?",
+      "options": [
+        "A circle",
+        "A diamond",
+        "An upside-down triangle",
+        "A square"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "The red border and white middle make it easy to spot.",
+      "ref": "general-0555"
+    },
+    {
+      "question": "Grasshoppers and crickets belong to which insect order?",
+      "options": [
+        "Diptera",
+        "Hymenoptera",
+        "Orthoptera",
+        "Hemiptera"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Nature",
+      "funFact": "The name means “straight wings”.",
+      "ref": "nature-0742"
+    },
+    {
+      "question": "Which poet wrote “Because I could not stop for Death”?",
+      "options": [
+        "Sylvia Plath",
+        "Christina Rossetti",
+        "Elizabeth Browning",
+        "Emily Dickinson"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "Most of her poems were published only after she died.",
+      "ref": "words-0745"
+    }
+  ]
+}

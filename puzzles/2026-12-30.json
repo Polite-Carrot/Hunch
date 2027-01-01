@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-30",
+  "number": 28,
+  "questions": [
+    {
+      "question": "Which bird is famous for copying human speech?",
+      "options": [
+        "The robin",
+        "The parrot",
+        "The swan",
+        "The owl"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Some parrots can learn hundreds of words!",
+      "ref": "nature-0144"
+    },
+    {
+      "question": "In which Warwickshire town was William Shakespeare born?",
+      "options": [
+        "Oxford",
+        "Warwick",
+        "Canterbury",
+        "Stratford-upon-Avon"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "History",
+      "funFact": "He returned there in later life.",
+      "ref": "history-0524"
+    },
+    {
+      "question": "How many cards are in a standard deck, without jokers?",
+      "options": [
+        "52",
+        "48",
+        "54",
+        "50"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "Four suits of 13 cards make 52.",
+      "ref": "general-0120"
+    },
+    {
+      "question": "Which planet is often called the Morning Star?",
+      "options": [
+        "Venus",
+        "Saturn",
+        "Jupiter",
+        "Mars"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Venus shines brilliantly near the horizon before sunrise, so it earned this nickname.",
+      "ref": "space-0196"
+    },
+    {
+      "question": "Who wrote “The Wind in the Willows”?",
+      "options": [
+        "Lewis Carroll",
+        "A.A. Milne",
+        "J.M. Barrie",
+        "Kenneth Grahame"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Kenneth Grahame first told stories of Mole, Ratty and Toad to his young son.",
+      "ref": "words-0241"
+    },
+    {
+      "question": "What is the range of 4, 11, 7, 2, 9?",
+      "options": [
+        "9",
+        "11",
+        "7",
+        "2"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Range = biggest − smallest = 11 − 2 = 9.",
+      "ref": "maths-0045"
+    },
+    {
+      "question": "What is the loss of water vapour from a plant’s leaves called?",
+      "options": [
+        "Germination",
+        "Transpiration",
+        "Respiration",
+        "Photosynthesis"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "A large tree can give off hundreds of litres of water on a hot day.",
+      "ref": "science-0275"
+    },
+    {
+      "question": "Which volcano on Martinique destroyed the town of Saint-Pierre in 1902?",
+      "options": [
+        "Mount Etna",
+        "Mount Pelée",
+        "Soufrière Hills",
+        "Popocatépetl"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "A survivor was found in a thick-walled prison cell.",
+      "ref": "geography-0994"
+    }
+  ]
+}

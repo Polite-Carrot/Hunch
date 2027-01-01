@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-25",
+  "number": 54,
+  "questions": [
+    {
+      "question": "Besides fuel, what gas do many rockets carry as a liquid to burn it in space?",
+      "options": [
+        "Neon",
+        "Helium",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Space has no air, so it brings its own supply.",
+      "ref": "space-0518"
+    },
+    {
+      "question": "Which long-necked dinosaur’s name means “thunder lizard”?",
+      "options": [
+        "Stegosaurus",
+        "Diplodocus",
+        "Triceratops",
+        "Brontosaurus"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Its name was dropped for years, then revived.",
+      "ref": "nature-0697"
+    },
+    {
+      "question": "What do we call tiny living things that can only be seen with a microscope?",
+      "options": [
+        "Magnets",
+        "Mammals",
+        "Minerals",
+        "Microbes"
+      ],
+      "correctIndex": 3,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Some make us ill, but many are helpful.",
+      "ref": "science-0403"
+    },
+    {
+      "question": "Which Art Deco New York skyscraper is topped by a stainless-steel spire?",
+      "options": [
+        "The Flatiron Building",
+        "The Chrysler Building",
+        "The Woolworth Building",
+        "The Guggenheim"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "It was briefly the world’s tallest building in 1930.",
+      "ref": "general-0655"
+    },
+    {
+      "question": "What is 7 + 4 × 6?",
+      "options": [
+        "21",
+        "33",
+        "31",
+        "41"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 4 × 6 = 24, then add 7 to get 31.",
+      "ref": "g:order:50019"
+    },
+    {
+      "question": "Which Atlantic island group, famous for its wine, belongs to Portugal?",
+      "options": [
+        "The Azores",
+        "Madeira",
+        "The Canaries",
+        "The Faroes"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Geography",
+      "funFact": "Its flower festival fills the streets each spring.",
+      "ref": "geography-0590"
+    },
+    {
+      "question": "In which North Carolina city did a famous 1960 lunch-counter sit-in begin?",
+      "options": [
+        "Raleigh",
+        "Greensboro",
+        "Durham",
+        "Charlotte"
+      ],
+      "correctIndex": 1,
+      "odds": 3,
+      "category": "History",
+      "funFact": "Four students sat at a whites-only counter and asked to be served.",
+      "ref": "history-1091"
+    },
+    {
+      "question": "A trochee is a poetic foot with which pattern?",
+      "options": [
+        "Two weak, one strong",
+        "One strong, two weak",
+        "Stressed then unstressed",
+        "Unstressed then stressed"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "“Tyger, tyger, burning bright” is built on it.",
+      "ref": "words-0655"
+    }
+  ]
+}

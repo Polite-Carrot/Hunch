@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-18",
+  "number": 16,
+  "questions": [
+    {
+      "question": "In which US state is the city of Las Vegas?",
+      "options": [
+        "Nevada",
+        "Oregon",
+        "Arizona",
+        "Utah"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "The dazzling city sits in the Mojave Desert.",
+      "ref": "geography-0384"
+    },
+    {
+      "question": "What do we call unwanted junk email sent to lots of people?",
+      "options": [
+        "Scrap",
+        "Spam",
+        "Slush",
+        "Spud"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Most email services filter it into a separate folder.",
+      "ref": "science-1016"
+    },
+    {
+      "question": "Complete the saying: “The grass is always greener on the other ___”.",
+      "options": [
+        "Farm",
+        "Side",
+        "Road",
+        "Hill"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Words",
+      "funFact": "Other people’s lives can seem better than yours.",
+      "ref": "words-0810"
+    },
+    {
+      "question": "What is 3 + 3 × 2?",
+      "options": [
+        "9",
+        "14",
+        "5",
+        "8"
+      ],
+      "correctIndex": 0,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 3 × 2 = 6, then add 3 to get 9.",
+      "ref": "g:order:50012"
+    },
+    {
+      "question": "Which Hawaiian volcano has some of the world’s best telescopes?",
+      "options": [
+        "Vesuvius",
+        "Krakatoa",
+        "Mount Etna",
+        "Mauna Kea"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Above the clouds, its summit has dark, clear skies.",
+      "ref": "space-0556"
+    },
+    {
+      "question": "What is a baby goat called?",
+      "options": [
+        "Joey",
+        "Kitten",
+        "Cygnet",
+        "Kid"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "A baby goat is called a kid.",
+      "ref": "baby-goat"
+    },
+    {
+      "question": "Which Roman general famously crossed the Rubicon?",
+      "options": [
+        "Mark Antony",
+        "Pompey",
+        "Julius Caesar",
+        "Augustus"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "History",
+      "funFact": "Caesar crossed the Rubicon river with his army in 49 BC, starting a civil war.",
+      "ref": "history-0164"
+    },
+    {
+      "question": "How many furlongs are there in a mile?",
+      "options": [
+        "4",
+        "12",
+        "10",
+        "8"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "A furlong is an eighth of a mile — about 201 metres.",
+      "ref": "general-0153"
+    }
+  ]
+}

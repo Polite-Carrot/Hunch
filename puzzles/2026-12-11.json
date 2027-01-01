@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "number": 9,
+  "questions": [
+    {
+      "question": "Who led the British team that reached the South Pole in January 1912?",
+      "options": [
+        "Ernest Shackleton",
+        "Captain Cook",
+        "Robert Falcon Scott",
+        "Edmund Hillary"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "History",
+      "funFact": "Scott’s Terra Nova expedition ended in tragedy on the way home.",
+      "ref": "history-0340"
+    },
+    {
+      "question": "Which 2002 Disney film sets Treasure Island in outer space?",
+      "options": [
+        "Treasure Planet",
+        "Wall Street",
+        "Atlantis",
+        "Lightyear"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Its spaceships are built to look like old wooden sailing ships.",
+      "ref": "space-1039"
+    },
+    {
+      "question": "Which is the only big cat that lives in social groups?",
+      "options": [
+        "Leopard",
+        "Jaguar",
+        "Lion",
+        "Tiger"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Related females often stay together for life.",
+      "ref": "nature-0695"
+    },
+    {
+      "question": "Which is better value: 500 g for £1.20 or 750 g for £1.65?",
+      "options": [
+        "Cannot tell",
+        "They are the same",
+        "500 g for £1.20",
+        "750 g for £1.65"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Per 100 g: 24p for the first, 22p for the second.",
+      "ref": "maths-0168"
+    },
+    {
+      "question": "Which element has the symbol I?",
+      "options": [
+        "Platinum",
+        "Silicon",
+        "Iodine",
+        "Nitrogen"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Science",
+      "funFact": "I is the symbol for iodine.",
+      "ref": "elr-iodine"
+    },
+    {
+      "question": "Who composed the famous “Canon in D”?",
+      "options": [
+        "Joseph Haydn",
+        "Johann Pachelbel",
+        "Henry Purcell",
+        "Antonio Vivaldi"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "General knowledge",
+      "funFact": "It is a favourite piece for walking down the aisle at weddings.",
+      "ref": "general-1046"
+    },
+    {
+      "question": "Bucharest is the capital of which country?",
+      "options": [
+        "Romania",
+        "Lithuania",
+        "Switzerland",
+        "Spain"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Geography",
+      "funFact": "Bucharest is the capital of Romania.",
+      "ref": "capr-romania"
+    },
+    {
+      "question": "What does the Latin phrase “ipso facto” mean?",
+      "options": [
+        "By that very fact",
+        "As a favour",
+        "In good faith",
+        "For its own sake"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "It states that something follows directly from a fact.",
+      "ref": "words-0963"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-09",
+  "number": 7,
+  "questions": [
+    {
+      "question": "Which Canadian province lies on the Pacific coast?",
+      "options": [
+        "Nova Scotia",
+        "Ontario",
+        "British Columbia",
+        "Manitoba"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Its mountains and ocean are a skiers’ and sailors’ dream.",
+      "ref": "geography-0378"
+    },
+    {
+      "question": "Who is usually credited with inventing the telephone?",
+      "options": [
+        "John Logie Baird",
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Guglielmo Marconi"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Science",
+      "funFact": "Bell was granted a patent for the telephone in 1876.",
+      "ref": "science-0158"
+    },
+    {
+      "question": "In David Bowie’s song “Space Oddity”, what is the astronaut called?",
+      "options": [
+        "Major Tom",
+        "Sergeant Pepper",
+        "Captain Kirk",
+        "Colonel Dan"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Space",
+      "funFact": "Ground Control keeps calling him.",
+      "ref": "space-0430"
+    },
+    {
+      "question": "What is a poem written in praise of something called?",
+      "options": [
+        "A riddle",
+        "A ballad",
+        "An ode",
+        "An elegy"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "Keats wrote one to a nightingale.",
+      "ref": "words-0324"
+    },
+    {
+      "question": "Which African bird is famous for weaving hanging nests from grass?",
+      "options": [
+        "A shoebill",
+        "A weaver bird",
+        "A secretary bird",
+        "A hornbill"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Nature",
+      "funFact": "Males weave several nests to impress a mate.",
+      "ref": "nature-0615"
+    },
+    {
+      "question": "What is 7 + 3 × 8?",
+      "options": [
+        "32",
+        "31",
+        "29",
+        "36"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Multiply first: 3 × 8 = 24, then add 7 to get 31.",
+      "ref": "g:order:50010"
+    },
+    {
+      "question": "Which emperor, dying in AD 395, was the last to rule the whole Roman Empire?",
+      "options": [
+        "Theodosius I",
+        "Constantine",
+        "Justinian",
+        "Diocletian"
+      ],
+      "correctIndex": 0,
+      "odds": 3,
+      "category": "History",
+      "funFact": "It was then divided between his sons Arcadius and Honorius.",
+      "ref": "history-0985"
+    },
+    {
+      "question": "Which company invented the Post-it Note?",
+      "options": [
+        "Bic",
+        "Kodak",
+        "Xerox",
+        "3M"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "General knowledge",
+      "funFact": "Its gentle glue came from a failed attempt to make a strong one.",
+      "ref": "general-0295"
+    }
+  ]
+}

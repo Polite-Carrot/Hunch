@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-24",
+  "number": 22,
+  "questions": [
+    {
+      "question": "Which US state is nicknamed the “Golden State”?",
+      "options": [
+        "California",
+        "Alaska",
+        "Texas",
+        "Nevada"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "A grizzly bear appears on its flag.",
+      "ref": "geography-0377"
+    },
+    {
+      "question": "Which tiny, tough pony breed comes from islands north of Scotland?",
+      "options": [
+        "The Arab",
+        "The Shire",
+        "The Shetland pony",
+        "The Welsh pony"
+      ],
+      "correctIndex": 2,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Shetlands grow thick coats against the windy island weather.",
+      "ref": "nature-1001"
+    },
+    {
+      "question": "Which tapping dance uses shoes with metal plates on the toes and heels?",
+      "options": [
+        "Ballet",
+        "Tap dancing",
+        "The waltz",
+        "The tango"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "The metal plates make a clicking sound with every step.",
+      "ref": "general-1042"
+    },
+    {
+      "question": "What is a solid with a polygon base and triangle faces meeting at a point?",
+      "options": [
+        "A cuboid",
+        "A cone",
+        "A prism",
+        "A pyramid"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "A pyramid’s triangular faces meet at a top point (apex). A cone has a circular base.",
+      "ref": "maths-0105"
+    },
+    {
+      "question": "What is the name of Dumbledore’s pet phoenix?",
+      "options": [
+        "Pigwidgeon",
+        "Fawkes",
+        "Errol",
+        "Crookshanks"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "Words",
+      "funFact": "It bursts into flames and is reborn from its ashes.",
+      "ref": "words-0637"
+    },
+    {
+      "question": "Who led North Vietnam’s communist government from 1945 until his death in 1969?",
+      "options": [
+        "Ngo Dinh Diem",
+        "Sukarno",
+        "Pol Pot",
+        "Ho Chi Minh"
+      ],
+      "correctIndex": 3,
+      "odds": 2,
+      "category": "History",
+      "funFact": "He declared Vietnam’s independence in 1945.",
+      "ref": "history-0871"
+    },
+    {
+      "question": "At about what temperature is liquid water at its densest?",
+      "options": [
+        "100 °C",
+        "10 °C",
+        "4 °C",
+        "0 °C"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "Colder than that, it starts to expand again.",
+      "ref": "science-0867"
+    },
+    {
+      "question": "Which nebula contains Hubble’s famous “Pillars of Creation”?",
+      "options": [
+        "The Crab Nebula",
+        "The Orion Nebula",
+        "The Eagle Nebula",
+        "The Ring Nebula"
+      ],
+      "correctIndex": 2,
+      "odds": 3,
+      "category": "Space",
+      "funFact": "The pillars are columns of gas where new stars are forming.",
+      "ref": "space-0576"
+    }
+  ]
+}

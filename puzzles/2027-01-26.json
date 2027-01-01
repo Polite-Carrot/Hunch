@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-26",
+  "number": 55,
+  "questions": [
+    {
+      "question": "Which Japanese dish is a bowl of noodles in a hot broth?",
+      "options": [
+        "Tempura",
+        "Ramen",
+        "Teriyaki",
+        "Wasabi"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "General knowledge",
+      "funFact": "It is often topped with egg and sliced pork.",
+      "ref": "general-0618"
+    },
+    {
+      "question": "What garden pests do ladybirds love to eat?",
+      "options": [
+        "Worms",
+        "Aphids",
+        "Snails",
+        "Slugs"
+      ],
+      "correctIndex": 1,
+      "odds": 1,
+      "category": "Nature",
+      "funFact": "Gardeners welcome ladybirds because they gobble greenfly.",
+      "ref": "nature-0476"
+    },
+    {
+      "question": "What is the capital of Portugal?",
+      "options": [
+        "Lisbon",
+        "Braga",
+        "Faro",
+        "Porto"
+      ],
+      "correctIndex": 0,
+      "odds": 1,
+      "category": "Geography",
+      "funFact": "Lisbon is the capital of Portugal. Porto is another city there.",
+      "ref": "cap-portugal"
+    },
+    {
+      "question": "Which Muslim leader recaptured Jerusalem from the Crusaders in 1187?",
+      "options": [
+        "Tamerlane",
+        "Saladin",
+        "Suleiman",
+        "Baibars"
+      ],
+      "correctIndex": 1,
+      "odds": 2,
+      "category": "History",
+      "funFact": "Richard the Lionheart later respected him as a rival.",
+      "ref": "history-0765"
+    },
+    {
+      "question": "By what nickname is the medieval mathematician Leonardo of Pisa known?",
+      "options": [
+        "Pascal",
+        "Euler",
+        "Fibonacci",
+        "Euclid"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Maths",
+      "funFact": "Leonardo of Pisa, known as Fibonacci, gave his name to the sequence 1, 1, 2, 3, 5, 8…",
+      "ref": "maths-0110"
+    },
+    {
+      "question": "What is a group of billions of stars held together by gravity called?",
+      "options": [
+        "A nebula",
+        "A solar system",
+        "A galaxy",
+        "A constellation"
+      ],
+      "correctIndex": 2,
+      "odds": 2,
+      "category": "Space",
+      "funFact": "Our galaxy, the Milky Way, has hundreds of billions of stars.",
+      "ref": "space-0141"
+    },
+    {
+      "question": "What is the name of Doctor Dolittle’s parrot?",
+      "options": [
+        "Jip",
+        "Gub-Gub",
+        "Dab-Dab",
+        "Polynesia"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Words",
+      "funFact": "She teaches him animal languages.",
+      "ref": "words-0845"
+    },
+    {
+      "question": "The appendix is attached to which part of the gut?",
+      "options": [
+        "The stomach",
+        "The oesophagus",
+        "The gall bladder",
+        "The large intestine"
+      ],
+      "correctIndex": 3,
+      "odds": 3,
+      "category": "Science",
+      "funFact": "It is a small pouch where the small and large intestines meet.",
+      "ref": "science-1062"
+    }
+  ]
+}
